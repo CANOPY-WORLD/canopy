@@ -1,7 +1,7 @@
 {
-  "version": "0286358a82c9be0ab1a3",
+  "version": "71bfc55b0512dd48acca",
   "scenario_id": "imperial_corridor_8km",
-  "bytes": 303263342,
+  "bytes": 303298501,
   "files": [
     {
       "path": "agents/demo_rev02/actors/actor-layer.js",
@@ -7780,8 +7780,8 @@
     },
     {
       "path": "viewer/3d/camera-journey.mjs",
-      "bytes": 2035,
-      "sha256": "408e8b57b2b0fa8cae178453c51ef072b34dade9fb124c477afbff28bbceb274"
+      "bytes": 2067,
+      "sha256": "0f840bb019cc133dabc2a7c1e348c9f15380d9ebe8672d84b3bea2f808d0ca03"
     },
     {
       "path": "viewer/3d/canopy-birds-preview.js",
@@ -7800,8 +7800,8 @@
     },
     {
       "path": "viewer/3d/complete-detail-tiles.js",
-      "bytes": 9304,
-      "sha256": "9ab101efbe4e0da5c0a05a3ed9e7ba6a73a892db6e1739f508f99f7fb88136b4"
+      "bytes": 10748,
+      "sha256": "69abc4c54be8670ef3ac7b81a84738ec339065dba5daed48b129f66072bc10d1"
     },
     {
       "path": "viewer/3d/corridor-context.js",
@@ -7875,8 +7875,8 @@
     },
     {
       "path": "viewer/3d/main.js",
-      "bytes": 148613,
-      "sha256": "44b01b4b27b0cad3dd0e9a31f9ba62a9f3f77f3da77499c960c5c82d55f66d7d"
+      "bytes": 149992,
+      "sha256": "03e6c8a07e8b4f0e9471e34b3ca5b21a7480917d7cca16254c0f3d252d278bbe"
     },
     {
       "path": "viewer/3d/model-card.js",
@@ -7954,6 +7954,21 @@
       "sha256": "83461d99c0291032266704e8b9bd19847dca5c868c2e0e0260ddc3c5c463e50c"
     },
     {
+      "path": "viewer/3d/station-detail-profiles.js",
+      "bytes": 1772,
+      "sha256": "4cf0cf915640894f7caf30145d98598a0375227d79b2ff2d6abbdc3294af386c"
+    },
+    {
+      "path": "viewer/3d/station-detail.js",
+      "bytes": 16508,
+      "sha256": "a78470ff04f7a2a9b731d45b6ff653eb121506d3e6bf85045677bd37c687d062"
+    },
+    {
+      "path": "viewer/3d/station-ground-border.js",
+      "bytes": 2399,
+      "sha256": "6de8e3716ee94e65d33af463c760d7556bca0c3e5b575cf582195a2f32e7b9c1"
+    },
+    {
       "path": "viewer/3d/style.css",
       "bytes": 18552,
       "sha256": "123cd09fa63141fb8462261f64a0a59e76c4e10e45f9562202a834087ebb2a8b"
@@ -7990,8 +8005,8 @@
     },
     {
       "path": "viewer/3d/tube-cutaway.js",
-      "bytes": 1708,
-      "sha256": "8d446817daaacf6d6f1a8d3a1e606119b18c65307793263d68c75fe018f63667"
+      "bytes": 3766,
+      "sha256": "6fac75fada77c9da971245f292736523d5f3d7254934d49caf5ccd4e3240fead"
     },
     {
       "path": "viewer/3d/tube-layer.js",
@@ -8015,8 +8030,8 @@
     },
     {
       "path": "viewer/3d/tube-regional.js",
-      "bytes": 5242,
-      "sha256": "183ecbf15898d552c25bf715292e8823d4d10d87a17a17c6b54fcf13f500f48e"
+      "bytes": 7769,
+      "sha256": "de9a0587e95446283185decffc9f69f682ff069f556a6c8f825acf73f86e3a2c"
     },
     {
       "path": "viewer/3d/tube-service.js",
@@ -8030,8 +8045,8 @@
     },
     {
       "path": "viewer/3d/tube-stations.js",
-      "bytes": 5251,
-      "sha256": "2a10f263850d4997d4fe7ec11b5181b5f1c1b10c98dfb8be625e8169657a9578"
+      "bytes": 12291,
+      "sha256": "27ab0401d064327c263cb96ec4dc4d667117b6036913a24f7811328ac6b9e37d"
     },
     {
       "path": "viewer/3d/tube-timetable.mjs",
