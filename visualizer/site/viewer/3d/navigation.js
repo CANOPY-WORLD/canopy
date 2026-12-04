@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 
 // Presentation-only camera control. Indoor queries use retained geometry, not city-wide rays.
-export function createNavigation({camera, controls, canvas, indoorRoot, groundHeight, invalidate, onEnter}) {
+export function createNavigation({camera, controls, canvas, indoorRoot, groundHeight, followGround, outdoorBlocked, approachFraction, invalidate, onEnter}) {
   const keys = new Set(), direction = new THREE.Vector3(), right = new THREE.Vector3();
   const ray = new THREE.Raycaster(), up = new THREE.Vector3(0, 1, 0);
   let active = false, manual = false, dragging = false, near = camera.near;
@@ -86,7 +86,19 @@ export function createNavigation({camera, controls, canvas, indoorRoot, groundHe
     const height = groundHeight(camera.position);
     const speed = root ? 1.6 : Number.isFinite(height) ? THREE.MathUtils.clamp(Math.abs(camera.position.y - height) * .35, 12, 250) : 3;
     delta.normalize().multiplyScalar(speed * Math.min(dt, .05) * (!root && (keys.has('ShiftLeft') || keys.has('ShiftRight')) ? 3 : 1));
-    if (!root) delta.y = Math.max(delta.y, groundHeight(camera.position.clone().add(delta)) + 1.6 - camera.position.y);
+    if (!root) {
+      const step = groundHeight(camera.position.clone().add(delta)) + 1.6 - camera.position.y;
+      const grounded = followGround?.(camera.position) && !keys.has('KeyQ') && !keys.has('KeyE')
+        && Math.abs(camera.position.y - height - 1.6) < .035;
+      const walking = grounded && step >= -.32;
+      delta.y = walking ? step : Math.max(delta.y, step);
+      if (outdoorBlocked?.(camera.position, delta)) {
+        const fraction = grounded ? approachFraction?.(camera.position, delta) : 0;
+        if (!(fraction > .001)) return;
+        delta.multiplyScalar(fraction);
+        delta.y = groundHeight(camera.position.clone().add(delta)) + 1.6 - camera.position.y;
+      }
+    }
     if (!blocked(delta, root)) { camera.position.add(delta); controls.target.add(delta); invalidate(); }
   }
   return {tick, setActive, get active() { return active; }, get manual() { return manual; }, reset() { if (active) setActive(false); manual = false; }};

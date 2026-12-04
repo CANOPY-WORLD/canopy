@@ -3362,7 +3362,10 @@ await boot();
 if (!LITE) navigation = createNavigation({
   camera, controls, canvas:renderer.domElement, invalidate,
   indoorRoot:() => interiorLayer?.group.visible ? interiorLayer.group : null,
-  groundHeight:position => section === 'campus' && tour.shot === 'londonTube' ? -Infinity : (currentTerrain()?.sample(position.x, position.z) ?? 0),
+  followGround:position => currentTerrain()?.enabled && (currentTerrain()?.gradeAt?.(position.x,position.z)?.weight > 0 || currentTerrain()?.atEntryApproach?.(position.x,position.z) || currentTerrain()?.atParkWalk?.(position.x,position.z)),
+  outdoorBlocked:(position,delta) => currentTerrain()?.blocksArcade?.(position,delta),
+  approachFraction:(position,delta) => currentTerrain()?.approachFraction?.(position,delta),
+  groundHeight:position => section === 'campus' && tour.shot === 'londonTube' ? -Infinity : (currentTerrain()?.walkHeight?.(position.x, position.z) ?? currentTerrain()?.sample(position.x, position.z) ?? 0),
   onEnter() { window.canopyLocalHealth?.releaseCamera?.(); flight = null; tour.paused = true; ui.auto.checked = false; const journey = activeJourney(); if (journey) journey.playing = false; },
 });
 window.canopyNavigation = navigation;
