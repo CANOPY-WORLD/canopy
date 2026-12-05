@@ -1,7 +1,7 @@
 {
-  "version": "0286358a82c9be0ab1a3",
+  "version": "81bd2286b7b066cf9d6b",
   "scenario_id": "imperial_corridor_8km",
-  "bytes": 303263342,
+  "bytes": 303324933,
   "files": [
     {
       "path": "agents/demo_rev02/actors/actor-layer.js",
@@ -7800,13 +7800,13 @@
     },
     {
       "path": "viewer/3d/complete-detail-tiles.js",
-      "bytes": 9304,
-      "sha256": "9ab101efbe4e0da5c0a05a3ed9e7ba6a73a892db6e1739f508f99f7fb88136b4"
+      "bytes": 10265,
+      "sha256": "93e7c88d5687e4aa4cecbcc26f1a7939d138c891a705d4e07d3ecbf79a080b88"
     },
     {
       "path": "viewer/3d/corridor-context.js",
-      "bytes": 14149,
-      "sha256": "1d7182d64dd255631454ee6ff7fe85542db7d5780586effc000043b74545f63d"
+      "bytes": 18571,
+      "sha256": "1c6900a528cfb340e4aaa7099c65127fafb5a966ae47a248176a49c4bfd039f1"
     },
     {
       "path": "viewer/3d/corridor-signals.js",
@@ -7815,8 +7815,8 @@
     },
     {
       "path": "viewer/3d/corridor-terrain.js",
-      "bytes": 10779,
-      "sha256": "83be21c89c98a9fcf6c0e7ca6f4b3836312e246311be0600cc78dfd38381d614"
+      "bytes": 23064,
+      "sha256": "758b8752ab06832c69f8f1db75f932612bc4de68323812b1b81dd9107410ffe1"
     },
     {
       "path": "viewer/3d/corridor-vehicles.js",
@@ -7855,8 +7855,8 @@
     },
     {
       "path": "viewer/3d/ground-furniture.js",
-      "bytes": 3049,
-      "sha256": "06815acf7ad39e0ff69c1bc45450aab2cb6a3ae897f8a2e1664a2cc6fdf15e4c"
+      "bytes": 3342,
+      "sha256": "5c6f6a6233ead14e7b3181d99d61eb1c0303ba5ac086bbe8980229cbd9288a19"
     },
     {
       "path": "viewer/3d/ground-materials.js",
@@ -7875,8 +7875,8 @@
     },
     {
       "path": "viewer/3d/main.js",
-      "bytes": 148613,
-      "sha256": "44b01b4b27b0cad3dd0e9a31f9ba62a9f3f77f3da77499c960c5c82d55f66d7d"
+      "bytes": 149974,
+      "sha256": "f7572485ff0eddd20cc34d62653cb8f1d7e89a2b2656bc581de82fcf1eca36cd"
     },
     {
       "path": "viewer/3d/model-card.js",
@@ -7895,8 +7895,8 @@
     },
     {
       "path": "viewer/3d/navigation.js",
-      "bytes": 5856,
-      "sha256": "24897d74363d8a1c027c1022a0ff593a8d18263fdc0ecd20abad8c652d070c1a"
+      "bytes": 6487,
+      "sha256": "c349f0c9868187d6ca4a72d4a0a4f7d134eb4dae985f42bbab33f4405be17bc1"
     },
     {
       "path": "viewer/3d/opening.css",
@@ -7907,6 +7907,11 @@
       "path": "viewer/3d/opening.js",
       "bytes": 4057,
       "sha256": "a0f5d9d83e78e14803511febdff5bb4945d3a0c69fb8dceecde0bb765afd25c9"
+    },
+    {
+      "path": "viewer/3d/plant-texture.js",
+      "bytes": 2435,
+      "sha256": "108d26ae220f845b5693e356fef49ecdaed48361c54dc1d332ca9c4fb8b7f5a3"
     },
     {
       "path": "viewer/3d/proxy.js",
@@ -7934,6 +7939,26 @@
       "sha256": "58d2bcefd8786c568eb24648277a7db19d4b460ca14bb04bc8ddb51812e7cc4d"
     },
     {
+      "path": "viewer/3d/road-map.mjs",
+      "bytes": 12920,
+      "sha256": "3092f48b47e41bc4d0516f43dd9f666ec746a05c59a43bfe497eca95427cc875"
+    },
+    {
+      "path": "viewer/3d/road-network-index.mjs",
+      "bytes": 6212,
+      "sha256": "35e3e36a0a0c152023005648c4b98cedefea712871845b2b5cc9be0157eb309e"
+    },
+    {
+      "path": "viewer/3d/road-panel.css",
+      "bytes": 1506,
+      "sha256": "ace4121df5b4056718f547f377148f7e3ef5babc5463f307cc913740ece8526d"
+    },
+    {
+      "path": "viewer/3d/road-panel.mjs",
+      "bytes": 1795,
+      "sha256": "3027c880454016f6a44890531f3483cd3caa07bf9bd4ea51b960089c63c60f07"
+    },
+    {
       "path": "viewer/3d/shadow-codec.mjs",
       "bytes": 614,
       "sha256": "973645201fb5f80b2654178d046b7f6d72af065588efa9d6b8bbe90379c93649"
@@ -7952,6 +7977,11 @@
       "path": "viewer/3d/source-tree-assets.js",
       "bytes": 18531,
       "sha256": "83461d99c0291032266704e8b9bd19847dca5c868c2e0e0260ddc3c5c463e50c"
+    },
+    {
+      "path": "viewer/3d/street-trees.js",
+      "bytes": 7060,
+      "sha256": "e4947bfe04920841ce5e1d4139bd56342ac1638b81364a3e6697cc5797560abe"
     },
     {
       "path": "viewer/3d/style.css",
@@ -8045,8 +8075,8 @@
     },
     {
       "path": "viewer/3d/vector-landscape.js",
-      "bytes": 4296,
-      "sha256": "fde495dd441528c3fff03a82b1c1712e6b8ee581dc2bf4fcfc0bf98a3d64909c"
+      "bytes": 14006,
+      "sha256": "2d69c479c5319e65029b8804592bc1322e9606cb1d254e8206f3439e5dc8703e"
     },
     {
       "path": "viewer/3d/wind-uav-layer.js",
