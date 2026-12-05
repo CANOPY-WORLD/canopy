@@ -1,7 +1,7 @@
 {
-  "version": "ee5bc3e28e3eafb52f89",
+  "version": "81bd2286b7b066cf9d6b",
   "scenario_id": "imperial_corridor_8km",
-  "bytes": 303301618,
+  "bytes": 303324933,
   "files": [
     {
       "path": "agents/demo_rev02/actors/actor-layer.js",
@@ -7875,8 +7875,8 @@
     },
     {
       "path": "viewer/3d/main.js",
-      "bytes": 149092,
-      "sha256": "4399751a9dbb0e5675322417cc4b0c73ac9735786d88f115c401664abc82829a"
+      "bytes": 149974,
+      "sha256": "f7572485ff0eddd20cc34d62653cb8f1d7e89a2b2656bc581de82fcf1eca36cd"
     },
     {
       "path": "viewer/3d/model-card.js",
@@ -7937,6 +7937,26 @@
       "path": "viewer/3d/road-crossings.js",
       "bytes": 2367,
       "sha256": "58d2bcefd8786c568eb24648277a7db19d4b460ca14bb04bc8ddb51812e7cc4d"
+    },
+    {
+      "path": "viewer/3d/road-map.mjs",
+      "bytes": 12920,
+      "sha256": "3092f48b47e41bc4d0516f43dd9f666ec746a05c59a43bfe497eca95427cc875"
+    },
+    {
+      "path": "viewer/3d/road-network-index.mjs",
+      "bytes": 6212,
+      "sha256": "35e3e36a0a0c152023005648c4b98cedefea712871845b2b5cc9be0157eb309e"
+    },
+    {
+      "path": "viewer/3d/road-panel.css",
+      "bytes": 1506,
+      "sha256": "ace4121df5b4056718f547f377148f7e3ef5babc5463f307cc913740ece8526d"
+    },
+    {
+      "path": "viewer/3d/road-panel.mjs",
+      "bytes": 1795,
+      "sha256": "3027c880454016f6a44890531f3483cd3caa07bf9bd4ea51b960089c63c60f07"
     },
     {
       "path": "viewer/3d/shadow-codec.mjs",

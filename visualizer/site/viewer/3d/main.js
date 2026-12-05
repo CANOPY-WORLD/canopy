@@ -3192,6 +3192,32 @@ async function boot() {
   await dataReady;if(dataError)throw dataError;
   startCityLayers();
   await Promise.all([detailTiles?.complete,contextReady]);
+  if (SCENE.id === 'imperial_corridor_8km' && currentTerrain()) {
+    try {
+      const {installRoadPanel} = await import('./road-panel.mjs');
+      window.canopyRoadNames = installRoadPanel(window.viewer, currentTerrain(), (x,y,z) => {
+        // Match the native free-camera transition and dismiss any cutaway.
+        window.canopyLocalHealth?.setActive(false);
+        runCampus('overview');
+        navigation?.reset();
+        replayLayer?.stopShots();
+        flight = null;
+        ui.auto.checked = false;
+        tour.active = false;
+        tour.paused = true;
+        controls.enabled = true;
+        section = 'free';
+        camera.position.set(x+60,y+166,z+106);
+        controls.target.set(x,y,z);
+        controls.update();
+        setSectionUI();
+        invalidate();
+      });
+    } catch (error) {
+      console.warn('Road names unavailable',error);
+    }
+  }
+
   await localHealthReady;
   ui.loading.classList.add('hide');
   try { const saved = JSON.parse(sessionStorage.getItem('canopy-download-timing') || 'null'); if(saved && Date.now()-saved.finished<600000){ const seconds=Math.round((Date.now()-saved.started)/1000);const download=Math.round((saved.finished-saved.started)/1000);const note=document.createElement('div');note.textContent=`Ready in ${Math.floor(seconds/60)}m ${seconds%60}s · Download ${Math.floor(download/60)}m ${download%60}s`;note.style.cssText='position:fixed;bottom:90px;left:24px;padding:10px 14px;background:#142a32dd;color:#e4ebe4;font:12px system-ui;z-index:15;border-radius:6px';(document.getElementById('viewer-details') ?? document.body).append(note);setTimeout(()=>note.remove(),15000);sessionStorage.removeItem('canopy-download-timing');} } catch {}
