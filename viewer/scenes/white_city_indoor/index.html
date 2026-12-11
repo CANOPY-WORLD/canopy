@@ -20,6 +20,17 @@
   <div class="layout-actions"><button data-tour>Play demo</button><button data-undo>Undo</button><button data-reset>Reset</button></div>
   <output aria-live="polite"></output>
 </aside>
+<aside id="health-card" aria-labelledby="health-title" hidden>
+  <header><small>Synthetic replay</small><h1 id="health-title">Indoor health</h1></header>
+  <div class="health-time"><span data-value="activity"></span><span data-value="time"></span></div>
+  <h2>Breathing rate</h2>
+  <div><strong data-value="breathing"></strong> breaths/min</div><small data-value="sample"></small>
+  <dl><dt>Temperature</dt><dd data-value="temperature"></dd>
+    <dt>Relative humidity</dt><dd data-value="humidity"></dd>
+    <dt>PM2.5</dt><dd data-value="pm25"></dd></dl>
+  <small>Recorded exposure every second. Model output every five minutes.</small>
+  <a class="health-source" href="https://github.com/dodgykid101/indoor/blob/4396882365350f1104b547f99fc286a711abafd5/NOTICES.md" target="_blank" rel="noopener noreferrer">Recording source and notices</a>
+</aside>
 <aside id="model-card" aria-label="Ventilation model" hidden>
   <details open><summary></summary><span data-credit></span></details>
 </aside>
