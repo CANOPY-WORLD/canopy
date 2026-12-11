@@ -1,0 +1,5 @@
+#viewport, #viewport canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#status:not(:empty), #error:not([hidden]) { position: fixed; top: 75px; left: 50%; transform: translateX(-50%); background: #172c26; padding: 8px 14px; border-radius: 8px; }
+.top-tabs select { max-width: 12em; background: #203c38; color: #edfff8; border-radius: 6px; }
+#clock { white-space: nowrap; font-variant-numeric: tabular-nums; }
+#viewport { overflow: hidden; }

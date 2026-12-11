@@ -162,3 +162,11 @@ The [opt-in local Health view](../model/healthy_route/LOCAL_CITY.md) reuses the 
 The public Health widget replays a declared synthetic South Kensington result in the shared city scene. It uses the shared playback controls and compact model card; route calculation remains a local-only capability. See [Health usage and limits](../model/healthy_route/LOCAL_CITY.md).
 
 The public Health replay shows its recorded assessment in the existing collapsible model card, synchronized with the shared timeline. See [Health assessment presentation](docs/widget-model-cards.md#health-assessment-card).
+
+The public landing page offers London and the external [White City Indoor presentation](https://canopy-world.github.io/canopy/viewer/scenes/white_city_indoor/).
+The latter uses the shared scientific Viewer shell with the public widget controls.
+Its [presentation profile](../scenario/white_city_indoor/presentation/public-view.json) pins the office snapshot inventory.
+Only the selected layout, field plane or recording is fetched. Each resource is checked against its published SHA-256 before display.
+Ventilation uses six saved instants and the retained horizontal and vertical sections. Between samples the previous saved field remains visible.
+Acoustics displays qualified 2 m reconstruction cells on either saved height, or accumulated recorded sound paths on the survey clock.
+Flight replay interpolates the recorded ENU keys for each aircraft on the separate final-snapshot mission clock.

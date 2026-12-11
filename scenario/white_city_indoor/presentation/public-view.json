@@ -1,0 +1,7 @@
+{
+  "title": "White City Indoor",
+  "geometry": "models/office.glb",
+  "ventilation": "physics/ventilation/",
+  "acoustic": "context/acoustic-reconstruction.json",
+  "flight": "context/flight-replay.json"
+}
