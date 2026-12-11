@@ -27,9 +27,9 @@ try {
     },t);
     await ready();
   };
-  await select('People');
-  const duration = await page.$eval('#time',slider=>Number(slider.max));
-  assert(duration>28 && duration<30);
+  await page.waitForFunction(()=>document.querySelector('#play').textContent==='Pause' && Number(document.querySelector('#time').value)>0);
+  await page.click('#play');
+  assert.equal(await page.$eval('#time',slider=>Number(slider.max)),1200);
   const crop = {x:160,y:170,width:480,height:250};
   await seek(0);
   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
@@ -37,19 +37,21 @@ try {
   await seek(12);
   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
   assert.notDeepEqual(await page.screenshot({clip:crop}),first);
-  await select('Ventilation');
+  await select('Speed (m/s)');
   for (const t of [450,600,750,900,1200]) await seek(t);
   for (const axis of ['ew','ns']) {
     await page.select('[aria-label="Section orientation"]',axis);
     await ready();
   }
   assert.equal(requests.filter(url=>url.endsWith('.bin.zlib')).length,8);
+  for (const label of ['Temperature (°C)','Humidity (%)','CO₂ (ppm)','Q (s⁻²)','Vorticity (s⁻¹)']) await select(label);
   await select('Acoustics');
   assert.equal(await page.$eval('#play',button=>button.disabled),true);
   await page.select('[aria-label="Reconstruction height"]','1');
   await page.select('[aria-label="Acoustic view"]','pulses');
   await seek(1200);
-  await select('Flight replay');
+  await select('Overview');
+  await page.click('#play');
   await seek(0);
   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
   const parked = await page.screenshot({clip:crop});
@@ -60,7 +62,7 @@ try {
   await seek(1200);
   await page.click('#play');
   await page.waitForFunction(()=>Number(document.querySelector('#time').value)<1200);
-  await select('Overview');
+  await select('Acoustics');
   assert.equal(await page.$eval('#play',button=>button.disabled),true);
   await page.setViewport({width:390,height:844});
   await page.waitForFunction(()=>document.documentElement.scrollWidth<=innerWidth);

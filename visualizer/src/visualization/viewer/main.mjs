@@ -46,11 +46,11 @@ async function load(){
     const {mountSnapshot} = await import('./snapshot-view.mjs');
     snapshotView = await mountSnapshot({scene, invalidate, signal: abort.signal,
       fitBounds(bounds) { manifest = {spatial: {bounds_m: bounds}}; fit(); },
-      clock(min, max, rate) {
-        playing = false;
+      clock(min, max, rate, autoplay = false) {
+        playing = autoplay && !matchMedia('(prefers-reduced-motion: reduce)').matches;
         previous = 0;
         presentation.playback_rate = rate;
-        $('play').textContent = 'Play';
+        $('play').textContent = playing ? 'Pause' : 'Play';
         $('time').min = min;
         $('time').max = max;
         $('play').disabled = $('time').disabled = min === max;

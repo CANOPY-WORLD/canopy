@@ -126,32 +126,26 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
     status.textContent = 'Loading ' + name + '…';
     invalidate();
     try {
-      if (name === 'People') {
-        const action = mixer.clipAction(activity);
-        action.setLoop(THREE.LoopOnce,1);
-        action.clampWhenFinished = true;
-        action.reset().play();
-        seek = t => {
-          action.paused = false;
-          mixer.setTime(t);
-        };
-        clock(0,activity.duration,1);
-      } else if (name === 'Flight replay') {
+      if (name === 'Overview') {
         const {mission} = await json(profile.flight,local);
         local.throwIfAborted();
+        const playbackRate = 12;
+        if (activity) mixer.clipAction(activity).reset().play();
         const craft = mission.aircraft.map(({keys}, i) => {
           const marker = aircraftMarker(color(i,0,mission.aircraft.length));
           overlay.add(marker);
           return {keys,marker};
         });
         seek = t => {
+          // Illustrative walking repeats at its authored speed on the accelerated mission clock.
+          if (activity) mixer.setTime((t / playbackRate) % activity.duration);
           for (const {keys,marker} of craft) {
             const point = samplePosition(keys,t);
             marker.visible = Boolean(point);
             if (point) marker.position.set(point[0],point[2],-point[1]);
           }
         };
-        clock(0,mission.durationS,12);
+        clock(0,mission.durationS,playbackRate,true);
         seek(0);
       } else if (name === 'Acoustics') {
         const result = await json(profile.acoustic,local);
@@ -196,7 +190,7 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
           seek(0); invalidate();
         });
         draw();
-      } else if (name === 'Ventilation') {
+      } else if (Object.hasOwn(fields,name)) {
         const path = profile.ventilation;
         const [grid,times] = await Promise.all(['grid.json','times.json'].map(file=>json(path+file,local)));
         local.throwIfAborted();
@@ -218,7 +212,7 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
           pending?.abort();
           pending = new AbortController();
           const request = AbortSignal.any([local,pending.signal]);
-          const k = Number(height.value), field = metric.value, t = times[index];
+          const k = Number(height.value), field = name, t = times[index];
           const file = path+(index === last?'':'t'+t.step+'/')+axis.value+'-'+k+'.bin.zlib';
           clear(overlay); invalidate();
           status.textContent = 'Loading ventilation slice…';
@@ -268,7 +262,6 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
         });
         const height = selector('Section coordinate',[],draw);
         updateCuts();
-        const metric = selector('Ventilation field',grid.fieldOrder.map(f=>[f,fields[f]]),draw);
         seek = seconds => {
           const next = times.findLastIndex(t=>t.minutes*60 <= seconds);
           if (next >= 0 && next !== index) {index = next; updateCuts(); void draw();}
@@ -281,10 +274,10 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
       invalidate();
     } catch (error) { if (!local.aborted) report(error); }
   }
-  for (const name of ['Overview',...(activity ? ['People'] : []),'Ventilation','Acoustics','Flight replay']) {
+  for (const name of ['Overview',...Object.keys(fields),'Acoustics']) {
     const button = document.createElement('button');
     button.className = 'tab';
-    button.textContent = name;
+    button.textContent = fields[name] || name;
     button.onclick = () => select(name);
     tabs.append(button);
     buttons.set(name,button);

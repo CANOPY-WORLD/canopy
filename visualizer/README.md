@@ -170,4 +170,5 @@ Only the selected layout, field plane or recording is fetched. Each resource is 
 Ventilation uses six saved instants and the retained horizontal and vertical sections. Between samples the previous saved field remains visible.
 Acoustics displays qualified 2 m reconstruction cells on either saved height, or accumulated recorded sound paths on the survey clock.
 Flight replay interpolates the recorded ENU keys for each aircraft on the separate final-snapshot mission clock.
-The People tab plays the illustrative occupant animation embedded in the office GLB on its own clock. Flight replay uses colored quadcopter symbols at the recorded positions; the symbols do not represent aircraft dimensions or measured orientation.
+Overview automatically plays the aircraft mission at 12× speed with the illustrative office activity looping at its authored speed. Pause and seek control both. Reduced-motion preferences start the overview paused. Colored quadcopter symbols mark recorded positions and have illustrative dimensions and orientation.
+The six ventilation quantities have separate tabs with section and coordinate controls.
