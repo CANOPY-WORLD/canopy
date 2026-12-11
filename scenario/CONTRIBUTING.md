@@ -2,7 +2,7 @@
 
 [Component overview](README.md) · [All component standards](../model/docs/framework/contributing.md)
 
-This checkout has one curated Scenario: `imperial_corridor_8km`, the London 8 km case. South Kensington and White City are places within its context, not additional shipped Scenario entries. Synthetic examples belong to `model/tests/fixtures/` and disposable test workspaces.
+London Tube has an independent public presentation. This checkout has one curated scientific Scenario: `imperial_corridor_8km`, the London 8 km case. South Kensington and White City are places within its context, not additional shipped Scenario entries. Synthetic examples belong to `model/tests/fixtures/` and disposable test workspaces.
 
 ## Keep configuration declarative
 

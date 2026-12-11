@@ -1,7 +1,7 @@
 {
-  "version": "e863b3a1538d99c7c613",
+  "version": "d93e18747962e09d60a1",
   "scenario_id": "white_city_indoor",
-  "bytes": 562973274,
+  "bytes": 562980615,
   "files": [
     {
       "path": "scenario/white_city_indoor/data/manifest.json",
@@ -8485,8 +8485,8 @@
     },
     {
       "path": "src/visualization/public-scenes.json",
-      "bytes": 581,
-      "sha256": "4dd0f6c3d46c3535a8fc383afd70068145c36b3e5c97cf6e757b52ce71dd18aa"
+      "bytes": 894,
+      "sha256": "ceba752d6ddb82f897d003398fdfd989d8f1c3ec4849dcaaf2b6ed80bb611e1b"
     },
     {
       "path": "src/visualization/shared/camera-depth.mjs",
@@ -8642,6 +8642,11 @@
       "path": "src/visualization/viewer/style.css",
       "bytes": 3017,
       "sha256": "95e06ea172705687965f393e6475c02c2ee9ef37b1a2c2ca8947bc46d4b42818"
+    },
+    {
+      "path": "src/visualization/viewer/tube-surface.mjs",
+      "bytes": 7028,
+      "sha256": "3943e7f5a0cebcc2dc628c09af1f1050d7920a2e3a4d4c5ad6b4c171ec7c4d2d"
     },
     {
       "path": "src/visualization/widgets/binary.mjs",

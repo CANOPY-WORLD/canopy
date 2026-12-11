@@ -162,6 +162,8 @@ def frontend(root):
         route = f'viewer/scenes/{scene}/'
         reference = publication_reference(profile.parent.parent)
         config = json.loads(profile.read_bytes())
+        if 'entrypoint' in config:
+            continue
         files[route + 'profile.json'] = encode(dict(config, base=reference['base_url'],
             snapshot=reference['snapshot'], manifestSHA256=reference['manifest']['sha256']))
         files[route + 'index.html'] = (source / 'viewer/presentation.html').read_bytes()
@@ -187,6 +189,10 @@ def generated(root):
                  'download_manifest': 'download-manifests/' + scenario + '.json',
                  'snapshot': manifest.get('snapshot'), 'bytes': manifest['bytes'],
                  'files': len(manifest['files'])}
+        if 'entrypoint' in description:
+            if not reference or description.get('entrypoint') != 'publication_website':
+                raise ValueError(f'Invalid standalone Scenario presentation: {profile}')
+            entry['viewer_url'] = reference['website']
         if reference:
             remote_bases.append(reference['base_url'])
             remote_bases.extend(r['remote_base'] for r in resources.values() if r['scenario_id'] == scenario and r['remote_base'])

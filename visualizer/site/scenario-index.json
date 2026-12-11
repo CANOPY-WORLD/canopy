@@ -18,6 +18,20 @@
       "manifest_sha256": "023cdbea1de7e2d87916f548329e7959f64cc952da35b186884b54bf1cd19ada"
     },
     {
+      "id": "london_tube",
+      "title": "London Tube",
+      "viewer_url": "https://canopy-world.github.io/canopy-scenario-london-tube/",
+      "download_manifest": "download-manifests/london_tube.json",
+      "snapshot": "london-tube-single-entry-006",
+      "bytes": 77010564,
+      "files": 436,
+      "repository": "https://github.com/CANOPY-WORLD/canopy-scenario-london-tube",
+      "revision": "e181886bb9cf9f9ba450510fbd86a633fd33796c",
+      "data_website": "https://canopy-world.github.io/canopy-scenario-london-tube/",
+      "manifest_url": "https://canopy-world.github.io/canopy-scenario-london-tube/snapshots/london-tube-single-entry-006/manifest.json",
+      "manifest_sha256": "24cafe14a302be2437ed7ca73c47bb99509f16b92b6ae6f867306f3b1c94e897"
+    },
+    {
       "id": "white_city_indoor",
       "title": "White City Indoor",
       "viewer_url": "viewer/scenes/white_city_indoor/",

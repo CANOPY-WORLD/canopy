@@ -19,10 +19,19 @@ def main():
     curated = sorted(p.parent.name for p in (ROOT / 'scenario').glob('*/scenario.json'))
     require(curated == [SCENARIO], f'Expected one London Scenario, found {curated}')
     scene = read(ROOT / 'scenario' / SCENARIO / 'scenario.json')
-    for name, key in [('visualizer/site/scenes/index.json', 'id'),
-                      ('visualizer/src/visualization/public-scenes.json', 'scene_id')]:
+    for name, key, expected in [
+        ('visualizer/site/scenes/index.json', 'id', [SCENARIO]),
+        ('visualizer/src/visualization/public-scenes.json', 'scene_id', [SCENARIO, 'london_tube']),
+    ]:
         ids = [s[key] for s in read(ROOT / name)['scenes']]
-        require(ids == [SCENARIO], f'Unexpected public Scenario catalog: {name}: {ids}')
+        require(ids == expected, f'Unexpected public Scenario catalog: {name}: {ids}')
+    tube = ROOT / 'scenario/london_tube'
+    reference = read(tube / 'publication.json')
+    tube_view = read(tube / 'presentation/public-view.json')
+    published = read(ROOT / 'visualizer/src/visualization/public-scenes.json')['scenes']
+    require(tube_view['entrypoint'] == 'publication_website' and
+            any(s['scene_id'] == 'london_tube' and s['viewer_url'] == reference['website'] for s in published),
+            'London Tube selector must open its standalone page')
     catalog = read(CATALOG)
     references = {a['reference']: a for a in catalog['assets']}
     require(set(references) == set(scene['assets']), 'Review Asset references differ from scenario.json')
@@ -66,7 +75,7 @@ def main():
     if errors:
         print('\n'.join(errors), file=sys.stderr)
         return 1
-    print(f'Checked one London Scenario, {len(references)} Assets, '
+    print(f'Checked Imperial Corridor and the standalone London Tube publication, {len(references)} Assets, '
           f'{sum(len(m["methods"]) for m in data["models"])} Methods, schema mirrors and {len(docs)} English documents.')
     return 0
 

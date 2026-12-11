@@ -124,6 +124,20 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(index['scenarios'][0]['repository'], reference['repository'])
         self.assertEqual(report['bytes'], sum(p.stat().st_size for p in output.rglob('*') if p.is_file()))
 
+    def test_standalone_page_uses_the_declared_publication_website(self):
+        reference = self.remote()
+        self.frontend()
+        (self.data.parent / 'scenario.json').unlink()
+        profile = self.data.parent / 'presentation/public-view.json'
+        profile.parent.mkdir()
+        profile.write_text(json.dumps({'title': 'Transit', 'entrypoint': 'publication_website'}))
+        _, files, _, _ = pages.generated(self.root)
+        scene, = json.loads(files['scenario-index.json'])['scenarios']
+        self.assertEqual((scene['title'], scene['viewer_url']), ('Transit', reference['website']))
+        profile.write_text(json.dumps({'entrypoint': 'unknown'}))
+        with self.assertRaisesRegex(ValueError, 'Invalid standalone'):
+            pages.generated(self.root)
+
     def test_remote_reference_is_locked_to_the_manifest(self):
         self.remote()
         self.manifest['files'][0]['sha256'] = 'b' * 64

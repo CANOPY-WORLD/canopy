@@ -42,7 +42,7 @@ canopy-scenario-<name>/                # Independent repository
   tools/check_data.py                  # Standalone local snapshot verification
 ```
 
-London's `imperial_corridor_8km` remains the only curated Scenario. Future Scenarios can be registered without copying their data into Canopy or duplicating the Viewer. The data landing page opens the shared Viewer. A separately maintained external presentation can be linked from documentation, but the implemented detailed Viewer currently uses the declared snapshot resources.
+London's `imperial_corridor_8km` is the curated scientific Scenario. London Tube registers a standalone public presentation with its own Pages root. Future Scenarios can be registered without copying their data into Canopy or duplicating the Viewer. The data landing page opens the shared Viewer. A separately maintained external presentation can be linked from documentation, but the implemented detailed Viewer currently uses the declared snapshot resources.
 
 Private research bundles stay under the ignored `data_root`. Website builds never scan or include that directory, cache, credentials, recovery histories or the private Site's hosting identity. Independent storage does not change logical Scenario ownership or scientific Asset semantics.
 
