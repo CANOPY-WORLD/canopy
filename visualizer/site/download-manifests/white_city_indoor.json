@@ -1,7 +1,7 @@
 {
-  "version": "d93e18747962e09d60a1",
+  "version": "16d7bdef7b98dec12d9a",
   "scenario_id": "white_city_indoor",
-  "bytes": 562980615,
+  "bytes": 562989168,
   "files": [
     {
       "path": "scenario/white_city_indoor/data/manifest.json",
@@ -8609,6 +8609,11 @@
       "sha256": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f"
     },
     {
+      "path": "src/visualization/viewer/health-replay.mjs",
+      "bytes": 4133,
+      "sha256": "43fe602e85c5f43c13c29a3dfe6482b657c628c0f84376ee461b78e942d339aa"
+    },
+    {
       "path": "src/visualization/viewer/index.html",
       "bytes": 1441,
       "sha256": "b7745e684942a87e93fc8dc9cf74ecfc73e9b31416b325595be109f11e1ed9d5"
@@ -8620,23 +8625,23 @@
     },
     {
       "path": "src/visualization/viewer/main.mjs",
-      "bytes": 18392,
-      "sha256": "be7b54680b15d2111760809907744ce98dd6522644fe11b89ffd41ab008d8ae8"
+      "bytes": 18395,
+      "sha256": "edf3e99d5a05dfb13484a9e024b338c7ebc1a01fe9a7b0b5e2b6af58d94fc3e5"
     },
     {
       "path": "src/visualization/viewer/presentation.css",
-      "bytes": 2186,
-      "sha256": "48ce1f4ec19d6477abcb6a3eca801e8a2b9b329dcf724a647ce25314def1cf31"
+      "bytes": 3304,
+      "sha256": "7c8f183a283a3443feec71f9e47438da6d9ba793c355d04bdd7e4fc16f001777"
     },
     {
       "path": "src/visualization/viewer/presentation.html",
-      "bytes": 2015,
-      "sha256": "3dfeae27137d56c0944ba3df5f7a46eefff7fbbe8d4dce28269e12eb42776c74"
+      "bytes": 2865,
+      "sha256": "bfda67caba30211da61ccb581ffae3d7879dbf4e8ef2f528ecc07af130a20551"
     },
     {
       "path": "src/visualization/viewer/snapshot-view.mjs",
-      "bytes": 14502,
-      "sha256": "81bc1973dc6ab704eb01eb39a2f044b739767507b557403dc3fe71bb15457ba0"
+      "bytes": 15436,
+      "sha256": "4e8686cd9d9ee37451e387887239ff93f18e42d925e1fbb854cc7a48feb43aeb"
     },
     {
       "path": "src/visualization/viewer/style.css",
@@ -8700,13 +8705,13 @@
     },
     {
       "path": "viewer/scenes/white_city_indoor/index.html",
-      "bytes": 2015,
-      "sha256": "3dfeae27137d56c0944ba3df5f7a46eefff7fbbe8d4dce28269e12eb42776c74"
+      "bytes": 2865,
+      "sha256": "bfda67caba30211da61ccb581ffae3d7879dbf4e8ef2f528ecc07af130a20551"
     },
     {
       "path": "viewer/scenes/white_city_indoor/profile.json",
-      "bytes": 646,
-      "sha256": "d6fe72eea1253ebf8cf4c98a9f2ec3f288e25b882e801ea08ced19a0201438d0"
+      "bytes": 1311,
+      "sha256": "05db9f53634dfb509f55dfdb096dfa0c582f6315f90efc2abd788ad306c9b51c"
     }
   ]
 }
