@@ -7,5 +7,12 @@
   "ventilationCredit": {
     "model": "Neural physics model",
     "credit": "Produced by Boyang Chen"
+  },
+  "layoutProposal": {
+    "anchorENU": [
+      16.9,
+      8.4,
+      0.12
+    ]
   }
 }

@@ -75,7 +75,7 @@ function selector(label, entries, change) {
   return input;
 }
 
-export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal}) {
+export async function mountSnapshot({scene, renderer, camera, controls, fitBounds, clock, invalidate, signal}) {
   const response = await fetch(document.body.dataset.profile, {signal});
   if (!response.ok) throw Error('Cannot read the scene configuration');
   const profile = await response.json();
@@ -107,6 +107,7 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
   }
   const buttons = new Map();
   const cache = new Map();
+  const layoutSession = {history:[]};
   async function json(path, signal) {
     if (!cache.has(path)) cache.set(path, parse(await read(path, signal)));
     return cache.get(path);
@@ -153,6 +154,12 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
         };
         clock(0,mission.durationS,playbackRate,true);
         seek(0);
+      } else if (name === 'Layout studio') {
+        const {openLayoutDemo} = await import('./layout-demo.mjs');
+        local.throwIfAborted();
+        const close = openLayoutDemo({scene,office:gltf.scene,renderer,camera,controls,
+          anchor:profile.layoutProposal.anchorENU,invalidate,session:layoutSession});
+        local.addEventListener('abort',close,{once:true});
       } else if (name === 'Acoustics') {
         const result = await json(profile.acoustic,local);
         local.throwIfAborted();
@@ -280,7 +287,7 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
       invalidate();
     } catch (error) { if (!local.aborted) report(error); }
   }
-  for (const name of ['Overview',...Object.keys(fields),'Acoustics']) {
+  for (const name of ['Overview',...(profile.layoutProposal ? ['Layout studio'] : []),...Object.keys(fields),'Acoustics']) {
     const button = document.createElement('button');
     button.className = 'tab';
     button.textContent = fields[name] || name;
@@ -289,6 +296,6 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
     buttons.set(name,button);
   }
   signal.addEventListener('abort',()=>{controller?.abort();clear(overlay);},{once:true});
-  await select('Overview');
+  await select(profile.layoutProposal && new URLSearchParams(location.search).get('view')==='layout' ? 'Layout studio' : 'Overview');
   return {seek(t) { if (active) seek(t); }};
 }

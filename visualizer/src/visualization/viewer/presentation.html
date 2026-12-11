@@ -10,6 +10,16 @@
 <body class="widget-player" data-profile="profile.json">
 <main id="viewport" aria-label="Interactive 3D scene"></main>
 <nav class="hud top-tabs" id="tabs" aria-label="Widgets"></nav>
+<aside id="layout-editor" hidden aria-labelledby="layout-title">
+  <header><h1 id="layout-title">Layout studio</h1><p>Scripted agent demo · No live AI</p></header>
+  <form><label for="layout-command">Design instruction</label>
+    <textarea id="layout-command" rows="3" lang="en" spellcheck="false"></textarea>
+    <button class="apply" type="submit">Apply change</button>
+  </form>
+  <div data-presets aria-label="Example instructions"></div>
+  <div class="layout-actions"><button data-tour>Play demo</button><button data-undo>Undo</button><button data-reset>Reset</button></div>
+  <output aria-live="polite"></output>
+</aside>
 <aside id="model-card" aria-label="Ventilation model" hidden>
   <details open><summary></summary><span data-credit></span></details>
 </aside>

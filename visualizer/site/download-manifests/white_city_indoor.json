@@ -1,7 +1,7 @@
 {
-  "version": "5bc9b7de364cf315190f",
+  "version": "e863b3a1538d99c7c613",
   "scenario_id": "white_city_indoor",
-  "bytes": 562958460,
+  "bytes": 562973274,
   "files": [
     {
       "path": "scenario/white_city_indoor/data/manifest.json",
@@ -8614,24 +8614,29 @@
       "sha256": "b7745e684942a87e93fc8dc9cf74ecfc73e9b31416b325595be109f11e1ed9d5"
     },
     {
+      "path": "src/visualization/viewer/layout-demo.mjs",
+      "bytes": 11296,
+      "sha256": "aad6ae277a62d5f77668f2b8b36819e7bc75a868a1a4c215226f462f4d7bca18"
+    },
+    {
       "path": "src/visualization/viewer/main.mjs",
-      "bytes": 18309,
-      "sha256": "798c7a7c8d5d62a8c5e4c8dee576f6f6bbf537ed8d1561922f90835d0d19b360"
+      "bytes": 18392,
+      "sha256": "be7b54680b15d2111760809907744ce98dd6522644fe11b89ffd41ab008d8ae8"
     },
     {
       "path": "src/visualization/viewer/presentation.css",
-      "bytes": 700,
-      "sha256": "941fd230efbf52f70afdada4f8fd0846f70abb07167c7054b2ba8be36492b2c4"
+      "bytes": 2186,
+      "sha256": "48ce1f4ec19d6477abcb6a3eca801e8a2b9b329dcf724a647ce25314def1cf31"
     },
     {
       "path": "src/visualization/viewer/presentation.html",
-      "bytes": 1385,
-      "sha256": "ebf86eedded4bff0b11c53dd5be184b77ad1bf9b5026dbe03492ecd29ff68562"
+      "bytes": 2015,
+      "sha256": "3dfeae27137d56c0944ba3df5f7a46eefff7fbbe8d4dce28269e12eb42776c74"
     },
     {
       "path": "src/visualization/viewer/snapshot-view.mjs",
-      "bytes": 13899,
-      "sha256": "662958353ae9e9358f02b3e632852bd6a279293cdd5a8e90d4d0539544a368ea"
+      "bytes": 14502,
+      "sha256": "81bc1973dc6ab704eb01eb39a2f044b739767507b557403dc3fe71bb15457ba0"
     },
     {
       "path": "src/visualization/viewer/style.css",
@@ -8690,13 +8695,13 @@
     },
     {
       "path": "viewer/scenes/white_city_indoor/index.html",
-      "bytes": 1385,
-      "sha256": "ebf86eedded4bff0b11c53dd5be184b77ad1bf9b5026dbe03492ecd29ff68562"
+      "bytes": 2015,
+      "sha256": "3dfeae27137d56c0944ba3df5f7a46eefff7fbbe8d4dce28269e12eb42776c74"
     },
     {
       "path": "viewer/scenes/white_city_indoor/profile.json",
-      "bytes": 560,
-      "sha256": "e720d42fde50cb8566050ba73d87583af4a97f8cc67489c3485f8d40877f689d"
+      "bytes": 646,
+      "sha256": "d6fe72eea1253ebf8cf4c98a9f2ec3f288e25b882e801ea08ced19a0201438d0"
     }
   ]
 }

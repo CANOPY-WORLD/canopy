@@ -22,7 +22,7 @@ function invalidate(){dirty=true;if(!disposed&&!document.hidden&&!animationId)an
 controls.addEventListener('change',invalidate);
 // Context restoration rebuilds GPU resources but needs a new on-demand frame.
 renderer.domElement.addEventListener('webglcontextrestored',invalidate);
-const resize=new ResizeObserver(()=>{const {width,height}=viewport.getBoundingClientRect();camera.aspect=width/height;camera.updateProjectionMatrix();renderer.setSize(width,height);if(snapshotView)fit();invalidate();});resize.observe(viewport);
+const resize=new ResizeObserver(()=>{const {width,height}=viewport.getBoundingClientRect();camera.aspect=width/height;camera.updateProjectionMatrix();renderer.setSize(width,height);if(snapshotView && !document.body.classList.contains("editing-layout"))fit();invalidate();});resize.observe(viewport);
 function fit(){if(!manifest)return;const {min,max}=manifest.spatial.bounds_m;const center=min.map((v,i)=>(v+max[i])/2),span=Math.max(...max.map((v,i)=>v-min[i]),1);controls.target.set(...enuToWorld(center));const radius=Math.hypot(...max.map((v,i)=>v-min[i]))/2||1;const halfFov=Math.min(camera.fov*Math.PI/360,Math.atan(Math.tan(camera.fov*Math.PI/360)*camera.aspect));const distance=radius/Math.sin(halfFov)*1.15;camera.position.copy(controls.target).add(new THREE.Vector3(1,.85,1).normalize().multiplyScalar(distance));camera.near=Math.max(span/10000,.001);camera.far=span*100;camera.updateProjectionMatrix();controls.update();}
 function setTime(value){snapshotView?.seek(Number(value));$('time').value=value;$('clock').textContent=presentation.time_unit==='model_year'?`${(Number(value)/presentation.year_seconds).toFixed(2)} 模型年`:`${Number(value).toFixed(2)} s`;widgets.forEach(w=>{if(w.layer.sampling!=='static'||w.layer.kind==='time_series')w.setTime(Number(value)-(w.timeOffset||0));});invalidate();}
 $('time').addEventListener('input',()=>setTime($('time').value));
@@ -44,7 +44,7 @@ async function json(url){const response=await fetch(url,{signal:abort.signal});i
 async function load(){
   if (document.body.dataset.profile) {
     const {mountSnapshot} = await import('./snapshot-view.mjs');
-    snapshotView = await mountSnapshot({scene, invalidate, signal: abort.signal,
+    snapshotView = await mountSnapshot({scene, renderer, camera, controls, invalidate, signal: abort.signal,
       fitBounds(bounds) { manifest = {spatial: {bounds_m: bounds}}; fit(); },
       clock(min, max, rate, autoplay = false) {
         playing = autoplay && !matchMedia('(prefers-reduced-motion: reduce)').matches;

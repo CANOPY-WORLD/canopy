@@ -21,7 +21,7 @@ try {
       .find(button=>button.textContent===text).click(),label);
     await ready();
     const card = await page.$eval('#model-card',node=>({visible:node.getClientRects().length>0,text:node.innerText}));
-    assert.equal(card.visible,!['Overview','Acoustics'].includes(label));
+    assert.equal(card.visible,!['Overview','Acoustics','Layout studio'].includes(label));
     if (card.visible) assert.match(card.text,/Neural physics model\s+Produced by Boyang Chen/);
   };
   const seek = async t => {
@@ -67,6 +67,28 @@ try {
   await page.waitForFunction(()=>Number(document.querySelector('#time').value)<1200);
   await select('Acoustics');
   assert.equal(await page.$eval('#play',button=>button.disabled),true);
+  await select('Layout studio');
+  const editor = '#layout-editor';
+  const snapshot = async () => {
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+    return page.screenshot({clip:{x:360,y:100,width:400,height:440}});
+  };
+  let before = await snapshot();
+  for (const command of ['Replace the table with a round oak table.', 'Make the chairs curved and blue.',
+    'Move the table and chairs east by 0.6 m.', 'Scale the table and chairs to 115%.',
+    'Could we ask it to re-design the kitchen to make it look spectacular somehow?']) {
+    await page.$eval(editor+' textarea',(el,value)=>el.value=value,command);
+    await page.click(editor+' .apply');
+    assert.match(await page.$eval(editor+' output',el=>el.textContent),/^Applied/);
+    const after = await snapshot();
+    assert(!after.equals(before),'Expected a visible 3D change: '+command);
+    before=after;
+  }
+  await page.click('[data-undo]');
+  assert(!(await snapshot()).equals(before));
+  await page.click('[data-reset]');
+  await select('Overview');
+  assert(!(await page.$eval(editor,el=>el.getClientRects().length)));
   await page.setViewport({width:390,height:844});
   await page.waitForFunction(()=>document.documentElement.scrollWidth<=innerWidth);
   assert.deepEqual(errors,[]);
