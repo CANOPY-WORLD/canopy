@@ -21,7 +21,7 @@ try {
       .find(button=>button.textContent===text).click(),label);
     await ready();
     const card = await page.$eval('#model-card',node=>({visible:node.getClientRects().length>0,text:node.innerText}));
-    assert.equal(card.visible,!['Overview','Acoustics','Layout studio'].includes(label));
+    assert.equal(card.visible,!['Overview','Acoustics','Layout studio','Health'].includes(label));
     if (card.visible) assert.match(card.text,/Neural physics model\s+Produced by Boyang Chen/);
   };
   const seek = async t => {
@@ -67,6 +67,19 @@ try {
   await page.waitForFunction(()=>Number(document.querySelector('#time').value)<1200);
   await select('Acoustics');
   assert.equal(await page.$eval('#play',button=>button.disabled),true);
+  assert(!requests.some(url=>url.endsWith('/recording.json')));
+  await select('Health');
+  await page.waitForFunction(()=>Number(document.querySelector('#time').value)>0);
+  await page.click('#play');
+  const healthValue = key => page.$eval('#health-card [data-value='+key+']',el=>el.textContent);
+  await seek(0);
+  assert.equal(await healthValue('pm25'),'6.0 µg/m³');
+  await seek(299);
+  assert.equal(await healthValue('sample'),'Initial value at 0:00');
+  await seek(300);
+  assert.equal(await healthValue('breathing'),'16.4');
+  await seek(1800);
+  assert.equal(await healthValue('breathing'),'16.6');
   await select('Layout studio');
   const editor = '#layout-editor';
   const snapshot = async () => {

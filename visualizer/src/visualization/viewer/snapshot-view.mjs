@@ -4,8 +4,8 @@ import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
 import {assetURL} from '../shared/time.mjs';
 
-async function verified(url, hash, signal) {
-  const response = await fetch(url, {signal, credentials: 'omit'});
+async function verified(url, hash, signal, redirect = 'follow') {
+  const response = await fetch(url, {signal, credentials: 'omit', redirect});
   if (!response.ok) throw Error(`Cannot load ${url}: HTTP ${response.status}`);
   const bytes = await response.arrayBuffer();
   const digest = await crypto.subtle.digest('SHA-256', bytes);
@@ -154,6 +154,18 @@ export async function mountSnapshot({scene, renderer, camera, controls, fitBound
         };
         clock(0,mission.durationS,playbackRate,true);
         seek(0);
+      } else if (name === 'Health') {
+        const config = profile.healthReplay;
+        const {mountHealth} = await import('./health-replay.mjs');
+        const url = new URL(config.url,location.href);
+        if (url.origin !== location.origin && (url.protocol !== 'https:' || url.username || url.password ||
+            !/^[0-9a-f]{40}$/.test(config.sourceRevision) || !url.pathname.split('/').includes(config.sourceRevision)))
+          throw Error('Health recording must use a pinned HTTPS revision');
+        const recording = parse(await verified(url,config.sha256,local,'error'));
+        local.throwIfAborted();
+        seek = mountHealth({recording,config,camera,controls,overlay,signal:local});
+        clock(0,recording.duration_s,12,true);
+        seek(0);
       } else if (name === 'Layout studio') {
         const {openLayoutDemo} = await import('./layout-demo.mjs');
         local.throwIfAborted();
@@ -287,7 +299,7 @@ export async function mountSnapshot({scene, renderer, camera, controls, fitBound
       invalidate();
     } catch (error) { if (!local.aborted) report(error); }
   }
-  for (const name of ['Overview',...(profile.layoutProposal ? ['Layout studio'] : []),...Object.keys(fields),'Acoustics']) {
+  for (const name of ['Overview',...(profile.healthReplay ? ['Health'] : []),...(profile.layoutProposal ? ['Layout studio'] : []),...Object.keys(fields),'Acoustics']) {
     const button = document.createElement('button');
     button.className = 'tab';
     button.textContent = fields[name] || name;
@@ -296,6 +308,7 @@ export async function mountSnapshot({scene, renderer, camera, controls, fitBound
     buttons.set(name,button);
   }
   signal.addEventListener('abort',()=>{controller?.abort();clear(overlay);},{once:true});
-  await select(profile.layoutProposal && new URLSearchParams(location.search).get('view')==='layout' ? 'Layout studio' : 'Overview');
+  const requested=new URLSearchParams(location.search).get('view');
+  await select(requested==='health' && profile.healthReplay ? 'Health' : requested==='layout' && profile.layoutProposal ? 'Layout studio' : 'Overview');
   return {seek(t) { if (active) seek(t); }};
 }
