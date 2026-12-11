@@ -163,7 +163,7 @@ export async function mountSnapshot({scene, renderer, camera, controls, fitBound
           throw Error('Health recording must use a pinned HTTPS revision');
         const recording = parse(await verified(url,config.sha256,local,'error'));
         local.throwIfAborted();
-        seek = mountHealth({recording,config,camera,controls,overlay,signal:local});
+        seek = mountHealth({recording,config,camera,controls,overlay,signal:local,invalidate});
         clock(0,recording.duration_s,12,true);
         seek(0);
       } else if (name === 'Layout studio') {

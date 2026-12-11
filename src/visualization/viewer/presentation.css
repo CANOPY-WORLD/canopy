@@ -47,3 +47,8 @@
 }
 
 .health-source { display:block; margin-top:8px; font-size:12px; color:#c2e8b4; }
+
+.cohort-picker { display:grid;grid-template-columns:repeat(6,1fr);gap:3px;margin:8px 0; }
+.cohort-picker button,.cohort-badge { background:var(--person-color);color:white;border:1px solid #16352c;border-radius:6px;cursor:pointer;font:600 13px system-ui;min-height:27px; }
+.cohort-picker [aria-pressed=true],.cohort-badge[aria-pressed=true] {outline:2px solid #f1ebbd;outline-offset:1px;}
+.cohort-badge { position:absolute;transform:translate(-50%,-100%);min-width:25px;padding:2px;z-index:2; }
