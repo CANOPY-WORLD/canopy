@@ -1,0 +1,21 @@
+{
+  "title": "White City Indoor",
+  "geometry": "models/office.glb",
+  "ventilation": "physics/ventilation/",
+  "acoustic": "context/acoustic-reconstruction.json",
+  "flight": "context/flight-replay.json",
+  "ventilationCredit": {
+    "model": "Neural physics model",
+    "credit": "Produced by Boyang Chen"
+  },
+  "layoutProposal": {
+    "anchorENU": [
+      16.9,
+      8.4,
+      0.12
+    ]
+  },
+  "base": "https://canopy-world.github.io/canopy-scenario-white-city-indoor/snapshots/office-floor-six-times-v1/",
+  "snapshot": "office-floor-six-times-v1",
+  "manifestSHA256": "18a2f8c20a53202f749769ef53803d436868ffe5de69fcb5a7f416c783947217"
+}
