@@ -1,7 +1,7 @@
 {
-  "version": "9ad7a0092717e97a7dc6",
+  "version": "5031544d40206a88a72e",
   "scenario_id": "imperial_corridor_8km",
-  "bytes": 303650004,
+  "bytes": 303769077,
   "files": [
     {
       "path": "agents/demo_rev02/actors/actor-layer.js",
@@ -86,12 +86,12 @@
     {
       "path": "asset-router.js",
       "bytes": 6285,
-      "sha256": "bef6357e6d0c052ee48b287e165131e5321961197b418e1a09db93ad99319d2d"
+      "sha256": "69972618bcf89df42456a883242e886a02115097fe093b20bee3fc1536a5b6e6"
     },
     {
       "path": "asset-sources.json",
-      "bytes": 715355,
-      "sha256": "b41144690b2fdf03229325da6e85e6fa6a233d199e09149e343ce92f6f189850"
+      "bytes": 833117,
+      "sha256": "9e0069a82cc8f819cf79434204daaf0f747dc587afc351da94b1a75b908d39df"
     },
     {
       "path": "assets/uav-wavepde-4m-20261111/config.json",
@@ -140,18 +140,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 1285,
-      "sha256": "751e92f2b2855648b333217334856c5e0926027f419344e7a5b42f32c0c56c3a"
+      "bytes": 1377,
+      "sha256": "dd8b121cd06c51d7b185f2c50ee6942dfe7a0d7cade8245a7d30b28e3ee83509"
     },
     {
       "path": "preload.js",
-      "bytes": 8447,
-      "sha256": "7d2fa2bccaff0d60864e4fbb92fb2459a263b4f5d54b54ca7c359425eaf7834e"
+      "bytes": 8580,
+      "sha256": "8c918b27638335449457a68e70404ac10309a782e243283e8c5f4df57d89ca6e"
     },
     {
       "path": "scenario-index.json",
-      "bytes": 1754,
-      "sha256": "59c6490c10fe01896e3873271987a66c6d1cd3b49ac1ba4864892cfd6122b5bc"
+      "bytes": 2527,
+      "sha256": "56183139808e9da7108a2f899970f15028bfa22cf20d0038742be051eb408672"
     },
     {
       "path": "scenario/imperial_corridor_8km/data/manifest.json",
@@ -3205,8 +3205,8 @@
     },
     {
       "path": "src/visualization/public-scenes.json",
-      "bytes": 581,
-      "sha256": "4dd0f6c3d46c3535a8fc383afd70068145c36b3e5c97cf6e757b52ce71dd18aa"
+      "bytes": 894,
+      "sha256": "ceba752d6ddb82f897d003398fdfd989d8f1c3ec4849dcaaf2b6ed80bb611e1b"
     },
     {
       "path": "src/visualization/shared/camera-depth.mjs",
