@@ -13,7 +13,10 @@
     <div class="canopy-logo" aria-label="Canopy">CANOPY<span aria-hidden="true"></span></div>
     <h1 id="loading-scenario">Opening scenario</h1>
     <p id="loading-description">Preparing the selected scenario.</p>
-    <nav aria-label="Other scenarios"><a class="scenario-link" href="https://canopy-world.github.io/canopy-scenario-london-tube/">Explore London Tube ↗</a></nav>
+    <nav id="scene-picker" aria-label="Choose a scenario" hidden>
+      <a href="?scene=imperial_corridor_8km">Imperial Corridor</a> <a href="viewer/scenes/white_city_indoor/">White City Indoor</a>
+      <a href="https://canopy-world.github.io/canopy-scenario-london-tube/">London Tube</a>
+    </nav>
     <div class="loading-progress">
       <span id="loading-title" class="loading-sr-only">Preparing scenario</span>
       <div class="track" role="progressbar" aria-label="Scenario download"><div id="bar"></div></div>

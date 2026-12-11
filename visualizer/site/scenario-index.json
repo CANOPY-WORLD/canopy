@@ -30,6 +30,20 @@
       "data_website": "https://canopy-world.github.io/canopy-scenario-london-tube/",
       "manifest_url": "https://canopy-world.github.io/canopy-scenario-london-tube/snapshots/london-tube-single-entry-006/manifest.json",
       "manifest_sha256": "24cafe14a302be2437ed7ca73c47bb99509f16b92b6ae6f867306f3b1c94e897"
+    },
+    {
+      "id": "white_city_indoor",
+      "title": "White City Indoor",
+      "viewer_url": "viewer/scenes/white_city_indoor/",
+      "download_manifest": "download-manifests/white_city_indoor.json",
+      "snapshot": "office-floor-six-times-v1",
+      "bytes": 559194539,
+      "files": 1680,
+      "repository": "https://github.com/CANOPY-WORLD/canopy-scenario-white-city-indoor",
+      "revision": "b6b8a53be2560aeeaf789c96629c0e2877d6a0d0",
+      "data_website": "https://canopy-world.github.io/canopy-scenario-white-city-indoor/",
+      "manifest_url": "https://canopy-world.github.io/canopy-scenario-white-city-indoor/snapshots/office-floor-six-times-v1/manifest.json",
+      "manifest_sha256": "18a2f8c20a53202f749769ef53803d436868ffe5de69fcb5a7f416c783947217"
     }
   ]
 }

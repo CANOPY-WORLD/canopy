@@ -1,7 +1,7 @@
 {
-  "version": "4887d02fcf25e5d0e834",
+  "version": "d3183902dfd8ba0f3d68",
   "scenario_id": "london_tube",
-  "bytes": 81585643,
+  "bytes": 81972159,
   "files": [
     {
       "path": "agents/demo_rev02/actors/actor-layer.js",
@@ -66,12 +66,12 @@
     {
       "path": "asset-router.js",
       "bytes": 6285,
-      "sha256": "20eafe61751d34fc8922961181de3281b1d9b40ee65a5e548a57dffd5d1e91df"
+      "sha256": "69972618bcf89df42456a883242e886a02115097fe093b20bee3fc1536a5b6e6"
     },
     {
       "path": "asset-sources.json",
-      "bytes": 474894,
-      "sha256": "114aff7a609192dcdd973c8ef42577455844aa85621167000fbeb6d255206cce"
+      "bytes": 833117,
+      "sha256": "9e0069a82cc8f819cf79434204daaf0f747dc587afc351da94b1a75b908d39df"
     },
     {
       "path": "guide/app.js",
@@ -100,18 +100,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 1240,
-      "sha256": "af39daf8a915e0fc87d6047c2e990c3aa6f613e237a14954341a29756a2324e4"
+      "bytes": 1377,
+      "sha256": "dd8b121cd06c51d7b185f2c50ee6942dfe7a0d7cade8245a7d30b28e3ee83509"
     },
     {
       "path": "preload.js",
-      "bytes": 8068,
-      "sha256": "c8045c93de80048c0272fb8a427caf810f4ca1fd17b13e99b77ec65c785f70dc"
+      "bytes": 8580,
+      "sha256": "8c918b27638335449457a68e70404ac10309a782e243283e8c5f4df57d89ca6e"
     },
     {
       "path": "scenario-index.json",
-      "bytes": 1749,
-      "sha256": "fafff7d0b8bbaaaafb2b36bd1132a48c9280a7b50cbee36286b9e3999ff05949"
+      "bytes": 2527,
+      "sha256": "56183139808e9da7108a2f899970f15028bfa22cf20d0038742be051eb408672"
     },
     {
       "path": "scenario/london_tube/data/manifest.json",
@@ -2384,6 +2384,31 @@
       "sha256": "ceba752d6ddb82f897d003398fdfd989d8f1c3ec4849dcaaf2b6ed80bb611e1b"
     },
     {
+      "path": "src/visualization/shared/camera-depth.mjs",
+      "bytes": 1143,
+      "sha256": "f45a3e4774911f94c7f079d2d2bcf715edf3e9a52422df12833af19996f34c7f"
+    },
+    {
+      "path": "src/visualization/shared/complete-detail-tiles.js",
+      "bytes": 2726,
+      "sha256": "d5871f696b6533e4781a2ded1deba4fe614b2c06e1cbf318fd277edddbe2106b"
+    },
+    {
+      "path": "src/visualization/shared/corridor-context.js",
+      "bytes": 7091,
+      "sha256": "77131b3576c4dc3333e9624ad761dffd2b36035543ac85e21b7e73bf9ea1d910"
+    },
+    {
+      "path": "src/visualization/shared/field-colorbar.mjs",
+      "bytes": 6488,
+      "sha256": "f149178c64284fc2db7cd124523b8f923b2253c8e53c30e26b2796bb20a6868f"
+    },
+    {
+      "path": "src/visualization/shared/npy.mjs",
+      "bytes": 3686,
+      "sha256": "17848dd265f208e27b1436c8482ea42462db79e57b8c338458d2271ff1b11cd4"
+    },
+    {
       "path": "src/visualization/shared/scenario-tabs.css",
       "bytes": 728,
       "sha256": "38b946757ca0f7d71e75ca1bdca62eef4b04f8c9d784b174a6a372b302ea9019"
@@ -2392,6 +2417,21 @@
       "path": "src/visualization/shared/scenario-tabs.mjs",
       "bytes": 1509,
       "sha256": "34a331422d75f5167b2cae35a3d3f1e98184c8859c8dfcb81440bb3467a7ee2a"
+    },
+    {
+      "path": "src/visualization/shared/static-batches.mjs",
+      "bytes": 2905,
+      "sha256": "441b31fc67dc9fc6d7168587d0ea65e8926281c0d93f492421cb2e8da712aee8"
+    },
+    {
+      "path": "src/visualization/shared/thermal-slice-layout.mjs",
+      "bytes": 829,
+      "sha256": "387251482ca8ebb4aab23b01321b5eb3d64da8602eb0ddfa972166bf290057d1"
+    },
+    {
+      "path": "src/visualization/shared/time.mjs",
+      "bytes": 1863,
+      "sha256": "0b9a7f2e1dbc0ac8bfb720f81ba9cf91a65f3d5be4889bb8300786ba82b966fe"
     },
     {
       "path": "vendor/three/LICENSE",
@@ -2595,8 +2635,8 @@
     },
     {
       "path": "viewer/3d/opening.css",
-      "bytes": 2727,
-      "sha256": "3bdaceb454fa7779e19ed5e9d22910722fa547ea1d184207c0ea20c8771b9a39"
+      "bytes": 2862,
+      "sha256": "1f00d587c84801f43b8d9b8f340076aff03b9c16d01132d0ed85fcaa0bebf209"
     },
     {
       "path": "viewer/3d/opening.js",

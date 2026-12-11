@@ -33,4 +33,5 @@
   #loading .track:not([aria-valuenow]) #bar { animation: none; transform: translateX(90%); }
 }
 
-#loading .scenario-link { color: #d5e5ca; text-underline-offset: .2em; }
+#scene-picker { display: flex; flex-wrap: wrap; gap: 10px; }
+#scene-picker a { padding: 10px 16px; border: 1px solid #5c7c68; border-radius: 6px; color: #e9f0e5; background: #24443b; text-decoration: none; }
