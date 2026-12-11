@@ -1,7 +1,7 @@
 {
-  "version": "0286358a82c9be0ab1a3",
+  "version": "2eb40c19f4b37eec89dd",
   "scenario_id": "imperial_corridor_8km",
-  "bytes": 303263342,
+  "bytes": 303382561,
   "files": [
     {
       "path": "agents/demo_rev02/actors/actor-layer.js",
@@ -86,12 +86,12 @@
     {
       "path": "asset-router.js",
       "bytes": 6285,
-      "sha256": "33986270d10a4f01250b9b6ffbb03764f95e9cedda98d2bb32fa4060b600f119"
+      "sha256": "20eafe61751d34fc8922961181de3281b1d9b40ee65a5e548a57dffd5d1e91df"
     },
     {
       "path": "asset-sources.json",
-      "bytes": 357132,
-      "sha256": "cfb16b37528a6483c6828e16c60131a0748af050d2a6270ac2cff4a59bdb56f4"
+      "bytes": 474894,
+      "sha256": "114aff7a609192dcdd973c8ef42577455844aa85621167000fbeb6d255206cce"
     },
     {
       "path": "assets/uav-wavepde-4m-20261111/config.json",
@@ -140,18 +140,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 1076,
-      "sha256": "07ca4a95549ca0a8042bce03b6b1f4b2bbc8403125aa1f95ddb280888f09ec11"
+      "bytes": 1240,
+      "sha256": "af39daf8a915e0fc87d6047c2e990c3aa6f613e237a14954341a29756a2324e4"
     },
     {
       "path": "preload.js",
-      "bytes": 7935,
-      "sha256": "49f454b04c256d4d9ef9e44b044dad6b408e00fd13942422f6af5e104f81fe40"
+      "bytes": 8068,
+      "sha256": "c8045c93de80048c0272fb8a427caf810f4ca1fd17b13e99b77ec65c785f70dc"
     },
     {
       "path": "scenario-index.json",
-      "bytes": 976,
-      "sha256": "409d3b91254d9045d614982e0755edcdeb62e429bfb9520b9f8c6191760b428f"
+      "bytes": 1749,
+      "sha256": "fafff7d0b8bbaaaafb2b36bd1132a48c9280a7b50cbee36286b9e3999ff05949"
     },
     {
       "path": "scenario/imperial_corridor_8km/data/manifest.json",
@@ -3205,8 +3205,8 @@
     },
     {
       "path": "src/visualization/public-scenes.json",
-      "bytes": 581,
-      "sha256": "4dd0f6c3d46c3535a8fc383afd70068145c36b3e5c97cf6e757b52ce71dd18aa"
+      "bytes": 894,
+      "sha256": "ceba752d6ddb82f897d003398fdfd989d8f1c3ec4849dcaaf2b6ed80bb611e1b"
     },
     {
       "path": "src/visualization/shared/scenario-tabs.css",
@@ -7900,8 +7900,8 @@
     },
     {
       "path": "viewer/3d/opening.css",
-      "bytes": 2653,
-      "sha256": "e0a5a3b5cb973218dfeef8764738489e821c859f705c03baffff01e55e37883c"
+      "bytes": 2727,
+      "sha256": "3bdaceb454fa7779e19ed5e9d22910722fa547ea1d184207c0ea20c8771b9a39"
     },
     {
       "path": "viewer/3d/opening.js",

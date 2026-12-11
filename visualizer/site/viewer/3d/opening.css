@@ -32,3 +32,5 @@
 @media (prefers-reduced-motion: reduce) {
   #loading .track:not([aria-valuenow]) #bar { animation: none; transform: translateX(90%); }
 }
+
+#loading .scenario-link { color: #d5e5ca; text-underline-offset: .2em; }

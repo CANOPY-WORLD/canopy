@@ -39,7 +39,7 @@ The complete schema is [scenario-v2.schema.json](../asset/schemas/scenario-v2.sc
 ```text
 scenario/
   imperial_corridor_8km/
-    scenario.json             # The only curated Scenario
+    scenario.json             # The curated scientific Scenario
     migration.json            # Import provenance
     asset-catalog.json        # Generated review metadata, no raw payloads
     publication.json          # Data repository, pinned revision and snapshot URL
@@ -57,7 +57,7 @@ View is the `visualization` section of a Scenario, not a fourth core data concep
 
 ## Work with the London case
 
-The only curated Scenario is [Imperial Corridor, London](imperial_corridor_8km/README.md). Its nine registered Assets include seven historical bundles and two crop/solar verification bundles; the standard view selects nine historical layers.
+The curated scientific Scenario is [Imperial Corridor, London](imperial_corridor_8km/README.md). Its nine registered Assets include seven historical bundles and two crop/solar verification bundles; the standard view selects nine historical layers.
 
 ```sh
 canopy --root . validate imperial_corridor_8km
@@ -69,3 +69,5 @@ Metadata is included in Git. Private retained payloads must be supplied locally 
 ## Development fixtures
 
 Small protocol examples and Method request templates live under [model/tests/fixtures](../model/tests/fixtures/README.md). Run `python model/tools/run_example.py` to create a synthetic example in a disposable metadata workspace under cache. It prints the workspace path for subsequent `canopy --root ...` commands. Synthetic tests do not add entries to the curated London catalog.
+
+[London Tube](london_tube/README.md) has its own public entrypoint and snapshot.

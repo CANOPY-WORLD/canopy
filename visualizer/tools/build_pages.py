@@ -76,7 +76,8 @@ def publications(root):
         if (manifest.get('schema_version') not in ('1.0.0', '1.1.0') or
                 manifest.get('kind') != 'canopy.publication' or
                 manifest.get('scenario_id') != scenario or
-                not (data_root.parent / 'scenario.json').is_file()):
+                not ((data_root.parent / 'scenario.json').is_file() or
+                     (reference and (data_root.parent / 'presentation/public-view.json').is_file()))):
             raise ValueError(f'Invalid public Scenario manifest: {manifest_path}')
         if reference and reference['snapshot'] != manifest.get('snapshot'):
             raise ValueError('Publication reference and manifest snapshots disagree')
@@ -164,7 +165,8 @@ def generated(root):
     scenarios, remote_bases = [], []
     for scenario in sorted({r['scenario_id'] for r in resources.values()}):
         scenario_root = root / 'scenario' / scenario
-        description = json.loads((scenario_root / 'scenario.json').read_bytes())
+        profile = scenario_root / 'presentation/public-view.json'
+        description = json.loads((profile if profile.is_file() else scenario_root / 'scenario.json').read_bytes())
         manifest = json.loads((scenario_root / 'data/manifest.json').read_bytes())
         reference = publication_reference(scenario_root)
         entry = {'id': scenario, 'title': description.get('title', scenario),
@@ -172,6 +174,10 @@ def generated(root):
                  'download_manifest': 'download-manifests/' + scenario + '.json',
                  'snapshot': manifest.get('snapshot'), 'bytes': manifest['bytes'],
                  'files': len(manifest['files'])}
+        if profile.is_file():
+            if not reference or description.get('entrypoint') != 'publication_website':
+                raise ValueError(f'Invalid standalone Scenario presentation: {profile}')
+            entry['viewer_url'] = reference['website']
         if reference:
             remote_bases.append(reference['base_url'])
             remote_bases.extend(r['remote_base'] for r in resources.values() if r['scenario_id'] == scenario and r['remote_base'])
@@ -196,7 +202,10 @@ def generated(root):
               if not (name.startswith('viewer/demos/') and name.endswith('.mp4'))]
     downloads = {}
     for scenario in scenarios:
-        inventory = shared + [{'path': name, 'bytes': record['bytes'], 'sha256': record['sha256']}
+        own_metadata = 'scenario/' + scenario['id'] + '/'
+        common = [item for item in shared if not item['path'].startswith('scenario/')
+                  or item['path'].startswith(own_metadata)]
+        inventory = common + [{'path': name, 'bytes': record['bytes'], 'sha256': record['sha256']}
                               for name, record in resources.items() if record['scenario_id'] == scenario['id']]
         inventory.sort(key=lambda f: f['path'])
         version = hashlib.sha256(encode(inventory)).hexdigest()[:20]
