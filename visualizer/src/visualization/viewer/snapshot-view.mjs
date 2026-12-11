@@ -45,6 +45,27 @@ function clear(group) {
   group.clear();
 }
 
+// A display symbol, independent of the simulated aircraft footprint.
+function aircraftMarker(tint) {
+  const marker = new THREE.Group();
+  const material = new THREE.MeshBasicMaterial({color:tint,depthTest:false});
+  const body = new THREE.Mesh(new THREE.BoxGeometry(.28,.14,.44),material);
+  marker.add(body);
+  for (const angle of [Math.PI/4,-Math.PI/4]) {
+    const arm = new THREE.Mesh(new THREE.BoxGeometry(1.05,.07,.08),material);
+    arm.rotation.y = angle;
+    marker.add(arm);
+  }
+  for (const x of [-.37,.37]) for (const z of [-.37,.37]) {
+    const rotor = new THREE.Mesh(new THREE.TorusGeometry(.21,.045,6,18),material);
+    rotor.rotation.x = Math.PI/2;
+    rotor.position.set(x,.08,z);
+    marker.add(rotor);
+  }
+  marker.traverse(object => {object.renderOrder = 2;});
+  return marker;
+}
+
 function selector(label, entries, change) {
   const input = document.createElement('select');
   input.setAttribute('aria-label', label);
@@ -70,6 +91,8 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
   const gltf = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
     .parseAsync(await read(profile.geometry, signal), '');
   scene.add(gltf.scene);
+  const mixer = new THREE.AnimationMixer(gltf.scene);
+  const activity = gltf.animations[0];
   const box = new THREE.Box3().setFromObject(gltf.scene);
   fitBounds({min:[box.min.x,-box.max.z,box.min.y],max:[box.max.x,-box.min.z,box.max.y]});
 
@@ -90,6 +113,7 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
     controller?.abort();
     controller = new AbortController();
     const local = controller.signal;
+    mixer.stopAllAction();
     active = name;
     seek = () => {};
     clock(0,0,1);
@@ -102,13 +126,21 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
     status.textContent = 'Loading ' + name + '…';
     invalidate();
     try {
-      if (name === 'Flight replay') {
+      if (name === 'People') {
+        const action = mixer.clipAction(activity);
+        action.setLoop(THREE.LoopOnce,1);
+        action.clampWhenFinished = true;
+        action.reset().play();
+        seek = t => {
+          action.paused = false;
+          mixer.setTime(t);
+        };
+        clock(0,activity.duration,1);
+      } else if (name === 'Flight replay') {
         const {mission} = await json(profile.flight,local);
         local.throwIfAborted();
         const craft = mission.aircraft.map(({keys}, i) => {
-          const marker = new THREE.Mesh(new THREE.SphereGeometry(.32,12,8),
-            new THREE.MeshBasicMaterial({color:color(i,0,mission.aircraft.length),depthTest:false}));
-          marker.renderOrder = 2;
+          const marker = aircraftMarker(color(i,0,mission.aircraft.length));
           overlay.add(marker);
           return {keys,marker};
         });
@@ -249,7 +281,7 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
       invalidate();
     } catch (error) { if (!local.aborted) report(error); }
   }
-  for (const name of ['Overview','Ventilation','Acoustics','Flight replay']) {
+  for (const name of ['Overview',...(activity ? ['People'] : []),'Ventilation','Acoustics','Flight replay']) {
     const button = document.createElement('button');
     button.className = 'tab';
     button.textContent = name;

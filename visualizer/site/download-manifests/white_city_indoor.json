@@ -1,7 +1,7 @@
 {
-  "version": "2af018bb0d929ecbcb83",
+  "version": "1b0f56433355277f8830",
   "scenario_id": "white_city_indoor",
-  "bytes": 562956421,
+  "bytes": 562957577,
   "files": [
     {
       "path": "scenario/white_city_indoor/data/manifest.json",
@@ -8630,8 +8630,8 @@
     },
     {
       "path": "src/visualization/viewer/snapshot-view.mjs",
-      "bytes": 12577,
-      "sha256": "2906399b819186b1387496be935094db995ffa6c67782da8c174a17bdaf45712"
+      "bytes": 13733,
+      "sha256": "2cac2920d25d1f1042e686078e4ed619608d71a972c09b48e65c20d576106b7b"
     },
     {
       "path": "src/visualization/viewer/style.css",

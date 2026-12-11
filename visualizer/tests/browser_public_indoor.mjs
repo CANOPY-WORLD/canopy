@@ -27,6 +27,16 @@ try {
     },t);
     await ready();
   };
+  await select('People');
+  const duration = await page.$eval('#time',slider=>Number(slider.max));
+  assert(duration>28 && duration<30);
+  const crop = {x:160,y:170,width:480,height:250};
+  await seek(0);
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  const first = await page.screenshot({clip:crop});
+  await seek(12);
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  assert.notDeepEqual(await page.screenshot({clip:crop}),first);
   await select('Ventilation');
   for (const t of [450,600,750,900,1200]) await seek(t);
   for (const axis of ['ew','ns']) {
@@ -40,6 +50,13 @@ try {
   await page.select('[aria-label="Acoustic view"]','pulses');
   await seek(1200);
   await select('Flight replay');
+  await seek(0);
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  const parked = await page.screenshot({clip:crop});
+  await page.click('#play');
+  await page.waitForFunction(()=>Number(document.querySelector('#time').value)>10);
+  await page.click('#play');
+  assert.notDeepEqual(await page.screenshot({clip:crop}),parked);
   await seek(1200);
   await page.click('#play');
   await page.waitForFunction(()=>Number(document.querySelector('#time').value)<1200);
