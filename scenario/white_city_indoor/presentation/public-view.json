@@ -16,8 +16,8 @@
     ]
   },
   "healthReplay": {
-    "url": "https://raw.githubusercontent.com/dodgykid101/indoor/4396882365350f1104b547f99fc286a711abafd5/data/indoor-demo/recording.json",
-    "sha256": "01f88594327bbf8ff52b27c055847f9f119da220c120f7ba50b932cdcdf2a710",
+    "url": "https://raw.githubusercontent.com/CANOPY-WORLD/canopy-scenario-white-city-indoor/789140d0bdfa6b366fbcd71f25bb19f67ac0552c/snapshots/office-health-six-v1/health/cohort.json",
+    "sha256": "3fde91e151055870b4030eb27cbe6fd065955e6acf72484d2a71951f4e34d49c",
     "officeToCorridor": [
       0.9985806687251433,
       0.0,
@@ -37,6 +37,6 @@
       1.0
     ],
     "floorY": 32.267796516331146,
-    "sourceRevision": "4396882365350f1104b547f99fc286a711abafd5"
+    "sourceRevision": "789140d0bdfa6b366fbcd71f25bb19f67ac0552c"
   }
 }

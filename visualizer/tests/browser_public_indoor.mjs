@@ -67,19 +67,24 @@ try {
   await page.waitForFunction(()=>Number(document.querySelector('#time').value)<1200);
   await select('Acoustics');
   assert.equal(await page.$eval('#play',button=>button.disabled),true);
-  assert(!requests.some(url=>url.endsWith('/recording.json')));
+  assert(!requests.some(url=>url.endsWith('/cohort.json')));
   await select('Health');
   await page.waitForFunction(()=>Number(document.querySelector('#time').value)>0);
   await page.click('#play');
   const healthValue = key => page.$eval('#health-card [data-value='+key+']',el=>el.textContent);
   await seek(0);
-  assert.equal(await healthValue('pm25'),'6.0 µg/m³');
-  await seek(299);
-  assert.equal(await healthValue('sample'),'Initial value at 0:00');
-  await seek(300);
-  assert.equal(await healthValue('breathing'),'16.4');
+  await page.click('.cohort-badge[aria-label="Follow Person B"]');
+  assert.equal(await page.$eval('.cohort-picker [aria-pressed=true]',el=>el.textContent),'B');
+  await seek(600);
+  const expected = [["a", "13.7", "22.0"], ["b", "16.1", "20.0"], ["c", "17.8", "33.9"], ["d", "21.0", "21.8"], ["e", "16.8", "20.0"], ["f", "15.4", "33.7"]];
+  for (const [id,rate,temp] of expected) {
+    await page.click('.cohort-picker [aria-label="Follow Person '+id.toUpperCase()+'"]');
+    assert.equal(await healthValue('breathing'),rate);
+    assert.equal(await healthValue('temperature'),temp+' °C');
+    assert.equal(await page.$eval('#time',el=>el.value),'600');
+  }
   await seek(1800);
-  assert.equal(await healthValue('breathing'),'16.6');
+  assert.equal(await healthValue('sample'),'Prediction at 30:00');
   await select('Layout studio');
   const editor = '#layout-editor';
   const snapshot = async () => {

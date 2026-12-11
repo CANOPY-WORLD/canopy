@@ -1,7 +1,7 @@
 {
-  "version": "16d7bdef7b98dec12d9a",
+  "version": "1f8304a13c960b56e71f",
   "scenario_id": "white_city_indoor",
-  "bytes": 562989168,
+  "bytes": 562992232,
   "files": [
     {
       "path": "scenario/white_city_indoor/data/manifest.json",
@@ -8610,8 +8610,8 @@
     },
     {
       "path": "src/visualization/viewer/health-replay.mjs",
-      "bytes": 4133,
-      "sha256": "43fe602e85c5f43c13c29a3dfe6482b657c628c0f84376ee461b78e942d339aa"
+      "bytes": 6653,
+      "sha256": "7cec8ea54148de232cf26ba56405a85bf8b30fea0d5ee19406589aa3d38cea15"
     },
     {
       "path": "src/visualization/viewer/index.html",
@@ -8630,18 +8630,18 @@
     },
     {
       "path": "src/visualization/viewer/presentation.css",
-      "bytes": 3304,
-      "sha256": "7c8f183a283a3443feec71f9e47438da6d9ba793c355d04bdd7e4fc16f001777"
+      "bytes": 3799,
+      "sha256": "75c442248320a1c957efafa46fdecac3d30800da5d252d87a471a672d5b6b956"
     },
     {
       "path": "src/visualization/viewer/presentation.html",
-      "bytes": 2865,
-      "sha256": "bfda67caba30211da61ccb581ffae3d7879dbf4e8ef2f528ecc07af130a20551"
+      "bytes": 2861,
+      "sha256": "d75411850c80335dfe43827c6c7b878c4e8ad68083a8c4890840d49e0ae0203e"
     },
     {
       "path": "src/visualization/viewer/snapshot-view.mjs",
-      "bytes": 15436,
-      "sha256": "4e8686cd9d9ee37451e387887239ff93f18e42d925e1fbb854cc7a48feb43aeb"
+      "bytes": 15447,
+      "sha256": "f3171b6a5420d128840124ce53a09718f9366b4431fdd5fc32b5ff3d14bcb25b"
     },
     {
       "path": "src/visualization/viewer/style.css",
@@ -8705,13 +8705,13 @@
     },
     {
       "path": "viewer/scenes/white_city_indoor/index.html",
-      "bytes": 2865,
-      "sha256": "bfda67caba30211da61ccb581ffae3d7879dbf4e8ef2f528ecc07af130a20551"
+      "bytes": 2861,
+      "sha256": "d75411850c80335dfe43827c6c7b878c4e8ad68083a8c4890840d49e0ae0203e"
     },
     {
       "path": "viewer/scenes/white_city_indoor/profile.json",
-      "bytes": 1311,
-      "sha256": "05db9f53634dfb509f55dfdb096dfa0c582f6315f90efc2abd788ad306c9b51c"
+      "bytes": 1357,
+      "sha256": "262344c9c3a2ad6a1465da44c61ed5f81f4a43e5c7b1c6d62e34c16e36249e43"
     }
   ]
 }
