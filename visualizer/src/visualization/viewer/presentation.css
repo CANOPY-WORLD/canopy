@@ -1,0 +1,31 @@
+#viewport, #viewport canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#status:not(:empty), #error:not([hidden]) { position: fixed; top: 75px; left: 50%; transform: translateX(-50%); background: #172c26; padding: 8px 14px; border-radius: 8px; }
+.top-tabs select { max-width: 12em; background: #203c38; color: #edfff8; border-radius: 6px; }
+#clock { white-space: nowrap; font-variant-numeric: tabular-nums; }
+#viewport { overflow: hidden; }
+#model-card { top: max(76px, calc(env(safe-area-inset-top) + 70px)); width: max-content; }
+#model-card details { border: 0; padding: 0; }
+#model-card summary { font-weight: 600; }
+#model-card [data-credit] { color: #c7d7ce; }
+.editing-layout { --editor-width: clamp(240px, 25vw, 350px); }
+.editing-layout #viewport { left: var(--editor-width); width: calc(100% - var(--editor-width)); }
+.editing-layout .timebar { display:none; }
+#layout-editor { position:fixed; left:0; top:76px; bottom:16px; z-index:12; width:var(--editor-width); padding:24px;
+  overflow:auto; border-right:1px solid #455c52; background:#182c26; color:#edf5ef; }
+#layout-editor h1 { font:500 24px/1.2 system-ui; margin:0; }
+#layout-editor header p, #layout-editor output { color:#b5cbbd; font-size:12px; }
+#layout-editor form { display:grid; gap:8px; margin:24px 0 14px; }
+#layout-editor textarea { resize:vertical; min-height:64px; background:#10231d; color:inherit; border:1px solid #526d60;
+  border-radius:8px; padding:10px; font:inherit; }
+#layout-editor button { font:inherit; cursor:pointer; color:inherit; background:#254237; border:1px solid #536f60;
+  border-radius:6px; padding:7px 10px; }
+#layout-editor .apply { background:#b7d4a9; color:#14271d; font-weight:600; }
+#layout-editor [data-presets], .layout-actions { display:flex; flex-wrap:wrap; gap:6px; }
+.layout-actions { margin:16px 0; }
+#layout-editor button:disabled { opacity:.45; }
+#layout-editor :focus-visible { outline:2px solid #c2edba; }
+@media(max-width:650px) {
+  .editing-layout #viewport { left:0; width:100%; height:55%; }
+  #layout-editor { top:55%; bottom:0; width:100%; border-top:1px solid #526d60; padding:14px; }
+  #layout-editor form { margin:10px 0; }
+}

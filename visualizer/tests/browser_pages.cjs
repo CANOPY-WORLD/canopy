@@ -74,6 +74,7 @@ const puppeteer = require(process.env.PUPPETEER_MODULE || 'puppeteer-core');
       await page.screenshot({path:'cache/qa/pages/london-desktop.png'});
     }
     await page.goto(base.href, {waitUntil:'domcontentloaded'});
+    await page.click('#scene-picker a[href*=imperial_corridor]');
     await page.waitForFunction(() => location.pathname.endsWith('/viewer/3d/') ||
       (document.getElementById('resume') && !document.getElementById('resume').hidden), {timeout: 360000});
     assert(new URL(page.url()).pathname.endsWith('/viewer/3d/'), await page.$eval('#pct', e => e.textContent).catch(() => 'Download failed'));

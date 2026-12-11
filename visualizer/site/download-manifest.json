@@ -1,7 +1,7 @@
 {
-  "version": "0286358a82c9be0ab1a3",
+  "version": "9ad7a0092717e97a7dc6",
   "scenario_id": "imperial_corridor_8km",
-  "bytes": 303263342,
+  "bytes": 303650004,
   "files": [
     {
       "path": "agents/demo_rev02/actors/actor-layer.js",
@@ -86,12 +86,12 @@
     {
       "path": "asset-router.js",
       "bytes": 6285,
-      "sha256": "33986270d10a4f01250b9b6ffbb03764f95e9cedda98d2bb32fa4060b600f119"
+      "sha256": "bef6357e6d0c052ee48b287e165131e5321961197b418e1a09db93ad99319d2d"
     },
     {
       "path": "asset-sources.json",
-      "bytes": 357132,
-      "sha256": "cfb16b37528a6483c6828e16c60131a0748af050d2a6270ac2cff4a59bdb56f4"
+      "bytes": 715355,
+      "sha256": "b41144690b2fdf03229325da6e85e6fa6a233d199e09149e343ce92f6f189850"
     },
     {
       "path": "assets/uav-wavepde-4m-20261111/config.json",
@@ -140,18 +140,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 1076,
-      "sha256": "07ca4a95549ca0a8042bce03b6b1f4b2bbc8403125aa1f95ddb280888f09ec11"
+      "bytes": 1285,
+      "sha256": "751e92f2b2855648b333217334856c5e0926027f419344e7a5b42f32c0c56c3a"
     },
     {
       "path": "preload.js",
-      "bytes": 7935,
-      "sha256": "49f454b04c256d4d9ef9e44b044dad6b408e00fd13942422f6af5e104f81fe40"
+      "bytes": 8447,
+      "sha256": "7d2fa2bccaff0d60864e4fbb92fb2459a263b4f5d54b54ca7c359425eaf7834e"
     },
     {
       "path": "scenario-index.json",
-      "bytes": 976,
-      "sha256": "409d3b91254d9045d614982e0755edcdeb62e429bfb9520b9f8c6191760b428f"
+      "bytes": 1754,
+      "sha256": "59c6490c10fe01896e3873271987a66c6d1cd3b49ac1ba4864892cfd6122b5bc"
     },
     {
       "path": "scenario/imperial_corridor_8km/data/manifest.json",
@@ -3209,6 +3209,31 @@
       "sha256": "4dd0f6c3d46c3535a8fc383afd70068145c36b3e5c97cf6e757b52ce71dd18aa"
     },
     {
+      "path": "src/visualization/shared/camera-depth.mjs",
+      "bytes": 1143,
+      "sha256": "f45a3e4774911f94c7f079d2d2bcf715edf3e9a52422df12833af19996f34c7f"
+    },
+    {
+      "path": "src/visualization/shared/complete-detail-tiles.js",
+      "bytes": 2726,
+      "sha256": "d5871f696b6533e4781a2ded1deba4fe614b2c06e1cbf318fd277edddbe2106b"
+    },
+    {
+      "path": "src/visualization/shared/corridor-context.js",
+      "bytes": 7091,
+      "sha256": "77131b3576c4dc3333e9624ad761dffd2b36035543ac85e21b7e73bf9ea1d910"
+    },
+    {
+      "path": "src/visualization/shared/field-colorbar.mjs",
+      "bytes": 6488,
+      "sha256": "f149178c64284fc2db7cd124523b8f923b2253c8e53c30e26b2796bb20a6868f"
+    },
+    {
+      "path": "src/visualization/shared/npy.mjs",
+      "bytes": 3686,
+      "sha256": "17848dd265f208e27b1436c8482ea42462db79e57b8c338458d2271ff1b11cd4"
+    },
+    {
       "path": "src/visualization/shared/scenario-tabs.css",
       "bytes": 728,
       "sha256": "38b946757ca0f7d71e75ca1bdca62eef4b04f8c9d784b174a6a372b302ea9019"
@@ -3217,6 +3242,21 @@
       "path": "src/visualization/shared/scenario-tabs.mjs",
       "bytes": 1509,
       "sha256": "34a331422d75f5167b2cae35a3d3f1e98184c8859c8dfcb81440bb3467a7ee2a"
+    },
+    {
+      "path": "src/visualization/shared/static-batches.mjs",
+      "bytes": 2905,
+      "sha256": "441b31fc67dc9fc6d7168587d0ea65e8926281c0d93f492421cb2e8da712aee8"
+    },
+    {
+      "path": "src/visualization/shared/thermal-slice-layout.mjs",
+      "bytes": 829,
+      "sha256": "387251482ca8ebb4aab23b01321b5eb3d64da8602eb0ddfa972166bf290057d1"
+    },
+    {
+      "path": "src/visualization/shared/time.mjs",
+      "bytes": 1863,
+      "sha256": "0b9a7f2e1dbc0ac8bfb720f81ba9cf91a65f3d5be4889bb8300786ba82b966fe"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/index.json",
@@ -7900,8 +7940,8 @@
     },
     {
       "path": "viewer/3d/opening.css",
-      "bytes": 2653,
-      "sha256": "e0a5a3b5cb973218dfeef8764738489e821c859f705c03baffff01e55e37883c"
+      "bytes": 2862,
+      "sha256": "1f00d587c84801f43b8d9b8f340076aff03b9c16d01132d0ed85fcaa0bebf209"
     },
     {
       "path": "viewer/3d/opening.js",
