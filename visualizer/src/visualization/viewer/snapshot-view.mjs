@@ -100,6 +100,11 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
   scene.add(overlay);
   const status = document.querySelector('#status'), tabs = document.querySelector('#tabs');
   let active, controller, seek = () => {};
+  const card = document.querySelector('#model-card');
+  if (profile.ventilationCredit) {
+    card.querySelector('summary').textContent = profile.ventilationCredit.model;
+    card.querySelector('[data-credit]').textContent = profile.ventilationCredit.credit;
+  }
   const buttons = new Map();
   const cache = new Map();
   async function json(path, signal) {
@@ -115,6 +120,7 @@ export async function mountSnapshot({scene, fitBounds, clock, invalidate, signal
     const local = controller.signal;
     mixer.stopAllAction();
     active = name;
+    card.hidden = !(profile.ventilationCredit && Object.hasOwn(fields,name));
     seek = () => {};
     clock(0,0,1);
     clear(overlay);

@@ -3,3 +3,7 @@
 .top-tabs select { max-width: 12em; background: #203c38; color: #edfff8; border-radius: 6px; }
 #clock { white-space: nowrap; font-variant-numeric: tabular-nums; }
 #viewport { overflow: hidden; }
+#model-card { top: max(76px, calc(env(safe-area-inset-top) + 70px)); width: max-content; }
+#model-card details { border: 0; padding: 0; }
+#model-card summary { font-weight: 600; }
+#model-card [data-credit] { color: #c7d7ce; }

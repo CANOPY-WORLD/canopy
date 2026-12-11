@@ -20,6 +20,9 @@ try {
     await page.evaluate(text => [...document.querySelectorAll('#tabs button')]
       .find(button=>button.textContent===text).click(),label);
     await ready();
+    const card = await page.$eval('#model-card',node=>({visible:node.getClientRects().length>0,text:node.innerText}));
+    assert.equal(card.visible,!['Overview','Acoustics'].includes(label));
+    if (card.visible) assert.match(card.text,/Neural physics model\s+Produced by Boyang Chen/);
   };
   const seek = async t => {
     await page.$eval('#time',(slider,t)=>{

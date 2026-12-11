@@ -3,5 +3,9 @@
   "geometry": "models/office.glb",
   "ventilation": "physics/ventilation/",
   "acoustic": "context/acoustic-reconstruction.json",
-  "flight": "context/flight-replay.json"
+  "flight": "context/flight-replay.json",
+  "ventilationCredit": {
+    "model": "Neural physics model",
+    "credit": "Produced by Boyang Chen"
+  }
 }

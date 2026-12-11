@@ -1,7 +1,7 @@
 {
-  "version": "acd87d6b685da8464de2",
+  "version": "5bc9b7de364cf315190f",
   "scenario_id": "white_city_indoor",
-  "bytes": 562957503,
+  "bytes": 562958460,
   "files": [
     {
       "path": "scenario/white_city_indoor/data/manifest.json",
@@ -8620,18 +8620,18 @@
     },
     {
       "path": "src/visualization/viewer/presentation.css",
-      "bytes": 474,
-      "sha256": "8a56a110bac9b1f2591277e0add4310793b1ed30ec2b4868791804b2440f7e92"
+      "bytes": 700,
+      "sha256": "941fd230efbf52f70afdada4f8fd0846f70abb07167c7054b2ba8be36492b2c4"
     },
     {
       "path": "src/visualization/viewer/presentation.html",
-      "bytes": 1243,
-      "sha256": "07ff6ca0e45900babd07bca72ebe30a68183f71acf235741defa07d650b27dbd"
+      "bytes": 1385,
+      "sha256": "ebf86eedded4bff0b11c53dd5be184b77ad1bf9b5026dbe03492ecd29ff68562"
     },
     {
       "path": "src/visualization/viewer/snapshot-view.mjs",
-      "bytes": 13559,
-      "sha256": "c89339c2c12904c3cdae8613ca83e2329b8458f5fbac5229b0ab687bb46e7c87"
+      "bytes": 13899,
+      "sha256": "662958353ae9e9358f02b3e632852bd6a279293cdd5a8e90d4d0539544a368ea"
     },
     {
       "path": "src/visualization/viewer/style.css",
@@ -8690,13 +8690,13 @@
     },
     {
       "path": "viewer/scenes/white_city_indoor/index.html",
-      "bytes": 1243,
-      "sha256": "07ff6ca0e45900babd07bca72ebe30a68183f71acf235741defa07d650b27dbd"
+      "bytes": 1385,
+      "sha256": "ebf86eedded4bff0b11c53dd5be184b77ad1bf9b5026dbe03492ecd29ff68562"
     },
     {
       "path": "viewer/scenes/white_city_indoor/profile.json",
-      "bytes": 453,
-      "sha256": "d8bfeb8120b3ea0b74ed91b5cdfba6e99f325f45565c8e9205e5e1a3badeb74c"
+      "bytes": 560,
+      "sha256": "e720d42fde50cb8566050ba73d87583af4a97f8cc67489c3485f8d40877f689d"
     }
   ]
 }
