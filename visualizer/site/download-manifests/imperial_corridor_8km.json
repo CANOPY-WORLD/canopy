@@ -1,7 +1,7 @@
 {
-  "version": "ffcb65630ae915c20c65",
+  "version": "11d7a33a6dd52dd11c8d",
   "scenario_id": "imperial_corridor_8km",
-  "bytes": 365309951,
+  "bytes": 365815686,
   "files": [
     {
       "path": "agents/auspex/bird.glb",
@@ -106,12 +106,12 @@
     {
       "path": "asset-router.js",
       "bytes": 6285,
-      "sha256": "6109017e69b2900bdce0b39b57cf2189b5f17c465a65065d7ceb40d50ec889d5"
+      "sha256": "d4f2f535cd88a572eec9ae97d707784bfcfa0012a4ed9f3899a1a997af53fa15"
     },
     {
       "path": "asset-sources.json",
-      "bytes": 362325,
-      "sha256": "061bb710d9b378b3a935c2a71f1263d7cf050d9b5acb067705c5bd08890efd19"
+      "bytes": 838310,
+      "sha256": "64effb08e3880ede39939b1b20b118b850bb0d4dbe79f919a7420fe32f93ef5f"
     },
     {
       "path": "assets/birds/README.txt",
@@ -220,18 +220,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 1076,
-      "sha256": "07ca4a95549ca0a8042bce03b6b1f4b2bbc8403125aa1f95ddb280888f09ec11"
+      "bytes": 1377,
+      "sha256": "dd8b121cd06c51d7b185f2c50ee6942dfe7a0d7cade8245a7d30b28e3ee83509"
     },
     {
       "path": "preload.js",
-      "bytes": 7935,
-      "sha256": "49f454b04c256d4d9ef9e44b044dad6b408e00fd13942422f6af5e104f81fe40"
+      "bytes": 8580,
+      "sha256": "8c918b27638335449457a68e70404ac10309a782e243283e8c5f4df57d89ca6e"
     },
     {
       "path": "scenario-index.json",
-      "bytes": 976,
-      "sha256": "7c3abba6122e85d212b951e2929c731c6b850fb20bc16b53990214155014cd31"
+      "bytes": 2527,
+      "sha256": "c4cff6f8544d2198b0623de88148cf314cf2a18817981bab20c9cafdbad1b54f"
     },
     {
       "path": "scenario/imperial_corridor_8km/data/manifest.json",
@@ -3345,8 +3345,33 @@
     },
     {
       "path": "src/visualization/public-scenes.json",
-      "bytes": 581,
-      "sha256": "4dd0f6c3d46c3535a8fc383afd70068145c36b3e5c97cf6e757b52ce71dd18aa"
+      "bytes": 894,
+      "sha256": "ceba752d6ddb82f897d003398fdfd989d8f1c3ec4849dcaaf2b6ed80bb611e1b"
+    },
+    {
+      "path": "src/visualization/shared/camera-depth.mjs",
+      "bytes": 1143,
+      "sha256": "f45a3e4774911f94c7f079d2d2bcf715edf3e9a52422df12833af19996f34c7f"
+    },
+    {
+      "path": "src/visualization/shared/complete-detail-tiles.js",
+      "bytes": 2726,
+      "sha256": "d5871f696b6533e4781a2ded1deba4fe614b2c06e1cbf318fd277edddbe2106b"
+    },
+    {
+      "path": "src/visualization/shared/corridor-context.js",
+      "bytes": 7091,
+      "sha256": "77131b3576c4dc3333e9624ad761dffd2b36035543ac85e21b7e73bf9ea1d910"
+    },
+    {
+      "path": "src/visualization/shared/field-colorbar.mjs",
+      "bytes": 6488,
+      "sha256": "f149178c64284fc2db7cd124523b8f923b2253c8e53c30e26b2796bb20a6868f"
+    },
+    {
+      "path": "src/visualization/shared/npy.mjs",
+      "bytes": 3686,
+      "sha256": "17848dd265f208e27b1436c8482ea42462db79e57b8c338458d2271ff1b11cd4"
     },
     {
       "path": "src/visualization/shared/scenario-tabs.css",
@@ -3357,6 +3382,21 @@
       "path": "src/visualization/shared/scenario-tabs.mjs",
       "bytes": 1509,
       "sha256": "34a331422d75f5167b2cae35a3d3f1e98184c8859c8dfcb81440bb3467a7ee2a"
+    },
+    {
+      "path": "src/visualization/shared/static-batches.mjs",
+      "bytes": 2905,
+      "sha256": "441b31fc67dc9fc6d7168587d0ea65e8926281c0d93f492421cb2e8da712aee8"
+    },
+    {
+      "path": "src/visualization/shared/thermal-slice-layout.mjs",
+      "bytes": 829,
+      "sha256": "387251482ca8ebb4aab23b01321b5eb3d64da8602eb0ddfa972166bf290057d1"
+    },
+    {
+      "path": "src/visualization/shared/time.mjs",
+      "bytes": 1863,
+      "sha256": "0b9a7f2e1dbc0ac8bfb720f81ba9cf91a65f3d5be4889bb8300786ba82b966fe"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/index.json",
@@ -8040,8 +8080,8 @@
     },
     {
       "path": "viewer/3d/opening.css",
-      "bytes": 2653,
-      "sha256": "e0a5a3b5cb973218dfeef8764738489e821c859f705c03baffff01e55e37883c"
+      "bytes": 2862,
+      "sha256": "1f00d587c84801f43b8d9b8f340076aff03b9c16d01132d0ed85fcaa0bebf209"
     },
     {
       "path": "viewer/3d/opening.js",

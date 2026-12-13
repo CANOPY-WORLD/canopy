@@ -1,0 +1,42 @@
+{
+  "title": "White City Indoor",
+  "geometry": "models/office.glb",
+  "ventilation": "physics/ventilation/",
+  "acoustic": "context/acoustic-reconstruction.json",
+  "flight": "context/flight-replay.json",
+  "ventilationCredit": {
+    "model": "Neural physics model",
+    "credit": "Produced by Boyang Chen"
+  },
+  "layoutProposal": {
+    "anchorENU": [
+      16.9,
+      8.4,
+      0.12
+    ]
+  },
+  "healthReplay": {
+    "url": "https://raw.githubusercontent.com/CANOPY-WORLD/canopy-scenario-white-city-indoor/789140d0bdfa6b366fbcd71f25bb19f67ac0552c/snapshots/office-health-six-v1/health/cohort.json",
+    "sha256": "3fde91e151055870b4030eb27cbe6fd065955e6acf72484d2a71951f4e34d49c",
+    "officeToCorridor": [
+      0.9985806687251433,
+      0.0,
+      0.037876098581827305,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      -0.03788281091718047,
+      0.0,
+      0.9984037333773315,
+      0.0,
+      -1643.8260978646795,
+      32.267796516331146,
+      -1019.2017330529274,
+      1.0
+    ],
+    "floorY": 32.267796516331146,
+    "sourceRevision": "789140d0bdfa6b366fbcd71f25bb19f67ac0552c"
+  }
+}

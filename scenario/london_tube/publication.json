@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "canopy.publication-reference",
+  "scenario_id": "london_tube",
+  "repository": "https://github.com/CANOPY-WORLD/canopy-scenario-london-tube",
+  "revision": "e181886bb9cf9f9ba450510fbd86a633fd33796c",
+  "website": "https://canopy-world.github.io/canopy-scenario-london-tube/",
+  "base_url": "https://canopy-world.github.io/canopy-scenario-london-tube/snapshots/london-tube-single-entry-006/",
+  "snapshot": "london-tube-single-entry-006",
+  "manifest": {
+    "path": "data/manifest.json",
+    "sha256": "24cafe14a302be2437ed7ca73c47bb99509f16b92b6ae6f867306f3b1c94e897"
+  }
+}

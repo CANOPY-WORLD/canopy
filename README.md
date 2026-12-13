@@ -24,3 +24,5 @@ For extensions, start with the [contributor and agent standards](model/docs/fram
 To build and propose a new Scenario, follow the [Scenario contributor guide](https://github.com/CANOPY-WORLD/canopy-scenario-guide). To review visualization, see the [current structure](visualizer/docs/architecture-review.md) and [unified upgrade plan](visualizer/docs/upgrade-plan.md).
 
 London: **[Open the Scenario](https://canopy-world.github.io/canopy/viewer/3d/?scene=imperial_corridor_8km)** · [Data repository](https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km) · [Data website](https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km/) · [Public Scenario index](https://canopy-world.github.io/canopy/scenario-index.json)
+
+London Tube: [Standalone network and passenger replay](https://canopy-world.github.io/canopy-scenario-london-tube/) · [Scenario metadata](scenario/london_tube/README.md)
