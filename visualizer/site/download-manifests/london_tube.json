@@ -1,7 +1,7 @@
 {
-  "version": "d0426a68ae52a7c7689e",
+  "version": "6748d85ef7dbada37fe6",
   "scenario_id": "london_tube",
-  "bytes": 95543766,
+  "bytes": 95550842,
   "files": [
     {
       "path": "agents/auspex/bird.glb",
@@ -86,12 +86,12 @@
     {
       "path": "asset-router.js",
       "bytes": 6285,
-      "sha256": "b613264bfef8b4390fac48d4fab4c2722af9d41c8af16d3a06cee9deea856ebf"
+      "sha256": "d4f2f535cd88a572eec9ae97d707784bfcfa0012a4ed9f3899a1a997af53fa15"
     },
     {
       "path": "asset-sources.json",
-      "bytes": 835450,
-      "sha256": "9dcc17400adc80c3100947d68b1ecb47dd1924e45031d12fb1ded1b234465e0e"
+      "bytes": 838310,
+      "sha256": "64effb08e3880ede39939b1b20b118b850bb0d4dbe79f919a7420fe32f93ef5f"
     },
     {
       "path": "guide/app.js",
@@ -130,8 +130,8 @@
     },
     {
       "path": "scenario-index.json",
-      "bytes": 2525,
-      "sha256": "9aa3e44c8faae3912205806fcb540ec0be02f939788fa7543be802e6cb8858d9"
+      "bytes": 2527,
+      "sha256": "c4cff6f8544d2198b0623de88148cf314cf2a18817981bab20c9cafdbad1b54f"
     },
     {
       "path": "scenario/london_tube/data/manifest.json",
@@ -2595,8 +2595,8 @@
     },
     {
       "path": "viewer/3d/field-colorbar.mjs",
-      "bytes": 6895,
-      "sha256": "7e7baf28638a9ccf6efbc85d7b2a44de613ae649335e3cb5720a7de9f3cfab9b"
+      "bytes": 6906,
+      "sha256": "7ad1b2f1242e63b2ac7a011ca4d228afd3bbc32ba36cdc451c08770269eff944"
     },
     {
       "path": "viewer/3d/flight-corridors.js",
@@ -2620,8 +2620,8 @@
     },
     {
       "path": "viewer/3d/index.html",
-      "bytes": 12905,
-      "sha256": "fa390a12325086d67d93f65efa27232971b2e31f27695d155faff33cc8eecde1"
+      "bytes": 13354,
+      "sha256": "684cb9af2a16dce18c77ecdea1d1ae488de858657dbe2f737bebee8de0497cc5"
     },
     {
       "path": "viewer/3d/interior.js",
@@ -2630,13 +2630,13 @@
     },
     {
       "path": "viewer/3d/main.js",
-      "bytes": 148742,
-      "sha256": "81f2a7328e7685ffd03b9d960eb8002026dbbc7e8df15ddc6cf418c0103e62fc"
+      "bytes": 151415,
+      "sha256": "649d004e3a858bbb09b545763d7952405a47cd280de2a2ea22367a6dcf2f5f4d"
     },
     {
       "path": "viewer/3d/model-card.js",
-      "bytes": 2775,
-      "sha256": "b05ae93669b90768eba392ac475396f8efc442e8aa59c6d9b62f0d5c3056a91c"
+      "bytes": 3136,
+      "sha256": "69b3d95b8d872957ba9f4d2382631a5e1a4eb5a83364f3c2cfe8a1bb4c84e184"
     },
     {
       "path": "viewer/3d/native-road-surface.js",
@@ -2710,8 +2710,8 @@
     },
     {
       "path": "viewer/3d/style.css",
-      "bytes": 18552,
-      "sha256": "123cd09fa63141fb8462261f64a0a59e76c4e10e45f9562202a834087ebb2a8b"
+      "bytes": 18710,
+      "sha256": "560fcddec9bb44d5118767d67fcc6186c78967575082d157e02eb9c35cbf7c31"
     },
     {
       "path": "viewer/3d/tile.js",
@@ -2850,8 +2850,8 @@
     },
     {
       "path": "viewer/model-cards/imperial_corridor_8km.json",
-      "bytes": 7389,
-      "sha256": "dffeec3c79369ebd60d3eb739c4e05dbbb0f5d210fcf49f499656783ef39fdd5"
+      "bytes": 7951,
+      "sha256": "986c4bb1dca869ac1eba7c654de7a328da3b15dd14fdcc45d39541526e80b213"
     },
     {
       "path": "viewer/model-source.js",
