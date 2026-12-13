@@ -1,8 +1,28 @@
 {
-  "version": "d3183902dfd8ba0f3d68",
+  "version": "d0426a68ae52a7c7689e",
   "scenario_id": "london_tube",
-  "bytes": 81972159,
+  "bytes": 95543766,
   "files": [
+    {
+      "path": "agents/auspex/bird.glb",
+      "bytes": 552588,
+      "sha256": "45def7b01530cf96da4a433f2f6c23ed25723ce76ba5ec1219a59c9fc507bf37"
+    },
+    {
+      "path": "agents/auspex/birds.js",
+      "bytes": 40227,
+      "sha256": "f30ea7d9b7d015a874840527f5878b8d2328080d7be4c251c3ac20b776c2c2ef"
+    },
+    {
+      "path": "agents/auspex/feather_atlas.json",
+      "bytes": 174,
+      "sha256": "30dc5dd3951c5f111ad64d51efdcc4a977e8ebbf7c88de6ce4ba54ac1aafbc47"
+    },
+    {
+      "path": "agents/auspex/feather_atlas.png",
+      "bytes": 12974988,
+      "sha256": "165dd17d5dae598a21847debdb9feded12056d47d69785bfd5ba20a081b6f523"
+    },
     {
       "path": "agents/demo_rev02/actors/actor-layer.js",
       "bytes": 10983,
@@ -66,12 +86,12 @@
     {
       "path": "asset-router.js",
       "bytes": 6285,
-      "sha256": "69972618bcf89df42456a883242e886a02115097fe093b20bee3fc1536a5b6e6"
+      "sha256": "b613264bfef8b4390fac48d4fab4c2722af9d41c8af16d3a06cee9deea856ebf"
     },
     {
       "path": "asset-sources.json",
-      "bytes": 833117,
-      "sha256": "9e0069a82cc8f819cf79434204daaf0f747dc587afc351da94b1a75b908d39df"
+      "bytes": 835450,
+      "sha256": "9dcc17400adc80c3100947d68b1ecb47dd1924e45031d12fb1ded1b234465e0e"
     },
     {
       "path": "guide/app.js",
@@ -110,8 +130,8 @@
     },
     {
       "path": "scenario-index.json",
-      "bytes": 2527,
-      "sha256": "56183139808e9da7108a2f899970f15028bfa22cf20d0038742be051eb408672"
+      "bytes": 2525,
+      "sha256": "9aa3e44c8faae3912205806fcb540ec0be02f939788fa7543be802e6cb8858d9"
     },
     {
       "path": "scenario/london_tube/data/manifest.json",
@@ -2520,8 +2540,8 @@
     },
     {
       "path": "viewer/3d/canopy-birds-preview.js",
-      "bytes": 6350,
-      "sha256": "ee0fffa70d9195814df5b10406356690295df414d391d0768bf283d997fbb3b8"
+      "bytes": 7520,
+      "sha256": "9a47a07f9b6b16aecbb016ba0abec1de51c35b80a172cabb1a77b8dca96fd5d6"
     },
     {
       "path": "viewer/3d/canopy-pigeon.glb.gz",
@@ -2610,8 +2630,8 @@
     },
     {
       "path": "viewer/3d/main.js",
-      "bytes": 148613,
-      "sha256": "44b01b4b27b0cad3dd0e9a31f9ba62a9f3f77f3da77499c960c5c82d55f66d7d"
+      "bytes": 148742,
+      "sha256": "81f2a7328e7685ffd03b9d960eb8002026dbbc7e8df15ddc6cf418c0103e62fc"
     },
     {
       "path": "viewer/3d/model-card.js",
