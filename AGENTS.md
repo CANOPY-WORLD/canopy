@@ -4,7 +4,7 @@ Write all documentation in English, including README text, diagram labels, inter
 
 The four top-level domains are `model/`, `scenario/`, `asset/` and `visualizer/`. The root README explains their relationships; internal diagrams, setup and interface details belong in the relevant directory README. View configuration belongs to Scenario.
 
-The only curated Scenario is `imperial_corridor_8km`, the London 8 km case. Other scene datasets stay outside this checkout; test requests and tiny payloads live under `model/tests/fixtures/`. Use `model/tools/run_example.py` for disposable synthetic runs.
+London Tube is a separate public presentation. The curated scientific Scenario is `imperial_corridor_8km`, the London 8 km case. Other scene datasets stay outside this checkout; test requests and tiny payloads live under `model/tests/fixtures/`. Use `model/tools/run_example.py` for disposable synthetic runs.
 
 Start at `model/docs/framework/contributing.md` and read the affected component's `CONTRIBUTING.md`. Scoped `AGENTS.md` files reinforce the same standards.
 
@@ -30,4 +30,4 @@ Do not upload private datasets or remove original histories. Preserve source not
 
 Run `python -m unittest discover -s model/tests -v`, `node --test visualizer/tests/test_viewer.mjs`, and `python model/tools/check_contract.py model/tests/fixtures/contract-v1/manifest.json` after installation. Check viewer behavior when changing routes, loading or widgets.
 
-Run `python model/tools/check_repository.py` to check the one-case catalog, Method references, documentation links and generated inventory. Follow `visualizer/docs/publishing.md` after public data or website changes. Explanation-page source under `visualizer/guide/` contains summary metadata only. The Pages build includes this guide; preserve the existing private review Site’s audience when maintaining that separate deployment.
+Run `python model/tools/check_repository.py` to check the scientific and public catalogs, Method references, documentation links and generated inventory. Follow `visualizer/docs/publishing.md` after public data or website changes. Explanation-page source under `visualizer/guide/` contains summary metadata only. The Pages build includes this guide; preserve the existing private review Site’s audience when maintaining that separate deployment.

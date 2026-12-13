@@ -1,0 +1,2631 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "canopy.publication",
+  "scenario_id": "london_tube",
+  "snapshot": "london-tube-single-entry-006",
+  "representation": "historical-preview-data",
+  "source": {
+    "repository": "https://github.com/SRST-by722/london-tube-walk-preview",
+    "commit": "57f0d341270199a05de1373271496bb1787a0a83",
+    "source_map": "source-map.json"
+  },
+  "bytes": 77010564,
+  "files": [
+    {
+      "path": "ATTRIBUTION.md",
+      "viewer_path": "scenes/london_tube/ATTRIBUTION.md",
+      "bytes": 985,
+      "sha256": "452b86f28816bb1f008e4fe297fa67a638bdb3328451992efd6f90c648911dd6"
+    },
+    {
+      "path": "source-map.json",
+      "viewer_path": "scenes/london_tube/source-map.json",
+      "bytes": 126662,
+      "sha256": "2aa9524fe16de82095211bc4b35968886bf0d1e98ec94c59b20bfda65966e694"
+    },
+    {
+      "path": "tour/corridor/scene_data.json.gz",
+      "viewer_path": "scenes/london_tube/tour/corridor/scene_data.json.gz",
+      "bytes": 30233588,
+      "sha256": "5369cc889a4f3b38402c89fb3dacdd5bf13d8386c91cf3b4d0c3136a4a49458b"
+    },
+    {
+      "path": "tour/corridor/street_detail_knightsbridge.json",
+      "viewer_path": "scenes/london_tube/tour/corridor/street_detail_knightsbridge.json",
+      "bytes": 3622200,
+      "sha256": "d12d6e2b646a9b5f7333bae1cc9aba509aa534f58f0ed6ba800cbf8ba923e79b"
+    },
+    {
+      "path": "tour/data/service.json.gz",
+      "viewer_path": "scenes/london_tube/tour/data/service.json.gz",
+      "bytes": 846727,
+      "sha256": "ae699576ff62125d557290dcb8bbfdd11b1a2d29027121fe970aeed6d41fecce"
+    },
+    {
+      "path": "tour/models/010a1a14d6cf07e57df7d9399f374b5ffd9039332a3b4fe2728b637c9d6f1902.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/010a1a14d6cf07e57df7d9399f374b5ffd9039332a3b4fe2728b637c9d6f1902.glb.gz",
+      "bytes": 135504,
+      "sha256": "380436e0db05a189a1e6ae8555d9c4996fe649625b940f8631f6ebe02d96d3ec"
+    },
+    {
+      "path": "tour/models/0217f994190fd2c9ffc4f2377270b3e4fac7944f2dce5f8f2293c64bef5545c8.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/0217f994190fd2c9ffc4f2377270b3e4fac7944f2dce5f8f2293c64bef5545c8.glb.gz",
+      "bytes": 186694,
+      "sha256": "df635e85bf1c299ada0a102d55a753b4f312e40e1212c82003f2e15a68ec07d7"
+    },
+    {
+      "path": "tour/models/02d81a504b63a53c84e7da2f8116bac5d082b1b87c8ceb89c720511e5ba7f085.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/02d81a504b63a53c84e7da2f8116bac5d082b1b87c8ceb89c720511e5ba7f085.glb.gz",
+      "bytes": 77191,
+      "sha256": "9ef749db32c8fe1ffaf8836bed308db931b03b1e221c93ea815ca46d311573fb"
+    },
+    {
+      "path": "tour/models/058df4332d747ab04aff1dca42e94f546e0c12b031749f16b0f560667faec2f7.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/058df4332d747ab04aff1dca42e94f546e0c12b031749f16b0f560667faec2f7.glb.gz",
+      "bytes": 14501,
+      "sha256": "81c950a1cf09c5da7fd55b316b9a2b3dddb82841c03fd679ac47f0ac6deaa3f4"
+    },
+    {
+      "path": "tour/models/063951cd6ade8e3794056dc1661e9c036de6899c38b412afe8323edbd441281a.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/063951cd6ade8e3794056dc1661e9c036de6899c38b412afe8323edbd441281a.glb.gz",
+      "bytes": 120931,
+      "sha256": "df6899c32cb1cd417d7596c7001e71b1841b3330105a482bfe0c52367cf15087"
+    },
+    {
+      "path": "tour/models/064eb79710c0fb82252de3b90ec0a8204457c63ec8d6220aadef2785e7fea2b5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/064eb79710c0fb82252de3b90ec0a8204457c63ec8d6220aadef2785e7fea2b5.glb.gz",
+      "bytes": 83152,
+      "sha256": "152b042b714827b3c21c39b233d4c515ffa7e2916a94acb7a3a693717f912d84"
+    },
+    {
+      "path": "tour/models/06606e9c6025a528715baae7a7816941e2cdd6fb4c328d85dceb3291715992a6.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/06606e9c6025a528715baae7a7816941e2cdd6fb4c328d85dceb3291715992a6.glb.gz",
+      "bytes": 96345,
+      "sha256": "cf6f2fb038415495c0bad60990159e11a7e409f6c53036c90f43d39286b5700d"
+    },
+    {
+      "path": "tour/models/06e239da98ae072202c91b30c326aae97184399204d50e331fd87cc21cdc5341.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/06e239da98ae072202c91b30c326aae97184399204d50e331fd87cc21cdc5341.glb.gz",
+      "bytes": 44385,
+      "sha256": "266ca643d2ba65ee1206a7050af1942589b52728a86996de781e3a63c1d9a448"
+    },
+    {
+      "path": "tour/models/088e136f32f68c399f5e39f2da757676769277f184f442b42686d320f67d526e.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/088e136f32f68c399f5e39f2da757676769277f184f442b42686d320f67d526e.glb.gz",
+      "bytes": 16923,
+      "sha256": "11876ed08771f4f6cfc973c82c83385fca685f311966d5bbaf7a9098e93c52ff"
+    },
+    {
+      "path": "tour/models/09408103cc72dd31b2eaae50d98259ebbae1da66443750fb660e4a239f23df27.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/09408103cc72dd31b2eaae50d98259ebbae1da66443750fb660e4a239f23df27.glb.gz",
+      "bytes": 64094,
+      "sha256": "a51747c97bddf4e0ad887a9fe0b789d364e8982537cb30af19b59206f281cd08"
+    },
+    {
+      "path": "tour/models/098980a65bc190648ab71a8bcc2d79bd4fba20f69ccd6cefab49b2853069e546.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/098980a65bc190648ab71a8bcc2d79bd4fba20f69ccd6cefab49b2853069e546.glb.gz",
+      "bytes": 24707,
+      "sha256": "9837ef04e1257501d605e05537e2a6db4cc1ff2392d66ef9a21f243389cb485c"
+    },
+    {
+      "path": "tour/models/0a0c32ccfff1f48780e983b9934d2b7cfdef09889be52808515498bd93fed772.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/0a0c32ccfff1f48780e983b9934d2b7cfdef09889be52808515498bd93fed772.glb.gz",
+      "bytes": 74346,
+      "sha256": "fd9391b03899646f411c60a65f6bd3c81d9319b104c2cbbb71a2331e63735038"
+    },
+    {
+      "path": "tour/models/0a6ed9a7fc165208f8dbc21f179a01339ed6bdf030fb8b91335eb6104db723b3.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/0a6ed9a7fc165208f8dbc21f179a01339ed6bdf030fb8b91335eb6104db723b3.glb.gz",
+      "bytes": 415441,
+      "sha256": "a9fd94e8434b7d8d869ad037124b14d44423e6508a53ca44bcfc9bed7c6d9814"
+    },
+    {
+      "path": "tour/models/0b857051e322137aa8b4180e22128734c45d4746fe78d5fa2a37135da0d3f71b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/0b857051e322137aa8b4180e22128734c45d4746fe78d5fa2a37135da0d3f71b.glb.gz",
+      "bytes": 180162,
+      "sha256": "05ad70920f645c3652bd7ef87be4f821d187a02becc914ed3c6068969f5ceedd"
+    },
+    {
+      "path": "tour/models/0d66fcbabd40e50fe442382e205152203d709ca193fbae96add9c105eb8203b0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/0d66fcbabd40e50fe442382e205152203d709ca193fbae96add9c105eb8203b0.glb.gz",
+      "bytes": 79280,
+      "sha256": "b87211ee2af66737868e0b4b2e0a996b3c407eb429c8d3f8da11ace596df4520"
+    },
+    {
+      "path": "tour/models/0da25b69081225d177b7efbd29b684818cbe45421c2c3cad36cc459a42d287b5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/0da25b69081225d177b7efbd29b684818cbe45421c2c3cad36cc459a42d287b5.glb.gz",
+      "bytes": 139245,
+      "sha256": "511d2fcd67b8a8d8b58593f73ff71fe9b0932d76c486983f71475f4333be0e0e"
+    },
+    {
+      "path": "tour/models/0e1f8937766db76ac65294ba8328428b7bfb51e232102a5d8f577ec9f15e515c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/0e1f8937766db76ac65294ba8328428b7bfb51e232102a5d8f577ec9f15e515c.glb.gz",
+      "bytes": 145799,
+      "sha256": "3d1675b30eb1850e48600028fe1050c983f7554b0c7747a16d9afd158e51000f"
+    },
+    {
+      "path": "tour/models/0e69818cb7fe4a50486ec051883f0072e80665fb9e658722811aaa836c36b380.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/0e69818cb7fe4a50486ec051883f0072e80665fb9e658722811aaa836c36b380.glb.gz",
+      "bytes": 114822,
+      "sha256": "3b1e746ee65a66ff2b6e908279abba62daad17da9f83a210a3776b2a0d4ea260"
+    },
+    {
+      "path": "tour/models/0ef2d85fd46fbd183bbe5afd698fcfdc3ece7b3ba4d11cd19e4859f740c4ab18.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/0ef2d85fd46fbd183bbe5afd698fcfdc3ece7b3ba4d11cd19e4859f740c4ab18.glb.gz",
+      "bytes": 78192,
+      "sha256": "86c1ba096eb381ecaefde330b47af92271a939140c3d16bdb25933ba0b2c1099"
+    },
+    {
+      "path": "tour/models/11de892c98e501b0627e11d2b3a1165b2242bced5f49a6165513535bb16e9b32.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/11de892c98e501b0627e11d2b3a1165b2242bced5f49a6165513535bb16e9b32.glb.gz",
+      "bytes": 49886,
+      "sha256": "3c352185889b987ad29afa20d78ea93899729bdbb4a7da90abe3220165a24b75"
+    },
+    {
+      "path": "tour/models/1276efc1d230a04f82c9b11aaab4efd737571733d3b122c18481ec18f68ca016.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/1276efc1d230a04f82c9b11aaab4efd737571733d3b122c18481ec18f68ca016.glb.gz",
+      "bytes": 306181,
+      "sha256": "5c424d3ff6413b7de8c32f09de901d4094cb650f54cbc097a978dcf7313eda30"
+    },
+    {
+      "path": "tour/models/12f2ee12bca2fd98af18cdd6bcd117bd2aa62e18f707598d7ce662ed925e7769.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/12f2ee12bca2fd98af18cdd6bcd117bd2aa62e18f707598d7ce662ed925e7769.glb.gz",
+      "bytes": 52201,
+      "sha256": "5cb2ee372707cdfaff8f959c894fff977395b61d378db1605acd25514dab400e"
+    },
+    {
+      "path": "tour/models/13a5dbf3eeebd3769d30e383a9542d6fc86e14dabb08e656d3ba6260072c49a2.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/13a5dbf3eeebd3769d30e383a9542d6fc86e14dabb08e656d3ba6260072c49a2.glb.gz",
+      "bytes": 78479,
+      "sha256": "fcaa978327b91079b4fc9299f4f7931ce458a911aafe546da69e3338e4ad6ed3"
+    },
+    {
+      "path": "tour/models/14b8e5616cd259d4c93e4fd91f422a7055659c6e98dd1011ff32bab812521774.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/14b8e5616cd259d4c93e4fd91f422a7055659c6e98dd1011ff32bab812521774.glb.gz",
+      "bytes": 102869,
+      "sha256": "7adc7cc45bac3dd82ef36f779fe11392f64a14c9ce807530a1492645eeab44c6"
+    },
+    {
+      "path": "tour/models/14bf268b4016ba5332908ba40d03c8c1eb3557d6cb393e77254e8ff110b92887.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/14bf268b4016ba5332908ba40d03c8c1eb3557d6cb393e77254e8ff110b92887.glb.gz",
+      "bytes": 159895,
+      "sha256": "4ce3f782a5f70f8e3fa7a561ddda5166ee3acc2bcf3feb0777c043510a617eb4"
+    },
+    {
+      "path": "tour/models/1501258592992ebbad397f22a982f0d672b527ddece63046635b40692c600b4f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/1501258592992ebbad397f22a982f0d672b527ddece63046635b40692c600b4f.glb.gz",
+      "bytes": 67051,
+      "sha256": "c4038ead8f2e3f31900399fc9c42d09e993e01cf7ab5afab50f1083b31b01c2b"
+    },
+    {
+      "path": "tour/models/15218b995988e119f29ec76b0152dd4253bacda6fb0672a6eb5f9281f8d0a3cd.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/15218b995988e119f29ec76b0152dd4253bacda6fb0672a6eb5f9281f8d0a3cd.glb.gz",
+      "bytes": 57390,
+      "sha256": "0051341a4d861a8dc953b4ab3901aff8236efc40f9ab25919a4541abb1bdd7a9"
+    },
+    {
+      "path": "tour/models/16016a770164a24d4f432f3f7d25c1c7ddc5e7c1c99342267e8c1d24a92e0767.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/16016a770164a24d4f432f3f7d25c1c7ddc5e7c1c99342267e8c1d24a92e0767.glb.gz",
+      "bytes": 166652,
+      "sha256": "c496d6527b05f8da57df70380e37c01b003e8b3dd749835e9aec4e8fec0be688"
+    },
+    {
+      "path": "tour/models/162cc82f05e811b6ddb15fde98150be3c85c1b5d87404bb76c835d004f2f3516.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/162cc82f05e811b6ddb15fde98150be3c85c1b5d87404bb76c835d004f2f3516.glb.gz",
+      "bytes": 79458,
+      "sha256": "db51f2e61488dc605ed2c3b5464d7c62975c9313a5ab70e52ca68ce2c7259188"
+    },
+    {
+      "path": "tour/models/17ff61abcfe4c6ec2e4122f98fc1d17daf0fc094f18a42b2a763066e93d858ff.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/17ff61abcfe4c6ec2e4122f98fc1d17daf0fc094f18a42b2a763066e93d858ff.glb.gz",
+      "bytes": 18004,
+      "sha256": "d87d4c46009b6c3152b5ca7df7775e1ccf20ab41169b196e93a357389153ed13"
+    },
+    {
+      "path": "tour/models/182d44edf96c8aa6b1af22e2a2833758ceac531c549bfe5c4082ab53e0217cd4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/182d44edf96c8aa6b1af22e2a2833758ceac531c549bfe5c4082ab53e0217cd4.glb.gz",
+      "bytes": 9575,
+      "sha256": "6d69a9f7080f8244a3333040794d1881d70fb2e54c648d52caa35f0a2ac5a4d3"
+    },
+    {
+      "path": "tour/models/193ce0edb7a12774c0af9d10ad1d1cb19664d84712822fea4c188c4d5960ae67.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/193ce0edb7a12774c0af9d10ad1d1cb19664d84712822fea4c188c4d5960ae67.glb.gz",
+      "bytes": 96744,
+      "sha256": "b72c2a45a4e5f25bdad10c86eb0cb24ce417976c5296e2e297359acc4290460b"
+    },
+    {
+      "path": "tour/models/1a646f2b11d7188c79af041791685152a6bcf7dbe8bce28fe1b9a3f0f1751c6b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/1a646f2b11d7188c79af041791685152a6bcf7dbe8bce28fe1b9a3f0f1751c6b.glb.gz",
+      "bytes": 111189,
+      "sha256": "4c1dd5c0e254c717200a152d26e9ec5a55809a965ebb3f097904b486da58baed"
+    },
+    {
+      "path": "tour/models/1b50553904b40b3b5f2c894cd2ce0691eb944b11977cdfa2a5c90d15731a1e80.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/1b50553904b40b3b5f2c894cd2ce0691eb944b11977cdfa2a5c90d15731a1e80.glb.gz",
+      "bytes": 23336,
+      "sha256": "b4e8d9a3bc3911e8a6d07009b1aead44dc1df96fe6230b7f999ba5053fcbd1b3"
+    },
+    {
+      "path": "tour/models/1b81d7213d255243cf593b24b2d7263468e1cd373b6c2c4e0e60b4b983c2aa02.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/1b81d7213d255243cf593b24b2d7263468e1cd373b6c2c4e0e60b4b983c2aa02.glb.gz",
+      "bytes": 98123,
+      "sha256": "f06c9c5054d8fab93a68a27aab28c2bd61b617e94e858481f82d09017462a71e"
+    },
+    {
+      "path": "tour/models/1c21bf29a0a5f5551c7b1a3872ff928ad94a4f427cf1be01fbee54684daf4559.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/1c21bf29a0a5f5551c7b1a3872ff928ad94a4f427cf1be01fbee54684daf4559.glb.gz",
+      "bytes": 120987,
+      "sha256": "99643778c22164b960a062981bc4d12d0e53d3d3703f418ba7e4a011a1d48f57"
+    },
+    {
+      "path": "tour/models/1f25e6139d186cf3c83cab67b3c6190f55269acb229289ac504fc19acd827282.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/1f25e6139d186cf3c83cab67b3c6190f55269acb229289ac504fc19acd827282.glb.gz",
+      "bytes": 112337,
+      "sha256": "2f7233a5bbf7ddfd0cb0e06d58b7221d7b1bc56033b9dfd87329657cc69f7830"
+    },
+    {
+      "path": "tour/models/20b6b9b7927fd069de2512ab594718f07f1d3d87bf38ef9960179f057d9a8edb.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/20b6b9b7927fd069de2512ab594718f07f1d3d87bf38ef9960179f057d9a8edb.glb.gz",
+      "bytes": 100557,
+      "sha256": "fd047261310e3dfbf4a47227d94bd1bdd25f4e3f540e831c323521ae3fd45e65"
+    },
+    {
+      "path": "tour/models/22a2ee4f8a0c147a29c47e3cba7de56b85a50e9a888229799651ad5effddc08f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/22a2ee4f8a0c147a29c47e3cba7de56b85a50e9a888229799651ad5effddc08f.glb.gz",
+      "bytes": 95748,
+      "sha256": "718b4fd847d3c563544aaf3456f0bf408804c9493ea58bf2bb60143b14c5e13e"
+    },
+    {
+      "path": "tour/models/22c5faa1492b2aa4e1809c8ea75a754b0a0fcfbfd9af2182cc5ba1f6e2645653.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/22c5faa1492b2aa4e1809c8ea75a754b0a0fcfbfd9af2182cc5ba1f6e2645653.glb.gz",
+      "bytes": 13711,
+      "sha256": "74bbaf915f668f43946611649e7434637935b3fe528830fa57745410630f511b"
+    },
+    {
+      "path": "tour/models/2397c1400280b579770a0dc5045d3b0e8aae831625e65b746a31c79677eb8aff.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2397c1400280b579770a0dc5045d3b0e8aae831625e65b746a31c79677eb8aff.glb.gz",
+      "bytes": 45017,
+      "sha256": "bdef1b35bbc88f792b785fbb70083e5845d97ae86e54e8071c9ddc6ea8817a4c"
+    },
+    {
+      "path": "tour/models/260462747e33accb9e6ba99b4bd7af1776b62671822375ee6147a2a13fef609a.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/260462747e33accb9e6ba99b4bd7af1776b62671822375ee6147a2a13fef609a.glb.gz",
+      "bytes": 26534,
+      "sha256": "0f7a64438ae37cf1b2b3ba8b77738e52ebd99dd815e2dcd728f0e279ff52ac4a"
+    },
+    {
+      "path": "tour/models/295df6f4d31ccd1ab15ceb743b26e6001d4463f275101f373d951666c122987b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/295df6f4d31ccd1ab15ceb743b26e6001d4463f275101f373d951666c122987b.glb.gz",
+      "bytes": 46990,
+      "sha256": "a6aafe6cfa56b48b146a78d07f5cc4455716bee865501cad2b037504fa2a96fb"
+    },
+    {
+      "path": "tour/models/29e2fe50618100cbcb071d56fd9f27d1d8989f5191574778aa81fb10f6b8c7f3.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/29e2fe50618100cbcb071d56fd9f27d1d8989f5191574778aa81fb10f6b8c7f3.glb.gz",
+      "bytes": 79685,
+      "sha256": "788f7f6195ff5bb464c284f565e86c5459abbadb4def815822a88ca5233ed8cf"
+    },
+    {
+      "path": "tour/models/2aedabf7c82c0da20f987b31c61d363de83cab9a9a97f887e8a7eb159e8afc09.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2aedabf7c82c0da20f987b31c61d363de83cab9a9a97f887e8a7eb159e8afc09.glb.gz",
+      "bytes": 105202,
+      "sha256": "73b4361f9e05ec18f754187d0781b77415d2a74082cb7868c327bfaebd281d3d"
+    },
+    {
+      "path": "tour/models/2afdc0e03b83ce52deba84ec567dbd55270ec916fbdbd2f7395ad43e7bd8ce0c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2afdc0e03b83ce52deba84ec567dbd55270ec916fbdbd2f7395ad43e7bd8ce0c.glb.gz",
+      "bytes": 60879,
+      "sha256": "bdddcb13cfb5a48363ba72621a5a9298d9088ed4d506806156ba0523218c001d"
+    },
+    {
+      "path": "tour/models/2b9d9d211a1fdf0e6f1c2790b4c79a43825dff1cc8f2ce8d289a33bf3b7b0ecc.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2b9d9d211a1fdf0e6f1c2790b4c79a43825dff1cc8f2ce8d289a33bf3b7b0ecc.glb.gz",
+      "bytes": 119195,
+      "sha256": "d94dff04623a497c553a9d8edf6d5c4a2aa288f44fa8dd4d551a141fe3fcf801"
+    },
+    {
+      "path": "tour/models/2c6b558e69cdf5fdb298b221d1f29689ae399663fcf4ee83c58cfa8c9eb45783.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2c6b558e69cdf5fdb298b221d1f29689ae399663fcf4ee83c58cfa8c9eb45783.glb.gz",
+      "bytes": 96404,
+      "sha256": "53107b68ec0e3dfb3620dd40cd29ae7fc281462b523698698196d013ff6d0fa9"
+    },
+    {
+      "path": "tour/models/2d461b9d7768da4b1467a996810fde9e10f15c3f0bcc0a6268a8fa7a4bd6b546.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2d461b9d7768da4b1467a996810fde9e10f15c3f0bcc0a6268a8fa7a4bd6b546.glb.gz",
+      "bytes": 14921,
+      "sha256": "4a4007336eb939b1702142c8382627c40b8578ea9db435b75b9caef3f8584b63"
+    },
+    {
+      "path": "tour/models/2de1e57507295a773a5f060b525c3f19d25473f3afb8b4d3107e49cb3c0c79f1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2de1e57507295a773a5f060b525c3f19d25473f3afb8b4d3107e49cb3c0c79f1.glb.gz",
+      "bytes": 141585,
+      "sha256": "253a95b168a1a98b94c1b93c73a78c3ffb83c4ef3bf5c83ea331f06ca84f6b40"
+    },
+    {
+      "path": "tour/models/2efaa34ef574ad451d594110a2fb01ae10a544aecc5826bb0bdf8033282894d9.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2efaa34ef574ad451d594110a2fb01ae10a544aecc5826bb0bdf8033282894d9.glb.gz",
+      "bytes": 415743,
+      "sha256": "55f8ef9e98428c4425e0dabf9a0666c25699fd8ccf3cad882d2b524348ffb34e"
+    },
+    {
+      "path": "tour/models/2fb99c7b5944af33fd116bf881946879d1efcf529df67d07de9c0e715cef67db.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2fb99c7b5944af33fd116bf881946879d1efcf529df67d07de9c0e715cef67db.glb.gz",
+      "bytes": 20022,
+      "sha256": "c06fb84746363f3fe1b198e66a2469d3c40b6f0a8b1f20d7c651a6386ba34db6"
+    },
+    {
+      "path": "tour/models/2fe9888b917c22d0377e61c779ad763dad1018187a9dc5f1fe1626a91804779d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/2fe9888b917c22d0377e61c779ad763dad1018187a9dc5f1fe1626a91804779d.glb.gz",
+      "bytes": 14871,
+      "sha256": "be8d8affb1edbccfd245300584a29b9b4e6edba17f664f0ed93b4e44c6820710"
+    },
+    {
+      "path": "tour/models/30db617019b2ba123b34b8158517b5ed5f06022f9eb801436526d49369d5db1f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/30db617019b2ba123b34b8158517b5ed5f06022f9eb801436526d49369d5db1f.glb.gz",
+      "bytes": 95982,
+      "sha256": "29e8d83e4689f914f55be0e3e7cd66bbb54a13c5c4ff79b35a06a3539cd72bb1"
+    },
+    {
+      "path": "tour/models/325f04bf2a8193679e86c85b94c7b20d4c6d08142be9fc8862fe9cffa37a8836.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/325f04bf2a8193679e86c85b94c7b20d4c6d08142be9fc8862fe9cffa37a8836.glb.gz",
+      "bytes": 45116,
+      "sha256": "65dcacdc206dbd033613bd22ef03611e8f7c42f2950967a545479d1a58f5468b"
+    },
+    {
+      "path": "tour/models/32865a20f01572f293817b5aa22c08939805b6336f268a5cd3b62f440e801bba.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/32865a20f01572f293817b5aa22c08939805b6336f268a5cd3b62f440e801bba.glb.gz",
+      "bytes": 151657,
+      "sha256": "d3475c40f9b1662a398a74878cb9a2f5dc53e10d2688a2d0fb353ecd84cc4424"
+    },
+    {
+      "path": "tour/models/32a097dfb1a3f623833a56735266aa875e4e5817fb73f90f813c0b5240e54055.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/32a097dfb1a3f623833a56735266aa875e4e5817fb73f90f813c0b5240e54055.glb.gz",
+      "bytes": 115657,
+      "sha256": "037edf48aadfc39e3aedb357e3ca91299cd534ef4f90a06309f55957ede9ba16"
+    },
+    {
+      "path": "tour/models/3367cb82f1111a7d6abf7e1ee8bc0295abafe6497d7cefda4231b0f79aec445b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/3367cb82f1111a7d6abf7e1ee8bc0295abafe6497d7cefda4231b0f79aec445b.glb.gz",
+      "bytes": 99878,
+      "sha256": "54b2e1576e7f93a2b5a8876ac124c42353b26d36c4f2ad331aaf51ce1a471ef4"
+    },
+    {
+      "path": "tour/models/33e00719d4f55a97a2de7e3c1cc8ce439a052385973d4240c1540a775ecf8cf7.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/33e00719d4f55a97a2de7e3c1cc8ce439a052385973d4240c1540a775ecf8cf7.glb.gz",
+      "bytes": 41249,
+      "sha256": "7bbbba4d33112d939870cd4bc40953cd8b8523e5bbdee85c1e6bfcf8fea37729"
+    },
+    {
+      "path": "tour/models/33e7c16d2ff3b1e285a39877146683b70c918b40af6682c731fd544e975f0a2e.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/33e7c16d2ff3b1e285a39877146683b70c918b40af6682c731fd544e975f0a2e.glb.gz",
+      "bytes": 75698,
+      "sha256": "0a88450a34348c0945a9ea875f2912dbb4e051dbf0c0d9e0d703885eca4fa59e"
+    },
+    {
+      "path": "tour/models/343ba3cacb84e0bc3a11e6f11f50378c42de84473056ec7f42edc6ee816be3cc.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/343ba3cacb84e0bc3a11e6f11f50378c42de84473056ec7f42edc6ee816be3cc.glb.gz",
+      "bytes": 101017,
+      "sha256": "0a70ff0d36dce94c46a9efbabd5c3e87f38cabf6718be593bd9a03c62688f780"
+    },
+    {
+      "path": "tour/models/34619b0d849290ac4dcd29572700bfcd0caee615b8daccf74070682a5e489c8d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/34619b0d849290ac4dcd29572700bfcd0caee615b8daccf74070682a5e489c8d.glb.gz",
+      "bytes": 306199,
+      "sha256": "938ef383c1dc995eadbb639ab0c554e96a2e5568703592c24e84b4acd1b803e1"
+    },
+    {
+      "path": "tour/models/354bf18759a6a6ee4d7beceabd5fa84e5be5b6a6722bb8be5ac78293aa164508.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/354bf18759a6a6ee4d7beceabd5fa84e5be5b6a6722bb8be5ac78293aa164508.glb.gz",
+      "bytes": 100546,
+      "sha256": "434987f7676b34845ff2b611d67194536e247e3d9c3b9040d044f855de0c561d"
+    },
+    {
+      "path": "tour/models/3599080032d6a067ef9c11198ce98c092b1e09c01eb5949dc332e4dbf884c656.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/3599080032d6a067ef9c11198ce98c092b1e09c01eb5949dc332e4dbf884c656.glb.gz",
+      "bytes": 76404,
+      "sha256": "3b562a6fa704f5df0abb4fc546be780bf5797b3aa0faaf3d16ab0bbd30a0e573"
+    },
+    {
+      "path": "tour/models/35d1463cb025b68fe7b8d20e28346b6c70435b6d0881d390da314917453d43bf.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/35d1463cb025b68fe7b8d20e28346b6c70435b6d0881d390da314917453d43bf.glb.gz",
+      "bytes": 78941,
+      "sha256": "0299327f26dbb9cd6fb5a9ee20bee5d084148f10e5b3f422f332adea51865cbe"
+    },
+    {
+      "path": "tour/models/368ead82e6498dd29e32228356d9354b4608ebd45249a41e9815cbaff5f2daf9.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/368ead82e6498dd29e32228356d9354b4608ebd45249a41e9815cbaff5f2daf9.glb.gz",
+      "bytes": 109779,
+      "sha256": "77eaddd8715b79ee23aa7ad51ee4336a9120bd4b1053020357d2ab1304eb0786"
+    },
+    {
+      "path": "tour/models/369ceeaca18b84e403b6b1c9b6b75e213dcdbad411ab4db7a750031ce2656d64.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/369ceeaca18b84e403b6b1c9b6b75e213dcdbad411ab4db7a750031ce2656d64.glb.gz",
+      "bytes": 40710,
+      "sha256": "8ee994a7fb445b78f82b37e92beee803166a02324356f3cb831cdd758d891c2e"
+    },
+    {
+      "path": "tour/models/36ad29f6480f1a3eec758a39cc269aca2b5c888638ff7aa1dcc03a0ed22d9f07.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/36ad29f6480f1a3eec758a39cc269aca2b5c888638ff7aa1dcc03a0ed22d9f07.glb.gz",
+      "bytes": 173422,
+      "sha256": "b4732e393a96c6a8ec63727bd80fae797750cf0e9e3dbd6ce0107225f486be2f"
+    },
+    {
+      "path": "tour/models/375fbf556dd0405b82ab49e5aae1edca1bc34785bc2baac8a994b2bc1e22f3d1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/375fbf556dd0405b82ab49e5aae1edca1bc34785bc2baac8a994b2bc1e22f3d1.glb.gz",
+      "bytes": 18063,
+      "sha256": "01dbef40c55ff29281c300822c5c8bb371c827ec12370829f977fac5890068d3"
+    },
+    {
+      "path": "tour/models/376a4067f954d5194b609db81342eca742440e06217205ae6899c52c60609dd8.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/376a4067f954d5194b609db81342eca742440e06217205ae6899c52c60609dd8.glb.gz",
+      "bytes": 16946,
+      "sha256": "ebd9dee6e700455316103248636069966408c1c3ccdf2e80c60d7d2868277963"
+    },
+    {
+      "path": "tour/models/37811428389983ea9eb86528927a181104c6664af06a80dc1d4b22d6711320ce.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/37811428389983ea9eb86528927a181104c6664af06a80dc1d4b22d6711320ce.glb.gz",
+      "bytes": 17329,
+      "sha256": "b72c0868a4c0e3a83c3eed2f0a9452fe1018b144ac8182bdcc262774cddae6ff"
+    },
+    {
+      "path": "tour/models/37829dd3df5659e56aec84e014bcc87740ac545b8fae9e534f5b1c4676de69b6.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/37829dd3df5659e56aec84e014bcc87740ac545b8fae9e534f5b1c4676de69b6.glb.gz",
+      "bytes": 105223,
+      "sha256": "0432b2320a0a320f7008c81c2e8640ec37f542da6f46736078b97cbc479297e8"
+    },
+    {
+      "path": "tour/models/37af71e3290d61a1177ca1a547e88ac991f7cb8c6f03049b69d450686ccfc86c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/37af71e3290d61a1177ca1a547e88ac991f7cb8c6f03049b69d450686ccfc86c.glb.gz",
+      "bytes": 138425,
+      "sha256": "f7c56d709274a9a8d5f6a085952226c9b5ac18e3bcf54df3cbac47473a54342d"
+    },
+    {
+      "path": "tour/models/38d8394462f838b50a976dc750b9434f4faccfc0dad5d1ceab4866a572a6af84.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/38d8394462f838b50a976dc750b9434f4faccfc0dad5d1ceab4866a572a6af84.glb.gz",
+      "bytes": 55875,
+      "sha256": "0fc62e5bb3b8c4e74031f30fb78bcf5fdc58b8686a740369a59f8a50daa7b9c6"
+    },
+    {
+      "path": "tour/models/38dfab1aa4ebf3e401cd758be9834e746705e528b9561ff80c0f09cb740c8d98.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/38dfab1aa4ebf3e401cd758be9834e746705e528b9561ff80c0f09cb740c8d98.glb.gz",
+      "bytes": 158232,
+      "sha256": "8eb4b3b2929bd798dc6b6dc5955ba2287d5bb24a754c8c8222c488c6ab99a581"
+    },
+    {
+      "path": "tour/models/397dcb72f4760b8c02ccc5c805b785f8eaffc9644a8a451d4878be703715c0a1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/397dcb72f4760b8c02ccc5c805b785f8eaffc9644a8a451d4878be703715c0a1.glb.gz",
+      "bytes": 116722,
+      "sha256": "7282a3cf032a56413410aa00990ab82fc10bf586660414b118966fa503dfe84d"
+    },
+    {
+      "path": "tour/models/39da6379e7da50e5784f0c74326c896b22747155d0ac584e1ba9b5669d5ec1c6.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/39da6379e7da50e5784f0c74326c896b22747155d0ac584e1ba9b5669d5ec1c6.glb.gz",
+      "bytes": 94638,
+      "sha256": "6de6e502831ddd58224558a9919a20d8e932074b7574d6fe3e5f0f316099c0ce"
+    },
+    {
+      "path": "tour/models/3a3310f49da3a3792a44fed1290f6bf4c89d612d1948c520b8e899f6fe42beb7.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/3a3310f49da3a3792a44fed1290f6bf4c89d612d1948c520b8e899f6fe42beb7.glb.gz",
+      "bytes": 20072,
+      "sha256": "2c15dfc0d323b9eb1fe7f05ffba00016cc3397be4bdd468e9c7cc059a0dd52c2"
+    },
+    {
+      "path": "tour/models/3a453a3c1dffa10d8c7c0628299002c69697e94a7210c21ef4465f23bf2aa45e.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/3a453a3c1dffa10d8c7c0628299002c69697e94a7210c21ef4465f23bf2aa45e.glb.gz",
+      "bytes": 108481,
+      "sha256": "e221f297ea05fcb2fc6a038cc23175acc2c28976db336d61011c354a519ede06"
+    },
+    {
+      "path": "tour/models/3c4398a9e3281697675a95ad319a0aa5283d22a8444bf67bf433cfb769ce9766.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/3c4398a9e3281697675a95ad319a0aa5283d22a8444bf67bf433cfb769ce9766.glb.gz",
+      "bytes": 78023,
+      "sha256": "501ff904a798693ddd04032ae6c178e54292a3e1692a2f5147e8599f88cbd4b5"
+    },
+    {
+      "path": "tour/models/3c9a46996e51499c967cc2c6fe12e0d3f3ec91be1d677754090bb0eb087e1b6b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/3c9a46996e51499c967cc2c6fe12e0d3f3ec91be1d677754090bb0eb087e1b6b.glb.gz",
+      "bytes": 75934,
+      "sha256": "30ce8a26e85872a54da81821438a1d000a97a02df09f07117ac1e0b16d086c04"
+    },
+    {
+      "path": "tour/models/3d3ab163f0381c6ac3fea420ab68e8a20658f0271b1c601c949d50f08b594651.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/3d3ab163f0381c6ac3fea420ab68e8a20658f0271b1c601c949d50f08b594651.glb.gz",
+      "bytes": 100644,
+      "sha256": "0557cc238c3e46e28dd62dea259f61452aa6e5465014429664c3c42fcc9a7046"
+    },
+    {
+      "path": "tour/models/3e5e18a00c789c19b95d08cef3142914592f2d02a2b02b67cf1f768523f0a617.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/3e5e18a00c789c19b95d08cef3142914592f2d02a2b02b67cf1f768523f0a617.glb.gz",
+      "bytes": 125882,
+      "sha256": "d08c31648c5160913ce41fdb55c145faa5dedc2a01eccd0198463bc2b876744c"
+    },
+    {
+      "path": "tour/models/3f353183178ee6d869faa95f07d195e61dc2b7c9c3d45abcf1574e49fd3e38a0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/3f353183178ee6d869faa95f07d195e61dc2b7c9c3d45abcf1574e49fd3e38a0.glb.gz",
+      "bytes": 14757,
+      "sha256": "b72763c25acb8edfb6771ba54c477fe2cbba89d15dd1c75a4388c5adb105737f"
+    },
+    {
+      "path": "tour/models/42b4418eb2f25809cbcc72eff4de882ab451a39c75e6926730e44b412c1dc0d1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/42b4418eb2f25809cbcc72eff4de882ab451a39c75e6926730e44b412c1dc0d1.glb.gz",
+      "bytes": 117671,
+      "sha256": "daea632a00ec4dcd302dc59798298b84d6e2ea1166c060a6da081d9f6784f153"
+    },
+    {
+      "path": "tour/models/439463981bfffa212204ac85d85eb6459f08522865bf54d60b516d8db58a2ff1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/439463981bfffa212204ac85d85eb6459f08522865bf54d60b516d8db58a2ff1.glb.gz",
+      "bytes": 88315,
+      "sha256": "30a348905e0f7429c2d6665f82d485bebf4f5c081dca5186ffa55fdfd2489968"
+    },
+    {
+      "path": "tour/models/43d1f1717d9be105c277cd8060b67d0a735c84435c623c0d4fa9244909773abb.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/43d1f1717d9be105c277cd8060b67d0a735c84435c623c0d4fa9244909773abb.glb.gz",
+      "bytes": 41180,
+      "sha256": "20da131431e5f593d9fb07ca7daf71b328d4b5697f340394b07f5a7275a1943d"
+    },
+    {
+      "path": "tour/models/46d3af0999dfa8d48497057cba90cbbea1ac77c3151f208ac50fc0ae74d9cbb1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/46d3af0999dfa8d48497057cba90cbbea1ac77c3151f208ac50fc0ae74d9cbb1.glb.gz",
+      "bytes": 102843,
+      "sha256": "527b57391c7c878faba7e663b6082dacc4acf750dd47a6d7265106c8e481082a"
+    },
+    {
+      "path": "tour/models/470149492d6838f2f1bbf4a948cb1abcd6f415573fedc80f83001b24f42679ba.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/470149492d6838f2f1bbf4a948cb1abcd6f415573fedc80f83001b24f42679ba.glb.gz",
+      "bytes": 160014,
+      "sha256": "4e56ce6ddf46b70e9b012a84a08df97fc33960cbec353651c9760ddc142a5847"
+    },
+    {
+      "path": "tour/models/4721dfb5a7aeb9583f9c0a7adff7e905ab178dc67938db3f701b6158e260a15d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4721dfb5a7aeb9583f9c0a7adff7e905ab178dc67938db3f701b6158e260a15d.glb.gz",
+      "bytes": 16942,
+      "sha256": "4b6f0e80bc3cfd450159e5e4d02c4b53429bc2a50872a544c1533c5f022e29d8"
+    },
+    {
+      "path": "tour/models/472d8b45835477017bbf53777baf5af36e4587a2267a9b9530abb71586c1f358.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/472d8b45835477017bbf53777baf5af36e4587a2267a9b9530abb71586c1f358.glb.gz",
+      "bytes": 117693,
+      "sha256": "401c3cd0d05c9d05ab53f2dd7dc509570ee2af1a4ddc319983c7cc96dde76d2a"
+    },
+    {
+      "path": "tour/models/48869fb47b3836f2712bafd904fc69f2cb4de214f86a22cbf336c93dd6d2d64e.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/48869fb47b3836f2712bafd904fc69f2cb4de214f86a22cbf336c93dd6d2d64e.glb.gz",
+      "bytes": 410362,
+      "sha256": "ecd5e18365eec7cd6f39d39969767ee8b3eb6fd2625ca0e91128a8d2e4a08251"
+    },
+    {
+      "path": "tour/models/4a1a740fce88f440c786aa1e8ba95fcc9905d956896ea11935b1670841b9669d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4a1a740fce88f440c786aa1e8ba95fcc9905d956896ea11935b1670841b9669d.glb.gz",
+      "bytes": 63814,
+      "sha256": "de48f0953bc1bcf495322e04f752c0b0e6b79761cace521e68dab309a9a53b0a"
+    },
+    {
+      "path": "tour/models/4a43af2b11a725bd1e4f3bb5971521257ddaa3bd2700192744f32a3e17b237d2.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4a43af2b11a725bd1e4f3bb5971521257ddaa3bd2700192744f32a3e17b237d2.glb.gz",
+      "bytes": 78975,
+      "sha256": "69c62e42f1315d94e4a30e6fca2d86b0ded6a2ca437749ba6ef7abf8b88b7d25"
+    },
+    {
+      "path": "tour/models/4c1552ea23df2e80d21234ad7451a5e0da292704d3c9a31d4a6bbd913261a52b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4c1552ea23df2e80d21234ad7451a5e0da292704d3c9a31d4a6bbd913261a52b.glb.gz",
+      "bytes": 121055,
+      "sha256": "adbea18a6809492ac325b9a26f09002359d9839ef27530f133c2209098d4a98e"
+    },
+    {
+      "path": "tour/models/4d19ceb7a53ccea99aa572ac10cf3e3c1f9ac0db0414f5e0aeaedb6eff4f85a1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4d19ceb7a53ccea99aa572ac10cf3e3c1f9ac0db0414f5e0aeaedb6eff4f85a1.glb.gz",
+      "bytes": 9541,
+      "sha256": "b1bb2ed0c8317147294f7003fa7b58ba50878720e0c5687c541d9345c20a7a31"
+    },
+    {
+      "path": "tour/models/4d872d3ffdfff3ae9a9d1c97b2bc79b3f606ee05623a3328ec9d4aabbf856f34.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4d872d3ffdfff3ae9a9d1c97b2bc79b3f606ee05623a3328ec9d4aabbf856f34.glb.gz",
+      "bytes": 125541,
+      "sha256": "98a052629342d499e2387b66a1107b8726de4a1ac970bf683f9bebdca5e49cf1"
+    },
+    {
+      "path": "tour/models/4dd0e4dcbc7fbf4e44ff745bb7967bfffc0857794b7ff4045cca20fa5d7208ae.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4dd0e4dcbc7fbf4e44ff745bb7967bfffc0857794b7ff4045cca20fa5d7208ae.glb.gz",
+      "bytes": 13629,
+      "sha256": "99c71921ce26d715608b4ea4de350f762e518cd03664ff111add74185da208f1"
+    },
+    {
+      "path": "tour/models/4e0ffeb464b3c2e4354a2b80dae7d2b7a06d00ae29ab92b8302ce8f3b9292417.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4e0ffeb464b3c2e4354a2b80dae7d2b7a06d00ae29ab92b8302ce8f3b9292417.glb.gz",
+      "bytes": 109479,
+      "sha256": "b4d2dd7847d3e9e1abe1fe49b4aa30b827074f2b3fab4aa10f37efd325591c36"
+    },
+    {
+      "path": "tour/models/4edd895c62e2f8dfb0e8c5da019bc07ecca123774be5a157fecaec3a39d7de62.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4edd895c62e2f8dfb0e8c5da019bc07ecca123774be5a157fecaec3a39d7de62.glb.gz",
+      "bytes": 134191,
+      "sha256": "d464f914ad501f3bba40fc5c931bfef5b64359c1cde4aa0114845c4d27a6daf8"
+    },
+    {
+      "path": "tour/models/4f0711350c45043d2855c6335327016446dd373ae95e8582599d3a21658ac45c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/4f0711350c45043d2855c6335327016446dd373ae95e8582599d3a21658ac45c.glb.gz",
+      "bytes": 100593,
+      "sha256": "e1dec425d5a3864720fdc78fdad5b811cabdb3aa4cde18929d036eeea10b0967"
+    },
+    {
+      "path": "tour/models/501e0aea7037fe8150a43e7fe15e4d56b475f613567fcef4c0f0522c661444cd.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/501e0aea7037fe8150a43e7fe15e4d56b475f613567fcef4c0f0522c661444cd.glb.gz",
+      "bytes": 152527,
+      "sha256": "8e8740ca069ef2f26665c6e10f25587ae753c4ca83bc45ee09aa695369a063e5"
+    },
+    {
+      "path": "tour/models/50de8c93fe2d5a105a25174825040a0a46208cce43d63ca3cc49dc1f1eea455d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/50de8c93fe2d5a105a25174825040a0a46208cce43d63ca3cc49dc1f1eea455d.glb.gz",
+      "bytes": 32046,
+      "sha256": "2a1471398e85572610a7ff8e6d0b93488dc7eda129cb28ed4784e51db6209801"
+    },
+    {
+      "path": "tour/models/51110be7fc83a382faebeffc29aa5be691f995c62e9e3de24f007cf84986dbc8.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/51110be7fc83a382faebeffc29aa5be691f995c62e9e3de24f007cf84986dbc8.glb.gz",
+      "bytes": 99635,
+      "sha256": "969ae144d280bf0deec00a9371d12e958be527943c8e4ac5665974ef4acb302e"
+    },
+    {
+      "path": "tour/models/528852838259a31d7baf21919b7242119d07167daf5191064d06251728e257ce.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/528852838259a31d7baf21919b7242119d07167daf5191064d06251728e257ce.glb.gz",
+      "bytes": 78301,
+      "sha256": "6ecd5495328a13524c5e17d188ef850677180ea975175ab1adf6835d8fd3c3bb"
+    },
+    {
+      "path": "tour/models/52ff54398312bab8679bd2167e61055b1244a2790d471e8eed1e5fb4ed75edd3.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/52ff54398312bab8679bd2167e61055b1244a2790d471e8eed1e5fb4ed75edd3.glb.gz",
+      "bytes": 171364,
+      "sha256": "a45082c01edc94ffb21a1f704669d3cbe8739cadd1afdf0980147c6fd51b81d7"
+    },
+    {
+      "path": "tour/models/5436cf5e3168847bb0be38aa8bdd0a7c6b2b7444a64efc3cd8896fe359c8e76f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/5436cf5e3168847bb0be38aa8bdd0a7c6b2b7444a64efc3cd8896fe359c8e76f.glb.gz",
+      "bytes": 103680,
+      "sha256": "24da2f42f6e3603d0899f5e2df86f1f4eadb7326c8bb97e093dcc57ac866b5f0"
+    },
+    {
+      "path": "tour/models/54b7019d913b429fa206dcd11e32b4d148785c2d697de46ed2c201aee25c8368.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/54b7019d913b429fa206dcd11e32b4d148785c2d697de46ed2c201aee25c8368.glb.gz",
+      "bytes": 58485,
+      "sha256": "fd2887ba41d4b831d5d3c936a2fdfab1dde253719d7130e6af1f31dfd41bbc99"
+    },
+    {
+      "path": "tour/models/55aa572cc429b0bfc898e7fea3f8b7e746b7528f8501064541ee9b8317fde57b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/55aa572cc429b0bfc898e7fea3f8b7e746b7528f8501064541ee9b8317fde57b.glb.gz",
+      "bytes": 117312,
+      "sha256": "302e129e26d0bbcc23a865db01a48ef9a0238db1442b43e69340ebca8a190db5"
+    },
+    {
+      "path": "tour/models/55c417281e0bd5ab2abdb1d7df9ccdeac80ec965d2312b8e8cd1ba9aefbf7472.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/55c417281e0bd5ab2abdb1d7df9ccdeac80ec965d2312b8e8cd1ba9aefbf7472.glb.gz",
+      "bytes": 139431,
+      "sha256": "7ee737fe6579ed255d057ebeacb13c1b9d6a2fa535f21f32c126973610526f75"
+    },
+    {
+      "path": "tour/models/5665318d000fc316623f8be415eae43fd53f6d5b5797d93a8c6ff75809d2d516.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/5665318d000fc316623f8be415eae43fd53f6d5b5797d93a8c6ff75809d2d516.glb.gz",
+      "bytes": 14812,
+      "sha256": "b2f8fa276ef881e659ab2f05f38f741ef4e9a510aa0254d28230986041d1a623"
+    },
+    {
+      "path": "tour/models/567e804e23788c51a5d2b8c42d4fac35f69a3540fcda4c7a5eb21dbafc6e3153.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/567e804e23788c51a5d2b8c42d4fac35f69a3540fcda4c7a5eb21dbafc6e3153.glb.gz",
+      "bytes": 71997,
+      "sha256": "907ff8c1bcdb290fdb9c7521d4b6bb0758fe4260e352458fba9c96094008abd2"
+    },
+    {
+      "path": "tour/models/59d88a5fcfd58ad96756e47534adf48c50208d1b21142b0374e429aff935b126.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/59d88a5fcfd58ad96756e47534adf48c50208d1b21142b0374e429aff935b126.glb.gz",
+      "bytes": 139820,
+      "sha256": "74d1ba550ec88cd800dd48461b842cec6090714a28f0a8fe22ea703bfefffda9"
+    },
+    {
+      "path": "tour/models/5a3586210f830e0aa62463cd6a90eb9c32582684c256d0603cd1f61f282e9d4d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/5a3586210f830e0aa62463cd6a90eb9c32582684c256d0603cd1f61f282e9d4d.glb.gz",
+      "bytes": 75928,
+      "sha256": "5f64debb877239e161a7117983e868c4ba8af948fe733fc8b063401d4082ccaa"
+    },
+    {
+      "path": "tour/models/5a3a5830af248b7a4ddc71f63a3384eae3c402e92eebd6828364553935cbb6d0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/5a3a5830af248b7a4ddc71f63a3384eae3c402e92eebd6828364553935cbb6d0.glb.gz",
+      "bytes": 15401,
+      "sha256": "0360055f705ba1917c4bea27e5b090e51a7bf22498ede7e779a224e2d68c3376"
+    },
+    {
+      "path": "tour/models/5a524653ddf0ca9ec2d291753362c2a03fb536dde53a71f50e63db483ae65ae4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/5a524653ddf0ca9ec2d291753362c2a03fb536dde53a71f50e63db483ae65ae4.glb.gz",
+      "bytes": 166618,
+      "sha256": "831cd16cbdd1e06c0fa3232707ec9d870079d5f142218bc8413c3cfa51c85ccf"
+    },
+    {
+      "path": "tour/models/5bdc6fec85ee027758c616587485bf0cd57db005477621a6e8f8e34061b1828b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/5bdc6fec85ee027758c616587485bf0cd57db005477621a6e8f8e34061b1828b.glb.gz",
+      "bytes": 108413,
+      "sha256": "c06b623fd431a1529ea723f18c00a194ca9284ea25080593c3d482eb1a949684"
+    },
+    {
+      "path": "tour/models/5d3cf99a38440a4cdd48c5e11bb2041b20f2b1f5edbb51dd486900ca0b437785.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/5d3cf99a38440a4cdd48c5e11bb2041b20f2b1f5edbb51dd486900ca0b437785.glb.gz",
+      "bytes": 119118,
+      "sha256": "05dbef039dd63eb8ebad824d3b590addd6315b0d62b274da8cf62b88f36cb57f"
+    },
+    {
+      "path": "tour/models/5dc7ec01276753569c17188e0cb5f19cc4d1c9a62f72ba7d65375373b2bfcf0a.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/5dc7ec01276753569c17188e0cb5f19cc4d1c9a62f72ba7d65375373b2bfcf0a.glb.gz",
+      "bytes": 100940,
+      "sha256": "3ea78d1e2e0fd37c2695a022b3e07d703dfff95be33d123e78b4a6c146a24d31"
+    },
+    {
+      "path": "tour/models/5ead64793ca3351dc8fff10dbc860e1aef165f6c29c05851a0d9009ed8474f2b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/5ead64793ca3351dc8fff10dbc860e1aef165f6c29c05851a0d9009ed8474f2b.glb.gz",
+      "bytes": 15220,
+      "sha256": "b1d80c7dee0a7784662d7cf2f077e4bd5c707fd7a0aa8ccb6fbac4346df39072"
+    },
+    {
+      "path": "tour/models/605a4f923c628853acec0c4b02cb29e08af0e5eaafd27b7b7ace76d477924f1e.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/605a4f923c628853acec0c4b02cb29e08af0e5eaafd27b7b7ace76d477924f1e.glb.gz",
+      "bytes": 158354,
+      "sha256": "56e1ba11382d4aee8c2a901fe004ba70f18ae5a6ba8dace6c6875575b87ddd32"
+    },
+    {
+      "path": "tour/models/606e59de9c3a1a3c4a2ccf1c02e54e222b0fc124e83ee1386bb0062b5f9e557a.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/606e59de9c3a1a3c4a2ccf1c02e54e222b0fc124e83ee1386bb0062b5f9e557a.glb.gz",
+      "bytes": 303956,
+      "sha256": "0b76c86e6e47dda6baccf070cccaa9c452d1c03912e04dce4af9375d1b6eafd5"
+    },
+    {
+      "path": "tour/models/6097d3009dc1ff19181fed8430ff9aba0f75aa28fa3c8d68cfdaa36952ee69cb.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6097d3009dc1ff19181fed8430ff9aba0f75aa28fa3c8d68cfdaa36952ee69cb.glb.gz",
+      "bytes": 90532,
+      "sha256": "5c5aa682ce4ec534d352769ef23d8ea6ba9db1e9309fd3c53ccc447b92260019"
+    },
+    {
+      "path": "tour/models/61acbbee70703759ac5bbc9aa4d4182bf4ac6bc7b4af3caba5d32222f0d00eba.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/61acbbee70703759ac5bbc9aa4d4182bf4ac6bc7b4af3caba5d32222f0d00eba.glb.gz",
+      "bytes": 121600,
+      "sha256": "2c974c0d951b4995e023f3af503eac167ce9aa2505b34af1269e4eb1c7776115"
+    },
+    {
+      "path": "tour/models/63ff38b8eb9e8fabfa145357d257230327ff165ab9d6606e88c6687d1f574e60.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/63ff38b8eb9e8fabfa145357d257230327ff165ab9d6606e88c6687d1f574e60.glb.gz",
+      "bytes": 170118,
+      "sha256": "f7efd143527d7d90d30196bfaaa10639b4a579fbadbe2f2e346ecc555c74cc2c"
+    },
+    {
+      "path": "tour/models/6528ea47ee858133cc43a7d16e2f2dce43d123e04f1bcba93512974cfffecd2f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6528ea47ee858133cc43a7d16e2f2dce43d123e04f1bcba93512974cfffecd2f.glb.gz",
+      "bytes": 76981,
+      "sha256": "c083ad2447e292703cc9bbada1ce2c2eed4b2e857e9ad75085f896fb2d365b70"
+    },
+    {
+      "path": "tour/models/6776cfeb8369be70b850f3897c36c3381ca50a60d9314ba55c354afaa5b32727.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6776cfeb8369be70b850f3897c36c3381ca50a60d9314ba55c354afaa5b32727.glb.gz",
+      "bytes": 74178,
+      "sha256": "055d6b9c8f24344378a6bac54746c6b86c4fb987ad097efdca97f9eb21b83a37"
+    },
+    {
+      "path": "tour/models/677d0e9fe7a102b23231e07a4dd961682dd89d9cfe26b706a85ba514762d2bdf.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/677d0e9fe7a102b23231e07a4dd961682dd89d9cfe26b706a85ba514762d2bdf.glb.gz",
+      "bytes": 98594,
+      "sha256": "ab126119ffbee49e679f535a01770bb20012d6d0b930ca50b91c4c97252116f1"
+    },
+    {
+      "path": "tour/models/681b43425285d5628649c9c81bb852da7d4274367c5161cac37ab7084d2411bd.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/681b43425285d5628649c9c81bb852da7d4274367c5161cac37ab7084d2411bd.glb.gz",
+      "bytes": 100661,
+      "sha256": "9d2077cba53bc17b4983d0d2a6581df813423a5ef3739049d37028c4f7443041"
+    },
+    {
+      "path": "tour/models/682a630f07aedaa9cff683d5d56f5cf48f47109f3af0a92a060c341307778149.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/682a630f07aedaa9cff683d5d56f5cf48f47109f3af0a92a060c341307778149.glb.gz",
+      "bytes": 161345,
+      "sha256": "cf65d6005a7249225b58ecdfab0d491881b682185cb12261074d11865ea4f955"
+    },
+    {
+      "path": "tour/models/68388c865d65cb08d2fb2f57bd0bda76ce26ed7f889740fb658df84df4e9de7d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/68388c865d65cb08d2fb2f57bd0bda76ce26ed7f889740fb658df84df4e9de7d.glb.gz",
+      "bytes": 102003,
+      "sha256": "0dbc32b78f1c7c50400df116bae144eaeffb4622eb94e3a62caed636f2c07c8f"
+    },
+    {
+      "path": "tour/models/698b8ed88d7afeb11b305ba36bb9d6ed716612192035f7cda5a061407fce3ee5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/698b8ed88d7afeb11b305ba36bb9d6ed716612192035f7cda5a061407fce3ee5.glb.gz",
+      "bytes": 92605,
+      "sha256": "82313d223178183a52de12b1144e787983818d0b57be6e55a26060c895fd0e03"
+    },
+    {
+      "path": "tour/models/6b311b468a813aed74dee1120bcb13c45ceac6202ca141967fa37fbe155a9310.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6b311b468a813aed74dee1120bcb13c45ceac6202ca141967fa37fbe155a9310.glb.gz",
+      "bytes": 57834,
+      "sha256": "e56de4e12c98a7d758db94951bb59a08cc9f9f6a958b706eeee21dc6ea0999f1"
+    },
+    {
+      "path": "tour/models/6b57f0c63a43332e17822c205770476158e13899594e7c13b646bef6fad8d378.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6b57f0c63a43332e17822c205770476158e13899594e7c13b646bef6fad8d378.glb.gz",
+      "bytes": 69827,
+      "sha256": "88034442b346a96f4ce517dbb5c48dd444e9894989b1c2096f30d0b85eeddcef"
+    },
+    {
+      "path": "tour/models/6c03e2edd4621386a34d9f2d929d8c9823b4e7a9d2e9d15b24274912085599b0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6c03e2edd4621386a34d9f2d929d8c9823b4e7a9d2e9d15b24274912085599b0.glb.gz",
+      "bytes": 13874,
+      "sha256": "e57430f38bd1c12fa67570d1fcc0fd032bc4129ca5f6e58dd0d509e9dbc74291"
+    },
+    {
+      "path": "tour/models/6c402dc14087a38d2b391f91159a1a7d3c11ca98caa1c86fecf7e35f5c3cf45a.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6c402dc14087a38d2b391f91159a1a7d3c11ca98caa1c86fecf7e35f5c3cf45a.glb.gz",
+      "bytes": 415488,
+      "sha256": "920f4ad6009914aa4aef047d42c3e34e6cf5d1c8b35ea86cacf9d9cb791f87de"
+    },
+    {
+      "path": "tour/models/6c9cbf96d330b5a7424bb917c1e4b9543e6c273ae2319a888c60d76a00434a95.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6c9cbf96d330b5a7424bb917c1e4b9543e6c273ae2319a888c60d76a00434a95.glb.gz",
+      "bytes": 95694,
+      "sha256": "f7608c61a5121d7b82aebdc59346d44afcd33bab2d7b7d1f0a4dbf215123d9c7"
+    },
+    {
+      "path": "tour/models/6d38eef7bc7f3969642065e3146f9003b2c790cde36affe0370e3c56c9ae8793.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6d38eef7bc7f3969642065e3146f9003b2c790cde36affe0370e3c56c9ae8793.glb.gz",
+      "bytes": 117146,
+      "sha256": "6e532924bd5f35c957eb17dc1c0b99dea56742d2d1e39fa61bb4f61d85ac3d5f"
+    },
+    {
+      "path": "tour/models/6e9d029d5df64a956d7c08abd62fb82fef9921b533ecc48113658536139313b0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6e9d029d5df64a956d7c08abd62fb82fef9921b533ecc48113658536139313b0.glb.gz",
+      "bytes": 77450,
+      "sha256": "554da30fc77eac84335d9299f18b7c0716e16418b6e16a145b385c5b4d315222"
+    },
+    {
+      "path": "tour/models/6ecccfa30c3ea51e79ff36ac26e430a6146f91e310e35797025edb29d07ccdbd.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6ecccfa30c3ea51e79ff36ac26e430a6146f91e310e35797025edb29d07ccdbd.glb.gz",
+      "bytes": 158705,
+      "sha256": "60309bc169d63d048c781c465ac870efe0de26c4861c66f17a18a8e7db57c56f"
+    },
+    {
+      "path": "tour/models/6ee1bb57d1b63485262bd80acfbb94f493aec217daf95575844df84b2e4b93a5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/6ee1bb57d1b63485262bd80acfbb94f493aec217daf95575844df84b2e4b93a5.glb.gz",
+      "bytes": 376723,
+      "sha256": "1997ab1cc8423d622a86333a8a306bca590d59f5d15bd2968e2d3a5a4c5b5260"
+    },
+    {
+      "path": "tour/models/7032915fcc3b03e7a3c2992872e7b6127113ebc3b7f2927a7b319e7105099406.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7032915fcc3b03e7a3c2992872e7b6127113ebc3b7f2927a7b319e7105099406.glb.gz",
+      "bytes": 72158,
+      "sha256": "ce9c6619c7c650c97b86b46f6ecf6bf2d3869f42b78db3359f13dd48f9e10b9a"
+    },
+    {
+      "path": "tour/models/713eb08e8c95f6bf457d29fe3c9e421dbe76730352bbe1950068794ca9354344.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/713eb08e8c95f6bf457d29fe3c9e421dbe76730352bbe1950068794ca9354344.glb.gz",
+      "bytes": 124367,
+      "sha256": "d6e140c5864eda179b3f4b76ed0c948e455a1b2d148b44aaadd2e9be74c0dd92"
+    },
+    {
+      "path": "tour/models/71845d46847a5743ae14ff19ddf2cd341cac17c5ebbb3e4a3371cbf324ca5eac.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/71845d46847a5743ae14ff19ddf2cd341cac17c5ebbb3e4a3371cbf324ca5eac.glb.gz",
+      "bytes": 107172,
+      "sha256": "64247294e744560049f4b63df73c4cb0104a8dd11773132122d474e0eca685a5"
+    },
+    {
+      "path": "tour/models/7242d34ebb81d38a36867854cd7989afd314a38255b51cd59be2e3435e3d8901.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7242d34ebb81d38a36867854cd7989afd314a38255b51cd59be2e3435e3d8901.glb.gz",
+      "bytes": 81327,
+      "sha256": "bc02baa7b4f33cc98aac45d178f98dd2f30aa23e8e692c4951cbfde0d339c053"
+    },
+    {
+      "path": "tour/models/730f149b94d7fd5013a0550420427ed36aee0cc6a3ea1ee3802c5db792eb30e8.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/730f149b94d7fd5013a0550420427ed36aee0cc6a3ea1ee3802c5db792eb30e8.glb.gz",
+      "bytes": 197386,
+      "sha256": "5f9aeaa9a2f9863a03e4bdb3843d21cbb40c35a38ace58b916cbb00cf6659fc5"
+    },
+    {
+      "path": "tour/models/7321dd4522e44e32c17df9f4b2c248672d74773c32939b0c5ccdc73f6818c8a0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7321dd4522e44e32c17df9f4b2c248672d74773c32939b0c5ccdc73f6818c8a0.glb.gz",
+      "bytes": 81950,
+      "sha256": "17e8eecf148fe629ddac31bd076c81e47d6899d5ab962bf449014da23b923b55"
+    },
+    {
+      "path": "tour/models/73594b35e024a09d80e7fb7f97f79a2e99dffbb6ac004aab5fe5bd67b0e58c20.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/73594b35e024a09d80e7fb7f97f79a2e99dffbb6ac004aab5fe5bd67b0e58c20.glb.gz",
+      "bytes": 92773,
+      "sha256": "fa613d9283aed1170e007ecaadc522c75aed79f73f2f08c32b5b5ee18ad78056"
+    },
+    {
+      "path": "tour/models/736c09ea835f16d783dc893ccd17ba7ab574e0c96d4bbece9ef1086a73e3342b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/736c09ea835f16d783dc893ccd17ba7ab574e0c96d4bbece9ef1086a73e3342b.glb.gz",
+      "bytes": 17495,
+      "sha256": "1f5b2f943a841ddd41cecbd813ca6372cdff1ef4c6e8ea4876f66e9109c49cfb"
+    },
+    {
+      "path": "tour/models/73c0858e8a524eba1182ae99e4a12e4d303614d9c6cd34e4ef9fb4eb8abeaaf9.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/73c0858e8a524eba1182ae99e4a12e4d303614d9c6cd34e4ef9fb4eb8abeaaf9.glb.gz",
+      "bytes": 76554,
+      "sha256": "75976cd3f5da5a5fb200eca7249ea5513180b8e11b2e20a5f9672586b38bcc8c"
+    },
+    {
+      "path": "tour/models/7428944d4cae91c60425ef921e7881659b7b2077cd0073b378fddaf67c88d16a.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7428944d4cae91c60425ef921e7881659b7b2077cd0073b378fddaf67c88d16a.glb.gz",
+      "bytes": 97753,
+      "sha256": "712f7a460601bccd4f90b6c33e4fa2cbd17a9e77b241d6976a84523ebf853e5d"
+    },
+    {
+      "path": "tour/models/7462fa55de5c33855c91615d702d622f42de11737f8e4adafd6e539cc7ce4c82.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7462fa55de5c33855c91615d702d622f42de11737f8e4adafd6e539cc7ce4c82.glb.gz",
+      "bytes": 77639,
+      "sha256": "c9515a4b74c0760eb3e198ea85f445a4859334bb8258503d2ee3f16a60ce2ad8"
+    },
+    {
+      "path": "tour/models/749e75d83b7551a4521aed5c1ec56d0328496d901ed16a4e59080bceface6afb.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/749e75d83b7551a4521aed5c1ec56d0328496d901ed16a4e59080bceface6afb.glb.gz",
+      "bytes": 94377,
+      "sha256": "2b7bf1ad2af275c7001beb97c6e9bc4210ccaf1eb1aa42ad2e6070fe217a5924"
+    },
+    {
+      "path": "tour/models/7500a4a3cb4568dd929a87c600bfe54c94619b05e1279f309e4872fb9849a829.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7500a4a3cb4568dd929a87c600bfe54c94619b05e1279f309e4872fb9849a829.glb.gz",
+      "bytes": 16989,
+      "sha256": "4db99d0a7f911e3dfe68feab598dd8c691d2f0f079596947f1ece896d35b094b"
+    },
+    {
+      "path": "tour/models/75a33b6d9c7b4d8a40be45d0ba44fd3938f00b9f688768ab704d74838bd13be6.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/75a33b6d9c7b4d8a40be45d0ba44fd3938f00b9f688768ab704d74838bd13be6.glb.gz",
+      "bytes": 188786,
+      "sha256": "6263197c21a30b7e384ea5d306447a26210eb51a64e533d548c5318d69f1c6a7"
+    },
+    {
+      "path": "tour/models/76688c6e2cbd9ec051c17d603df6401aef27e2dcd2a7de78d994157c71e6a5d7.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/76688c6e2cbd9ec051c17d603df6401aef27e2dcd2a7de78d994157c71e6a5d7.glb.gz",
+      "bytes": 186217,
+      "sha256": "5c6b3a47c444665083132c760c36e65d2583642d782d865bc7675e2a72808bc7"
+    },
+    {
+      "path": "tour/models/76ebad5954f117ce82a29c19c73b8ef69eadbd94a2da154a9f3fe4d7dbd8f03f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/76ebad5954f117ce82a29c19c73b8ef69eadbd94a2da154a9f3fe4d7dbd8f03f.glb.gz",
+      "bytes": 180272,
+      "sha256": "a32ea4bd73dff3f2cd4f58f22853e9f96f50691c0f3b7d52fc007ca4597d6789"
+    },
+    {
+      "path": "tour/models/78220c8a37e1075958a4c6e9447723db0088b07593c0a7736fb8b9a16f675fb4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/78220c8a37e1075958a4c6e9447723db0088b07593c0a7736fb8b9a16f675fb4.glb.gz",
+      "bytes": 65965,
+      "sha256": "61e882de7e5fc4fe8db88c9b5053636d885f9096bf6cd9503a34d1781e3f1a91"
+    },
+    {
+      "path": "tour/models/79f54746c5c0e81531da0e8888e08985f656cc724a5479b9aa30b0c431a89910.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/79f54746c5c0e81531da0e8888e08985f656cc724a5479b9aa30b0c431a89910.glb.gz",
+      "bytes": 102004,
+      "sha256": "c8943cb19b653118f3b363451f7b5f0c36a878950e0133a98ad8a0c4981d8aee"
+    },
+    {
+      "path": "tour/models/7b5aa561e93b35ccbcb50cad729b74cc0f4cd06ec387444521abf19af5fcc5e1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7b5aa561e93b35ccbcb50cad729b74cc0f4cd06ec387444521abf19af5fcc5e1.glb.gz",
+      "bytes": 256587,
+      "sha256": "bd4c1d9e6c3455b8fd85f80bf3edd4f079b685c98bde25596874141dbaa9d5fa"
+    },
+    {
+      "path": "tour/models/7c0735fcf1ffe904b1bb32d01c5426f9943742b3767049191a7491d9c40228e1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7c0735fcf1ffe904b1bb32d01c5426f9943742b3767049191a7491d9c40228e1.glb.gz",
+      "bytes": 148831,
+      "sha256": "de39bddfe17b5813e7875f09a16c5d56fcced53bec0d5a0c2001da6efddcc495"
+    },
+    {
+      "path": "tour/models/7d62f7be1e697fa155643128723618f895eaea75e7cd8656324d32f98cc81a71.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7d62f7be1e697fa155643128723618f895eaea75e7cd8656324d32f98cc81a71.glb.gz",
+      "bytes": 56646,
+      "sha256": "8fcd6a824def9d14195d04be764869a3e3466bfa27f977119d9a399efe406219"
+    },
+    {
+      "path": "tour/models/7f21f0879902b84db5ed2a4950c419494e601c037366c338d0b6949468083c55.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7f21f0879902b84db5ed2a4950c419494e601c037366c338d0b6949468083c55.glb.gz",
+      "bytes": 57688,
+      "sha256": "a43594e9662f1ca727cabb922cd344d8a93e27f90070c3704291e3c6589f93bf"
+    },
+    {
+      "path": "tour/models/7fb3ba580eb5eb9df650f80981c480c3d61811fd064acd647f0b1bdb4b58d898.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7fb3ba580eb5eb9df650f80981c480c3d61811fd064acd647f0b1bdb4b58d898.glb.gz",
+      "bytes": 100649,
+      "sha256": "520ab8b94210c188ee09dbfecc112e8b229ee05aafef4fb2a56da77812dc21d1"
+    },
+    {
+      "path": "tour/models/7ffd9af2188e27ab003c39860129c638efe5ce4db908cc0572ccaad283b107bb.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/7ffd9af2188e27ab003c39860129c638efe5ce4db908cc0572ccaad283b107bb.glb.gz",
+      "bytes": 410515,
+      "sha256": "02855fb66f26c922ca6bd420103262f8c91e1e1ed650929564f438c2210b3bd2"
+    },
+    {
+      "path": "tour/models/8070853651a48a8b345645d2d7c836e44f742b9cf310fef6177a8f75d10620ad.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/8070853651a48a8b345645d2d7c836e44f742b9cf310fef6177a8f75d10620ad.glb.gz",
+      "bytes": 41176,
+      "sha256": "26bf78ceafda749a177ee2f354d845d74604828bc8352588823c0bb54b931c5e"
+    },
+    {
+      "path": "tour/models/8156ee691dcf664b24d900c0651fd7fd08f1ca2e7154a44e67cde34fb8e65ee8.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/8156ee691dcf664b24d900c0651fd7fd08f1ca2e7154a44e67cde34fb8e65ee8.glb.gz",
+      "bytes": 120112,
+      "sha256": "de2e49a71ca097c52b57fc707c6564d6fd8b08d25472c5bff0bdcf1f96af7142"
+    },
+    {
+      "path": "tour/models/827e21adf0a9a172cf40666d136c6d3d27b236cfcc30e178a09f4d8f7149e5db.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/827e21adf0a9a172cf40666d136c6d3d27b236cfcc30e178a09f4d8f7149e5db.glb.gz",
+      "bytes": 98872,
+      "sha256": "59d47b00a945cbb586ddfa2b69bc6c51c87ba1912ba7fa0709c7b441cb8be1b0"
+    },
+    {
+      "path": "tour/models/832371dba5335b54b8b3504ae8f922edf84747c0db11dc7c3a8b17580ff09fdc.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/832371dba5335b54b8b3504ae8f922edf84747c0db11dc7c3a8b17580ff09fdc.glb.gz",
+      "bytes": 98604,
+      "sha256": "fc125d02fa131a5e5e34d99b441bbacafd7de151d425c281feeea49c05e166af"
+    },
+    {
+      "path": "tour/models/839d5c0db7e45f57bc2e82eb02759048cfc58e005a6f151efada24a6c675d92b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/839d5c0db7e45f57bc2e82eb02759048cfc58e005a6f151efada24a6c675d92b.glb.gz",
+      "bytes": 146774,
+      "sha256": "fb2c396d4fb115fde77d907c283706e661d10eaeb56a9a0c1effe7ba8cc088b6"
+    },
+    {
+      "path": "tour/models/83d99924cfaf24b62fac86f2c87b464dd26ccf5ae8f145a19530c79333805542.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/83d99924cfaf24b62fac86f2c87b464dd26ccf5ae8f145a19530c79333805542.glb.gz",
+      "bytes": 13779,
+      "sha256": "8fdcba8405793d5d17037a144dcb6f991c8cf06a01e5335580c202b705c5b11b"
+    },
+    {
+      "path": "tour/models/83e0497bbf9ba85976403ffed5d84515b0c43964da88b32eb7c81cd3e19a92f9.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/83e0497bbf9ba85976403ffed5d84515b0c43964da88b32eb7c81cd3e19a92f9.glb.gz",
+      "bytes": 26022,
+      "sha256": "8d431f2593b20e62caf25290d5fa2c5863b4367d5ecbb34c882130536410050d"
+    },
+    {
+      "path": "tour/models/842841873e90c736cc6ce961a2c813ee117d857d2c8e5e7721fcf12bcdc0260d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/842841873e90c736cc6ce961a2c813ee117d857d2c8e5e7721fcf12bcdc0260d.glb.gz",
+      "bytes": 23254,
+      "sha256": "686762d19424eee89667e9b8257bc286744fd07040c0c9b10fd09ccd396e586d"
+    },
+    {
+      "path": "tour/models/87d0184db978b6d1ac14ecd0f7fee3798c89819aedc450a5bea4af7a935923b4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/87d0184db978b6d1ac14ecd0f7fee3798c89819aedc450a5bea4af7a935923b4.glb.gz",
+      "bytes": 108644,
+      "sha256": "0c77a7d04efdaed280a41ed22ffd48488b3841fd7571277ec113c3c004f25d55"
+    },
+    {
+      "path": "tour/models/89543cc704a33a38674113b4b4af012a9791c5a98d110b1f8e87855ae7ed4a96.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/89543cc704a33a38674113b4b4af012a9791c5a98d110b1f8e87855ae7ed4a96.glb.gz",
+      "bytes": 14361,
+      "sha256": "b83cf204cbaf275a95440406662f7dd07d4528c09f9eca7859125673dff47c36"
+    },
+    {
+      "path": "tour/models/8af24e36fbc24f3c0e32f801f8e7aafca1e5bae565bb8179813e0e16f8248576.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/8af24e36fbc24f3c0e32f801f8e7aafca1e5bae565bb8179813e0e16f8248576.glb.gz",
+      "bytes": 99006,
+      "sha256": "46a55285f2a21476bcda1be1a4c377d58508b0d5d1eed7b36321b7e6894eba55"
+    },
+    {
+      "path": "tour/models/8bc53e1ba619d32754df8855677f1de273f07b48c904a3ecf573a248a5c27145.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/8bc53e1ba619d32754df8855677f1de273f07b48c904a3ecf573a248a5c27145.glb.gz",
+      "bytes": 213397,
+      "sha256": "b1ea57c7b84e915e37d63edbd2a3edb303f40e2bf1c101d49a3f74fa71dfcc76"
+    },
+    {
+      "path": "tour/models/8c73002e60db696bb2160822b40cec4e89303a1b5b9f7c624bc79a375bc374c4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/8c73002e60db696bb2160822b40cec4e89303a1b5b9f7c624bc79a375bc374c4.glb.gz",
+      "bytes": 101440,
+      "sha256": "97b115fe393439c9ab4b72591db54ef0e7aef78e190350e3254e01cda6bda9dc"
+    },
+    {
+      "path": "tour/models/8d253dc3e4b4202ffe15b8a29d5e5e54d59ec8fc63be5a668c5bb113b6e85bfe.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/8d253dc3e4b4202ffe15b8a29d5e5e54d59ec8fc63be5a668c5bb113b6e85bfe.glb.gz",
+      "bytes": 80943,
+      "sha256": "8bb7331b8e4090c5cc473b748e0f5c4edc70abd1ad35ea68a2aca6ba06a165bf"
+    },
+    {
+      "path": "tour/models/8fa36cdd5808913841212978d1a643e0b665842a9c3b2b6fa023fca95ab520d3.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/8fa36cdd5808913841212978d1a643e0b665842a9c3b2b6fa023fca95ab520d3.glb.gz",
+      "bytes": 188938,
+      "sha256": "77df994f468226d50d5b52541aebdbd770f54b7e4b95c0271efb47071db558e7"
+    },
+    {
+      "path": "tour/models/8fe9085668d421ae6ea4255c19004597ded84df8dcfdbdfb571786163d88f36b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/8fe9085668d421ae6ea4255c19004597ded84df8dcfdbdfb571786163d88f36b.glb.gz",
+      "bytes": 83450,
+      "sha256": "960e3fba942dfd1fa30883b25cc297962ea3d4cdb9065e3f53e164bf22bf780a"
+    },
+    {
+      "path": "tour/models/902b9c9f6f9032eac6b784bbd66e829f7b4f15e2458ab280a2658e515501c98b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/902b9c9f6f9032eac6b784bbd66e829f7b4f15e2458ab280a2658e515501c98b.glb.gz",
+      "bytes": 40115,
+      "sha256": "baf3452841527b360af5dfea4de70c84b41da739f9dbf0b9130d48379af1fae5"
+    },
+    {
+      "path": "tour/models/90539cff5f3877b0a29b1bce6223030495915886e43906483153578eec26c0c3.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/90539cff5f3877b0a29b1bce6223030495915886e43906483153578eec26c0c3.glb.gz",
+      "bytes": 98986,
+      "sha256": "be984159e7b2bb85343e574e703bd423981d9edcf97a4a02898b5281521c4f5d"
+    },
+    {
+      "path": "tour/models/90c547242ca71b9723f6ca5ee6c067c8d9c94ed7fd9701fd1bda7b5ee2d83e7c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/90c547242ca71b9723f6ca5ee6c067c8d9c94ed7fd9701fd1bda7b5ee2d83e7c.glb.gz",
+      "bytes": 170182,
+      "sha256": "91b9c65f32ff17347f24214a936016483e09a5372faaf261b4978484d77183a0"
+    },
+    {
+      "path": "tour/models/91c04438a81454dfe7d94439bd169833c3538586c3b1775a5c7b2e2c540e5256.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/91c04438a81454dfe7d94439bd169833c3538586c3b1775a5c7b2e2c540e5256.glb.gz",
+      "bytes": 91240,
+      "sha256": "a983c768e28e266cedb4c5d7a2bc3b83c23fe21d27f581f8ce0326b66ee8aa15"
+    },
+    {
+      "path": "tour/models/92070a67708d4f1bb001c729f5f8b868f5f539b1d75d938cae0ab1f43aaaa304.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/92070a67708d4f1bb001c729f5f8b868f5f539b1d75d938cae0ab1f43aaaa304.glb.gz",
+      "bytes": 118378,
+      "sha256": "f72747249ba880d99b106b2840e77120b28cd58fec43ae55c9fc4c651a5fc3a0"
+    },
+    {
+      "path": "tour/models/936e0290a1259c22907dba784b3043e74f23e5743f0a815dcb005f930f0e1aa5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/936e0290a1259c22907dba784b3043e74f23e5743f0a815dcb005f930f0e1aa5.glb.gz",
+      "bytes": 90433,
+      "sha256": "8b692bf3f12ee1e3b846047dc659a9ecb3a944cffb23b1b41e8e3f0f988aabe9"
+    },
+    {
+      "path": "tour/models/93eda245122c9d5acd813c84fe2c843558f2610dba144edd4fe15e2e7ed1c7d4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/93eda245122c9d5acd813c84fe2c843558f2610dba144edd4fe15e2e7ed1c7d4.glb.gz",
+      "bytes": 180559,
+      "sha256": "b8da17450dc121bc367eba02746252704df055f567026416126f6b7a64324c95"
+    },
+    {
+      "path": "tour/models/9604741d873d5376754766fcc02e39be95bf84f4789bfbe6f1019239c7805a07.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9604741d873d5376754766fcc02e39be95bf84f4789bfbe6f1019239c7805a07.glb.gz",
+      "bytes": 64356,
+      "sha256": "6aee66cb76670d853e40b753c75a5a50438f5887d8e019b232b123e82fe40992"
+    },
+    {
+      "path": "tour/models/962692ad3dbff0d84f1d48c10e6072cabdd24f2b49c98bf97e6e5bae50223124.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/962692ad3dbff0d84f1d48c10e6072cabdd24f2b49c98bf97e6e5bae50223124.glb.gz",
+      "bytes": 63277,
+      "sha256": "8cfd1df2b9acb361260b7adbd925c903adaa0212897532235900df94639a53ac"
+    },
+    {
+      "path": "tour/models/971a2550725cd010a26f92c504f7e8ff13c0e6d32fac6988cee773c88477194c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/971a2550725cd010a26f92c504f7e8ff13c0e6d32fac6988cee773c88477194c.glb.gz",
+      "bytes": 21707,
+      "sha256": "abfb474bf66cc14e0f9f170bb7afc707c4d0b8188197cfddcf948894463ebb0a"
+    },
+    {
+      "path": "tour/models/988cf85ecce2751b2c31e42b2731b6b295c7b3e0e2e56a92e18cc06d81531773.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/988cf85ecce2751b2c31e42b2731b6b295c7b3e0e2e56a92e18cc06d81531773.glb.gz",
+      "bytes": 100554,
+      "sha256": "9b2552d4d3483b5a5621d22b60b9d140a08eb26e249c23ffb4ee7e3aeed09aa1"
+    },
+    {
+      "path": "tour/models/9906815ff8503606db0174299db3a89126751e22c3dd805794823ca5308da681.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9906815ff8503606db0174299db3a89126751e22c3dd805794823ca5308da681.glb.gz",
+      "bytes": 95907,
+      "sha256": "b43607330886a1f2297fc9fe2b85e002f9bcffde0a9d0b941a14104b9eacf9fe"
+    },
+    {
+      "path": "tour/models/9a0836069fe08ac38614a3cf4fba5e888ebe3e2b8b98bc0465d40f373040c563.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9a0836069fe08ac38614a3cf4fba5e888ebe3e2b8b98bc0465d40f373040c563.glb.gz",
+      "bytes": 47056,
+      "sha256": "d3897c2042d79b840b0f35915598db3140e5107c079ed94bc94fdd636a2cce6b"
+    },
+    {
+      "path": "tour/models/9abee77d07d51b609c470eec43dde680349b5405aec2b5bab0cf076b1936d2a9.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9abee77d07d51b609c470eec43dde680349b5405aec2b5bab0cf076b1936d2a9.glb.gz",
+      "bytes": 29045,
+      "sha256": "d784cc0cc298b5a6e7e44c271661f33e2ab96b4b37392cc13cac743505df29f2"
+    },
+    {
+      "path": "tour/models/9b7fb90db46160351c81d0376d9358f943f648a6da552c7a4d19611512c745bd.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9b7fb90db46160351c81d0376d9358f943f648a6da552c7a4d19611512c745bd.glb.gz",
+      "bytes": 42975,
+      "sha256": "2e2607722da1966328b3854c87c64740e267b4eab2fcfc76b0389ba5d0233072"
+    },
+    {
+      "path": "tour/models/9cbfefbfa7bd628bb8f495af06d7c16004ccbaa86f53497808a24847ec2d4208.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9cbfefbfa7bd628bb8f495af06d7c16004ccbaa86f53497808a24847ec2d4208.glb.gz",
+      "bytes": 81139,
+      "sha256": "0ef0c9ffe27fafada5ca8dab302f42d69777a2e1ea41d38844d1b09c8bd86e83"
+    },
+    {
+      "path": "tour/models/9d75dfa2c0c5ef718b7e5d254e0ee54cefb0d2d7fecda21e9e2844cc0286fbca.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9d75dfa2c0c5ef718b7e5d254e0ee54cefb0d2d7fecda21e9e2844cc0286fbca.glb.gz",
+      "bytes": 20259,
+      "sha256": "7556d17e3a840ec45785942887a5d75495e96a81cfa59a258324e6a17ae8c6c3"
+    },
+    {
+      "path": "tour/models/9d8a1203cb5246b9197d49ddc724c259d5c1bb7f8b8e41298e7b6f7829ec4d9f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9d8a1203cb5246b9197d49ddc724c259d5c1bb7f8b8e41298e7b6f7829ec4d9f.glb.gz",
+      "bytes": 58084,
+      "sha256": "f33452d6caeb85a7c67f9577c44715b66704ca1643afa7378fea75d3e01dacec"
+    },
+    {
+      "path": "tour/models/9debb3140672ecfaa103a18caee53e1254c6ca26a90bb625f5ddd721b4691201.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9debb3140672ecfaa103a18caee53e1254c6ca26a90bb625f5ddd721b4691201.glb.gz",
+      "bytes": 403022,
+      "sha256": "bdeab5fe4e487dc878d9321d2d9cc80aeadb3fc75696de274b9f0015a266475f"
+    },
+    {
+      "path": "tour/models/9ed2617ecf0c5dc5610d7b730f798a86d24fe0cd3fdb43a9c8cc4adf33019cb5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/9ed2617ecf0c5dc5610d7b730f798a86d24fe0cd3fdb43a9c8cc4adf33019cb5.glb.gz",
+      "bytes": 102918,
+      "sha256": "7dd96aa64973885dc3e1897da493030e3f3fe542e9b69d5d751ffd2bf5b25ca7"
+    },
+    {
+      "path": "tour/models/a03951b64ddc7732b943b2140d206fa41cf07396029064b6f1d9fa48f8ae21f8.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a03951b64ddc7732b943b2140d206fa41cf07396029064b6f1d9fa48f8ae21f8.glb.gz",
+      "bytes": 75387,
+      "sha256": "15faebd0b7f5d8cc3e7496cb88ee9302f4dd5cb331315f9885a2d95b67fe46b2"
+    },
+    {
+      "path": "tour/models/a179d4387d2f8bed419dac61a53fcaa0db0929dce97b8adef48bb584a5efeea0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a179d4387d2f8bed419dac61a53fcaa0db0929dce97b8adef48bb584a5efeea0.glb.gz",
+      "bytes": 213115,
+      "sha256": "64259b2bfd70d291a1e2cea6c9d2117cb1b4caaa9ff4a4cd80a6c103520818ad"
+    },
+    {
+      "path": "tour/models/a296f84b3379b9131a25de3ccf2db99759130b5ca617c32f71bc7721cb3d449c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a296f84b3379b9131a25de3ccf2db99759130b5ca617c32f71bc7721cb3d449c.glb.gz",
+      "bytes": 189004,
+      "sha256": "4b2c71546bdc25f952cc038e419f1e08c9d60fddd364b0f21f3e4a6249853f08"
+    },
+    {
+      "path": "tour/models/a3f45577f58f139b7cbdc288653482b118519ced79cabcc684182f196d98b64d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a3f45577f58f139b7cbdc288653482b118519ced79cabcc684182f196d98b64d.glb.gz",
+      "bytes": 98805,
+      "sha256": "08ddd3ebbd78f3c0773f6fe67f00ea9462324a45bfd53016f5aab1c973f67d49"
+    },
+    {
+      "path": "tour/models/a488acdd07c3ff279dc384005f891069353e9d23d5599a11b15055990cdb6808.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a488acdd07c3ff279dc384005f891069353e9d23d5599a11b15055990cdb6808.glb.gz",
+      "bytes": 148001,
+      "sha256": "265e8139a0939307cc691aa1c0f5c9baa8f286652178376ca54e03d899c84f9f"
+    },
+    {
+      "path": "tour/models/a49584b06375af99867c5b212e24fc2a3710f454621d7058763831fcf2165e58.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a49584b06375af99867c5b212e24fc2a3710f454621d7058763831fcf2165e58.glb.gz",
+      "bytes": 85979,
+      "sha256": "1c6cadba0ed25e17dc9920bb4ffd7dd4b4e3a29d0e9f31d168ca76ddab28681f"
+    },
+    {
+      "path": "tour/models/a4980fed5b1e8c4feafada426160a303700b5801a87559c87a8abfea624e671c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a4980fed5b1e8c4feafada426160a303700b5801a87559c87a8abfea624e671c.glb.gz",
+      "bytes": 107277,
+      "sha256": "1d0a37b36d74a7d2ecdbb1f3728bf93472b63068c004ddee6eefdce133341bb3"
+    },
+    {
+      "path": "tour/models/a4a00a8816b45e16aa35de6c88873b5090b560a21f88259c0d3e144c4567fd33.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a4a00a8816b45e16aa35de6c88873b5090b560a21f88259c0d3e144c4567fd33.glb.gz",
+      "bytes": 63467,
+      "sha256": "6b7a3e92f7cdd45deffb3d50d2883a6f6e65be331c9c8230e9d502f044d47ffc"
+    },
+    {
+      "path": "tour/models/a53fb554ba9e832f52e6ccaf25b4b2eade45e251d37c9705f526c465a8546e36.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a53fb554ba9e832f52e6ccaf25b4b2eade45e251d37c9705f526c465a8546e36.glb.gz",
+      "bytes": 88259,
+      "sha256": "0ff27540e8bf31290a1239affd35e9add3982c592f09590e653ac69a9d0ba184"
+    },
+    {
+      "path": "tour/models/a60500b38284ae434b03d2461a8f30f60a72011105b85177b4bd2f10a9db675f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a60500b38284ae434b03d2461a8f30f60a72011105b85177b4bd2f10a9db675f.glb.gz",
+      "bytes": 17668,
+      "sha256": "608ad466e051fa1b6ae1ea5f90b31e0c1fbf88a07d7a15130ed6856f97e4fb9e"
+    },
+    {
+      "path": "tour/models/a75cc7ddfdbf05dfcc684a4a4c955816a93ff3d5a7af3097197624eb4c848bd4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a75cc7ddfdbf05dfcc684a4a4c955816a93ff3d5a7af3097197624eb4c848bd4.glb.gz",
+      "bytes": 88494,
+      "sha256": "47f24fcecdd7869fe6edb5e87a943f752b217e88e70a513a93bcb016f8bfc5f6"
+    },
+    {
+      "path": "tour/models/a84ed2b185cded7157b2b7280cdf465c79837f9850da916d7aff0004ed5b272a.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a84ed2b185cded7157b2b7280cdf465c79837f9850da916d7aff0004ed5b272a.glb.gz",
+      "bytes": 166714,
+      "sha256": "da5d284e2061794dee139cb92d4877eb7179b467f06fd8959b4804a6ea97930a"
+    },
+    {
+      "path": "tour/models/a9198f56fed0d941a560200b721d1c6b3ae89770ebc3c7b53b0a2601d5d50a4f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a9198f56fed0d941a560200b721d1c6b3ae89770ebc3c7b53b0a2601d5d50a4f.glb.gz",
+      "bytes": 105844,
+      "sha256": "3073e010a2f777b40c799b144a638f85358dc93ca447bf7249943134a3ae7a55"
+    },
+    {
+      "path": "tour/models/a98a36bda6f9f7a6d304de747a09d41b82eacf4cd23c38b540d088f90d52b9f9.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/a98a36bda6f9f7a6d304de747a09d41b82eacf4cd23c38b540d088f90d52b9f9.glb.gz",
+      "bytes": 69089,
+      "sha256": "f2bc64c92a426badd497c7bd2d4f186902ef34ffd4a21e614fdecbab7279da36"
+    },
+    {
+      "path": "tour/models/aa8565a0cb5ceba8090fad154c3bd4c266d219a627856062ac3c19c61c29e9d2.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/aa8565a0cb5ceba8090fad154c3bd4c266d219a627856062ac3c19c61c29e9d2.glb.gz",
+      "bytes": 98652,
+      "sha256": "e681640d6643736c28f7adfcea2c5b4cac3536b2315f993bfcefb9bb82c1428e"
+    },
+    {
+      "path": "tour/models/ab39c24ac3578de573216e9e476a073951c128c34669a2f24d5256a4d82c56be.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ab39c24ac3578de573216e9e476a073951c128c34669a2f24d5256a4d82c56be.glb.gz",
+      "bytes": 58540,
+      "sha256": "1f0f6c16197e6328a6cbdf6957035d8ad9aee49202248e369d2ec47c9e1df760"
+    },
+    {
+      "path": "tour/models/acbdd2ab13f1798ffeb5112fecb96b88ca39373571987c30c8b8d43abbbf0ae9.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/acbdd2ab13f1798ffeb5112fecb96b88ca39373571987c30c8b8d43abbbf0ae9.glb.gz",
+      "bytes": 155921,
+      "sha256": "6844682affa759ebfb0f45c9a672f0688c590b646ffd29cc488ba3a1737b3301"
+    },
+    {
+      "path": "tour/models/acc187cba18bac7a4b512587e94f15ba5cf447d8a47af3bcd5a6c3ce2b0f75d3.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/acc187cba18bac7a4b512587e94f15ba5cf447d8a47af3bcd5a6c3ce2b0f75d3.glb.gz",
+      "bytes": 64511,
+      "sha256": "eb05aa443b2538b27cfd232663c2b6cce0d02683dbed9c93ff47e5efacdd91ab"
+    },
+    {
+      "path": "tour/models/ad18bfcbc55a0fc3c21cf6001734710d573681e43a9cec0b9d151c31f501c289.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ad18bfcbc55a0fc3c21cf6001734710d573681e43a9cec0b9d151c31f501c289.glb.gz",
+      "bytes": 141594,
+      "sha256": "65b09eef31ce771c446d6bbaa791457a212984fee743ba095b00118f8883e927"
+    },
+    {
+      "path": "tour/models/ae14c6c8c6e5959a62ad9cc22fdef6ed6be2e9b1eaaec563681cf70735aa25cc.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ae14c6c8c6e5959a62ad9cc22fdef6ed6be2e9b1eaaec563681cf70735aa25cc.glb.gz",
+      "bytes": 15912,
+      "sha256": "6d44e32a946fe9dd04f39f88b4a329c2a082c213cdffacac3e2eabfa4487a5d0"
+    },
+    {
+      "path": "tour/models/ae6a4372461b168c7c4640d1ff287a0e1e4943828305fa9128214f5c8e645dd7.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ae6a4372461b168c7c4640d1ff287a0e1e4943828305fa9128214f5c8e645dd7.glb.gz",
+      "bytes": 105469,
+      "sha256": "00f976b1c2d6de759b9dcfb2044f0a1e9f65bd1d3191fa91d7da9d604f708f1f"
+    },
+    {
+      "path": "tour/models/b11efc771a53b11090b6ddc38afaec88d01d85ad52a6e8fce24ac9b4c34a93cb.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/b11efc771a53b11090b6ddc38afaec88d01d85ad52a6e8fce24ac9b4c34a93cb.glb.gz",
+      "bytes": 67190,
+      "sha256": "a4360e0f6936ed296aa15aa5bfa23806c21bb2336efb5a467cd30633b6165e0a"
+    },
+    {
+      "path": "tour/models/b165499de0d4eb885bd6b86c45ed8ad3e21d47aa8897ddd870979e001042caea.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/b165499de0d4eb885bd6b86c45ed8ad3e21d47aa8897ddd870979e001042caea.glb.gz",
+      "bytes": 54492,
+      "sha256": "5ee7c0938b87f35ddf7f48e103e75fac92157541c47c7ca64c8e699a88b9da37"
+    },
+    {
+      "path": "tour/models/b16a8665c79ba53da63c3863eb534bbc58be0d7f4abced7e2deebbf855fbfb86.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/b16a8665c79ba53da63c3863eb534bbc58be0d7f4abced7e2deebbf855fbfb86.glb.gz",
+      "bytes": 16852,
+      "sha256": "b46100760a0d2fcb015af6ee709b473d610d9584f7d2b47a5877ee91e8d7d649"
+    },
+    {
+      "path": "tour/models/b188991c206286ae38195fbe12621f4c96036e1c9df4562e9ce5c2877e1554a8.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/b188991c206286ae38195fbe12621f4c96036e1c9df4562e9ce5c2877e1554a8.glb.gz",
+      "bytes": 87268,
+      "sha256": "d9e1e24e4a82adb659152507496ef13b722c1c84aaa86a257f36285fbf5da77c"
+    },
+    {
+      "path": "tour/models/b3567582b96d866698e1b5bc40fe21ae76ccabaf47b458c9ac9c02f184af0868.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/b3567582b96d866698e1b5bc40fe21ae76ccabaf47b458c9ac9c02f184af0868.glb.gz",
+      "bytes": 128197,
+      "sha256": "a7d353d5d3c744a1e69849537ffd6818c8e85c4c39c08e1bb40fe80d5cf726de"
+    },
+    {
+      "path": "tour/models/b3977b067e253b87a6645273d9452c22724362efc115a2e8b93064a0a7950a9f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/b3977b067e253b87a6645273d9452c22724362efc115a2e8b93064a0a7950a9f.glb.gz",
+      "bytes": 156544,
+      "sha256": "054e948d613ce6f4e3a779441dbf245a41f9a958d2fad031f83a87abfd343f8b"
+    },
+    {
+      "path": "tour/models/b6a9406a6a2a308b238b842c383efb29cd728b2ab9b94776b364994635616065.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/b6a9406a6a2a308b238b842c383efb29cd728b2ab9b94776b364994635616065.glb.gz",
+      "bytes": 89953,
+      "sha256": "6e6c459a4e321d13916644259de639bb0623841dec2d36466494dce52a79ba79"
+    },
+    {
+      "path": "tour/models/b80609fe05675d8270673e7ea6ea889ec75de8dba10b1b387139cea48ffe54cd.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/b80609fe05675d8270673e7ea6ea889ec75de8dba10b1b387139cea48ffe54cd.glb.gz",
+      "bytes": 139584,
+      "sha256": "349b6ca22f5f2392eaf973cae0880297d0317173471c53c961b6833a7b14cedb"
+    },
+    {
+      "path": "tour/models/b9f5880bab04320ff6143b7fcd837443787de7f48ec6c1877de2cf0135ee6dbe.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/b9f5880bab04320ff6143b7fcd837443787de7f48ec6c1877de2cf0135ee6dbe.glb.gz",
+      "bytes": 148198,
+      "sha256": "a92b7c96573a40a2d0b9f20796998a14d190036e009aee4af5fe70969970d3af"
+    },
+    {
+      "path": "tour/models/ba3a65012ab5b5b86a2766b964592fc19265c3cd24cd53a07dc0ac709ff90e7f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ba3a65012ab5b5b86a2766b964592fc19265c3cd24cd53a07dc0ac709ff90e7f.glb.gz",
+      "bytes": 48657,
+      "sha256": "0e0226c139838874caa31cd1726608554f9b3b71fa3f286d7a14d074b10fccb1"
+    },
+    {
+      "path": "tour/models/bbb9d6dd1b1227b890068ae6782d0f26dee0687f718d4e4bcddb6ae624e3e3cb.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/bbb9d6dd1b1227b890068ae6782d0f26dee0687f718d4e4bcddb6ae624e3e3cb.glb.gz",
+      "bytes": 77048,
+      "sha256": "3fdd900bec9a3b83e1e7d8fe3c708c3e688d5fb598ef5f6fc01ad9bf110ebafb"
+    },
+    {
+      "path": "tour/models/bcaa02040f30d4b7c274d5b08319d6b8c1ced1dc6d7683fdb892092ff8439988.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/bcaa02040f30d4b7c274d5b08319d6b8c1ced1dc6d7683fdb892092ff8439988.glb.gz",
+      "bytes": 569982,
+      "sha256": "f73769bdf3a11572712d47b1a9f0a9e35e4d9790de634c7db8c076be3bf4c751"
+    },
+    {
+      "path": "tour/models/bd811448bed2ecb0709fb0d77ead52cd0df613b20d26c43213ec298b863fc1a7.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/bd811448bed2ecb0709fb0d77ead52cd0df613b20d26c43213ec298b863fc1a7.glb.gz",
+      "bytes": 57448,
+      "sha256": "bc89680092460ce09b7cc1585fcfc3913ca0c01222e5b9481c7816dfbc2fd6a8"
+    },
+    {
+      "path": "tour/models/bdae0f2ca6d1d8b116b9d7357f34263f14b399072bc524d7fd759a692b6aa161.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/bdae0f2ca6d1d8b116b9d7357f34263f14b399072bc524d7fd759a692b6aa161.glb.gz",
+      "bytes": 81014,
+      "sha256": "4794e488556cfa383b8e31c1329c21162c89fbdc1d7c23eaec29d1c8998d7e66"
+    },
+    {
+      "path": "tour/models/be5aa7dc4de1274b60871f82a3ca3bea13b82f8fe4385dc9bde4b40af1ffaaf6.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/be5aa7dc4de1274b60871f82a3ca3bea13b82f8fe4385dc9bde4b40af1ffaaf6.glb.gz",
+      "bytes": 20709,
+      "sha256": "46349c7fbdb3f8154259b3324338374051faaf55389be97b717837d42ecfec22"
+    },
+    {
+      "path": "tour/models/bfab164ab0220277d48ebda2230852be04d594b168dfd5edad82fbd196831f44.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/bfab164ab0220277d48ebda2230852be04d594b168dfd5edad82fbd196831f44.glb.gz",
+      "bytes": 182919,
+      "sha256": "449ed0b970d47903b5fc766769849efd4b7fecab46e858fad7bf77c9649c1c37"
+    },
+    {
+      "path": "tour/models/bfe5dcb8df025c74cd6efd11d61d6baa969921f961cd231d761cd41a0464b760.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/bfe5dcb8df025c74cd6efd11d61d6baa969921f961cd231d761cd41a0464b760.glb.gz",
+      "bytes": 410354,
+      "sha256": "8a278b21fb186ca6a262ec7c5434f84df7aa0af4ea24f5ba3fe2fbf51abee71c"
+    },
+    {
+      "path": "tour/models/c014c01d4dbaea5fd8817204a07564627ec4de679708e84a5cd865a025526044.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c014c01d4dbaea5fd8817204a07564627ec4de679708e84a5cd865a025526044.glb.gz",
+      "bytes": 341825,
+      "sha256": "58da82038e9a302de4fd5c932a0c09f95178a8e502d9fa5e5a762d453ad53a22"
+    },
+    {
+      "path": "tour/models/c08db3392e50946ca9b824c793f5f3a33effd01206fe48293dfa47b5076efc45.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c08db3392e50946ca9b824c793f5f3a33effd01206fe48293dfa47b5076efc45.glb.gz",
+      "bytes": 40922,
+      "sha256": "cf1ad08dd69e061ae33d5c2ddd086be62967fb4621bc0615ca62dd2e5c34be21"
+    },
+    {
+      "path": "tour/models/c1530b2741e5aa5fadea10116c338beaba430a476bef7d0192776027d79ec63e.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c1530b2741e5aa5fadea10116c338beaba430a476bef7d0192776027d79ec63e.glb.gz",
+      "bytes": 47367,
+      "sha256": "06cf8375b9f31adfd215ad4a13e9c34ecb8c9877e05cb8fbe8ba77c720a14da8"
+    },
+    {
+      "path": "tour/models/c1b9b553c9042f1701aa5b358d4181e866fd97b1af2b1e756d2f1e9fac96f30d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c1b9b553c9042f1701aa5b358d4181e866fd97b1af2b1e756d2f1e9fac96f30d.glb.gz",
+      "bytes": 36063,
+      "sha256": "5cfa1949a830bdca0d765da15358919028d1176b80b1039ffa9bef86fd86c11c"
+    },
+    {
+      "path": "tour/models/c30d08e1c0c34c6b2aa44f0591552001dbb3d11d82e6628ddb147d166e94f823.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c30d08e1c0c34c6b2aa44f0591552001dbb3d11d82e6628ddb147d166e94f823.glb.gz",
+      "bytes": 100953,
+      "sha256": "8d5b0649efd50d444e3150fa445265d46c2cbf265a21ea84a3eed0da0037c314"
+    },
+    {
+      "path": "tour/models/c331d9c27d659aedc770dcfc6d82f89f65289b1a65c3c084d9e3e5928d3108b7.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c331d9c27d659aedc770dcfc6d82f89f65289b1a65c3c084d9e3e5928d3108b7.glb.gz",
+      "bytes": 118494,
+      "sha256": "ff1cd4eea9841d3a9cf8d962eb9be7e00a677075cfc20ac74e7ada3c3602cc1b"
+    },
+    {
+      "path": "tour/models/c393008410582001025063de60ea174d2aafdf7ec09637478e7917995cf12224.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c393008410582001025063de60ea174d2aafdf7ec09637478e7917995cf12224.glb.gz",
+      "bytes": 78841,
+      "sha256": "785ee58bb3860e9a6ba690ed1b85599997c9952ceef4770c910c4a17461423f7"
+    },
+    {
+      "path": "tour/models/c4cac65925d114278952918a050944eee3726d2e0c468d1fb414489ce0a2639c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c4cac65925d114278952918a050944eee3726d2e0c468d1fb414489ce0a2639c.glb.gz",
+      "bytes": 86488,
+      "sha256": "8a054a3e9fc1a63a1d4f4ffa59a8b8e3fee695cd76dcc5a9f09e8607850b07d9"
+    },
+    {
+      "path": "tour/models/c59938c67011e4e7cb17ba4bc7853cbb4965811b8e078d4ae1d8d69a3a0cbf61.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c59938c67011e4e7cb17ba4bc7853cbb4965811b8e078d4ae1d8d69a3a0cbf61.glb.gz",
+      "bytes": 77192,
+      "sha256": "e31b3f213f92457db02908cdeeb0181d50f74bca21b3b03d0c812cf3a268a0d3"
+    },
+    {
+      "path": "tour/models/c5a9c7f75bda42a5e86a3bf96c65db78f3fff4c97d500236bc028c2391d30983.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c5a9c7f75bda42a5e86a3bf96c65db78f3fff4c97d500236bc028c2391d30983.glb.gz",
+      "bytes": 572354,
+      "sha256": "8db08ed6f599b61f146aad48ec474d54fe7e037627fd8d1ada7410d59cce84a3"
+    },
+    {
+      "path": "tour/models/c619504e8078b9b1e53227cb9619fa5c28d2bcf33d4ea57c246db39a9505848f.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c619504e8078b9b1e53227cb9619fa5c28d2bcf33d4ea57c246db39a9505848f.glb.gz",
+      "bytes": 16674,
+      "sha256": "85d114eec6eafc409b65f2ef58ff39dfc0e8e882a2639fdb4f3119a72e336f70"
+    },
+    {
+      "path": "tour/models/c632b423c91ae0c2d3969fe0fad5fbf0f8b71ecc1b16e704c240565f521cc707.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c632b423c91ae0c2d3969fe0fad5fbf0f8b71ecc1b16e704c240565f521cc707.glb.gz",
+      "bytes": 100749,
+      "sha256": "1145ce7525f168a18aca4a36accb8099e86e99823719bd0d1e279b3676d92031"
+    },
+    {
+      "path": "tour/models/c65ca0d3cb0b1a30cf936b382a34d8a9983144a3fdee433ef2a9c499163d51db.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c65ca0d3cb0b1a30cf936b382a34d8a9983144a3fdee433ef2a9c499163d51db.glb.gz",
+      "bytes": 178786,
+      "sha256": "2ecc44ab740a0f6f83c1f6942207d78103a2a121525cb9c598a05e29acfb9bfd"
+    },
+    {
+      "path": "tour/models/c6a49b0e53838870a60569dd6494d481d156d57540ea5b7d8eb09e01465c9218.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c6a49b0e53838870a60569dd6494d481d156d57540ea5b7d8eb09e01465c9218.glb.gz",
+      "bytes": 103989,
+      "sha256": "b7943041594e2b5ed7f29bddcfe0e881f66af247692a956d75ba051b768799b9"
+    },
+    {
+      "path": "tour/models/c6c5a744077d3174d1ed72f3279a64921ac95bbf3a52882518db2f28fe395bb1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c6c5a744077d3174d1ed72f3279a64921ac95bbf3a52882518db2f28fe395bb1.glb.gz",
+      "bytes": 170636,
+      "sha256": "ebebe7810e307765038e3e55756f0dd0f790129d6058119cd2b6d82a7bd93956"
+    },
+    {
+      "path": "tour/models/c72b03401d017c606a0d98d8f2cf4d576e2ff4cba8e85dcf7e1f8263bfaa2c36.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c72b03401d017c606a0d98d8f2cf4d576e2ff4cba8e85dcf7e1f8263bfaa2c36.glb.gz",
+      "bytes": 120989,
+      "sha256": "513944a296fd0339ab76b9ad9119fccd99287594e30713dbd56691a2677ca3cd"
+    },
+    {
+      "path": "tour/models/c759d873188f45192389c0992ca2ce0042724c5b465fd9c028d35cbe3ea7a0e9.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c759d873188f45192389c0992ca2ce0042724c5b465fd9c028d35cbe3ea7a0e9.glb.gz",
+      "bytes": 43228,
+      "sha256": "b814b03a2dab32445e3e6cf1cf0f291ca0b84fc00e26d8f2595b8dee33f09681"
+    },
+    {
+      "path": "tour/models/c8c3fd053c3f41e78e7cadd4677afbca9a601bf412192ac53a2118fd9c9f7847.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c8c3fd053c3f41e78e7cadd4677afbca9a601bf412192ac53a2118fd9c9f7847.glb.gz",
+      "bytes": 121457,
+      "sha256": "c28cf1a5895d3d120dbf89377d8cae093ea76794983956a318a8cbc3f1de209c"
+    },
+    {
+      "path": "tour/models/c8f934aea872aac6ab13addac155d3f3fbf4f113bdd076ac0735d71a82a433f7.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c8f934aea872aac6ab13addac155d3f3fbf4f113bdd076ac0735d71a82a433f7.glb.gz",
+      "bytes": 105261,
+      "sha256": "79bc8675e3502cc016c8141b0f0334d68a00b04127e845268df0046bd72f390c"
+    },
+    {
+      "path": "tour/models/c945b7173ec5f979e8cd738aab1ad647bd11dc7b78441569cc7609e409491458.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c945b7173ec5f979e8cd738aab1ad647bd11dc7b78441569cc7609e409491458.glb.gz",
+      "bytes": 341372,
+      "sha256": "cf253d735fd27249b85dff5fcb9bac4634e63c86073793eaf716af6c01106b19"
+    },
+    {
+      "path": "tour/models/c9d26e7232540ee7773e7886b4b471e6d60bb66fd5acd2aec9f0fb55a96afd99.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/c9d26e7232540ee7773e7886b4b471e6d60bb66fd5acd2aec9f0fb55a96afd99.glb.gz",
+      "bytes": 158917,
+      "sha256": "15a7892cbf6bd02e0e4b96b4a6c65e3fe76fdd783365aa1b771132cc92875cbf"
+    },
+    {
+      "path": "tour/models/cc35bb607b89c86d68e9757a038108a078fe001e531b4810e73937f4290ec590.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/cc35bb607b89c86d68e9757a038108a078fe001e531b4810e73937f4290ec590.glb.gz",
+      "bytes": 101127,
+      "sha256": "34e565dd422ad860f2bc5f93f2aa6f422e6595ae97eff22fbd391452d26d0d3d"
+    },
+    {
+      "path": "tour/models/cd0c2ad19fd6c3c233ab641357a75679d5e9700528042cf6b5cb9b7be377fd54.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/cd0c2ad19fd6c3c233ab641357a75679d5e9700528042cf6b5cb9b7be377fd54.glb.gz",
+      "bytes": 12874,
+      "sha256": "d6371dd0e702b307d7b7b6b3274bc0ac62bca6a02a695f9af330508ce2190f57"
+    },
+    {
+      "path": "tour/models/cdb97ce6eb35af8c49cba73ff48f050b51ab179c4f5882ae4410b465b208cb61.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/cdb97ce6eb35af8c49cba73ff48f050b51ab179c4f5882ae4410b465b208cb61.glb.gz",
+      "bytes": 78174,
+      "sha256": "df36298d419ece9203dccc5bf5d52d0943fded9745872e4c23c115de0f20a672"
+    },
+    {
+      "path": "tour/models/cdc0942082760a1ea924be8a2cece6e2ec4b2d8bcce7ca5eb4efac9f096915db.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/cdc0942082760a1ea924be8a2cece6e2ec4b2d8bcce7ca5eb4efac9f096915db.glb.gz",
+      "bytes": 410538,
+      "sha256": "e99ca97a8dd4a6d3ae0aef8e039d66b3bc1b51e0db4d3c2209282a9ae33907da"
+    },
+    {
+      "path": "tour/models/ce5b54a6f428d497c6d87a22a195d8e7b0c74247c19676968d255ac2a7bf61e4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ce5b54a6f428d497c6d87a22a195d8e7b0c74247c19676968d255ac2a7bf61e4.glb.gz",
+      "bytes": 256332,
+      "sha256": "8e08c3f8ee8ffb760feaadbeaf97ef27d6eb48abcee836c3abae9f36adbe052b"
+    },
+    {
+      "path": "tour/models/cf3030088656f00407dccf919b6ee0ad61b0c4f466da2ba306ac23d51d03c800.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/cf3030088656f00407dccf919b6ee0ad61b0c4f466da2ba306ac23d51d03c800.glb.gz",
+      "bytes": 113700,
+      "sha256": "85023004433017364524cee2fd67a60a690f8f06b4cca2f600577de835b6fc1e"
+    },
+    {
+      "path": "tour/models/d0d687d26b75f03c322de368b87f8de77e0b2ca9d2528c20ca0be1e4665d5c34.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/d0d687d26b75f03c322de368b87f8de77e0b2ca9d2528c20ca0be1e4665d5c34.glb.gz",
+      "bytes": 183345,
+      "sha256": "17efa998979087f2bcac0c603e21046fd5e5edc30bd1648ffb02cc3d5c257b41"
+    },
+    {
+      "path": "tour/models/d0f54c5eed99c31192577d1e21dffcc3e3e50163ad08084091b5cbe9aeb0a0a4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/d0f54c5eed99c31192577d1e21dffcc3e3e50163ad08084091b5cbe9aeb0a0a4.glb.gz",
+      "bytes": 99812,
+      "sha256": "6703cc8b0f9a7bbdf166b3f8558505da6b2d69cf23e8daa90c4297ffcea4a74a"
+    },
+    {
+      "path": "tour/models/d28aaaa9bf67887a4b682fdabaaf63ac38236c17e14b3d83b8708c09c994fca7.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/d28aaaa9bf67887a4b682fdabaaf63ac38236c17e14b3d83b8708c09c994fca7.glb.gz",
+      "bytes": 17635,
+      "sha256": "caabc612ae52e5777ed77800440a1f962fb48bdb4f4f996dda5e893e50261c44"
+    },
+    {
+      "path": "tour/models/d35be46c5bfdd2d78d163d2315f00687ba7ceaa6a6585100a6d8cce20e5085b4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/d35be46c5bfdd2d78d163d2315f00687ba7ceaa6a6585100a6d8cce20e5085b4.glb.gz",
+      "bytes": 192659,
+      "sha256": "8ad7823bfeba2de1c7475b1020f02e157d7ef2423ae91a0f8ca3b731709e5afc"
+    },
+    {
+      "path": "tour/models/d3651e619d817d75dafc9a1ae027c0fe8f52a2d203a02f961041ac2fc3ac2b98.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/d3651e619d817d75dafc9a1ae027c0fe8f52a2d203a02f961041ac2fc3ac2b98.glb.gz",
+      "bytes": 19833,
+      "sha256": "9742f8dc4abf810835747fa09d4dc2af8529815d7c370a62cee95506a67660f4"
+    },
+    {
+      "path": "tour/models/d50d81e5d7169e37af5ce8ae76dc8d54189d5232fd1c56f3394618da48274347.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/d50d81e5d7169e37af5ce8ae76dc8d54189d5232fd1c56f3394618da48274347.glb.gz",
+      "bytes": 40116,
+      "sha256": "4267041082566e681952ad96d6174c36c4ebc020d2078cd5b93d8f76c0a99c6d"
+    },
+    {
+      "path": "tour/models/d53c9c92bfd1fa20bd177fde9ce1cff20cb77f39604ae3b0714446c269d815d0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/d53c9c92bfd1fa20bd177fde9ce1cff20cb77f39604ae3b0714446c269d815d0.glb.gz",
+      "bytes": 82564,
+      "sha256": "09b9ef70a6ee52c3dd77c488e2b89ea6413e26d94555732265c25d24e716d0ed"
+    },
+    {
+      "path": "tour/models/d6de2c027dac6a9148399e47be12e83f3ebecf3a56e8f4f0863178eeef54f7e0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/d6de2c027dac6a9148399e47be12e83f3ebecf3a56e8f4f0863178eeef54f7e0.glb.gz",
+      "bytes": 118267,
+      "sha256": "faf7641b226f7bfb75f920bc4d55625c957b6ca7c9c3489bd209d915458efdd5"
+    },
+    {
+      "path": "tour/models/d842ffce493267cf5d306834dcec0ec5152d1745914da9fda8a7b1fdb92ef9f9.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/d842ffce493267cf5d306834dcec0ec5152d1745914da9fda8a7b1fdb92ef9f9.glb.gz",
+      "bytes": 16147,
+      "sha256": "1a9b947ae7790f29016ccfcbe4152219662a64ab6fbf6b2a008b04de41dfa08b"
+    },
+    {
+      "path": "tour/models/daf31ce3bb755de7c9417ceeb9f74164fbc350f8a06a48912ac85f5a293591e6.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/daf31ce3bb755de7c9417ceeb9f74164fbc350f8a06a48912ac85f5a293591e6.glb.gz",
+      "bytes": 103571,
+      "sha256": "20d4d40fa39ee440413277168e91a92a4ccc199de204a9710971c49eb221b58b"
+    },
+    {
+      "path": "tour/models/db8da65248d0edd656a194d9f995276857e056c3961d488306a5087e1f5e1f43.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/db8da65248d0edd656a194d9f995276857e056c3961d488306a5087e1f5e1f43.glb.gz",
+      "bytes": 14819,
+      "sha256": "ba169320fa9191ab75bc79ed5f37a346ea077bd1f16a5da35a4ce0b96046d2da"
+    },
+    {
+      "path": "tour/models/dc8102955084b078ed3fcb35be2702dbf553c25f1785fe7a35dbe4b99a9bc844.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/dc8102955084b078ed3fcb35be2702dbf553c25f1785fe7a35dbe4b99a9bc844.glb.gz",
+      "bytes": 99838,
+      "sha256": "0f0b244a30c99a66fd685aa8ecb394bdde0fa5c76b43e4d6d5cf97bd5066ee7e"
+    },
+    {
+      "path": "tour/models/dc86df0ef6163eb32c5147bcf65b815610ca34e232a28fcad609d892de0060fd.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/dc86df0ef6163eb32c5147bcf65b815610ca34e232a28fcad609d892de0060fd.glb.gz",
+      "bytes": 99046,
+      "sha256": "5b34d4008f5cab033f35b47aa12bd53dc8db1f03d44a408d1c03b205d8833518"
+    },
+    {
+      "path": "tour/models/dcb35699820cc450d742d1ca315745c480605aad76033ad1a37f567b4a231a2c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/dcb35699820cc450d742d1ca315745c480605aad76033ad1a37f567b4a231a2c.glb.gz",
+      "bytes": 10780,
+      "sha256": "1eb86dfc835ec8a1ef18ea018d337ad1a604d4db476fdaa674515a0e29cf0561"
+    },
+    {
+      "path": "tour/models/dcf009b9fdba7d17eb9a0dc3fb31699a66026816bc5be69cd43ea6392367da44.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/dcf009b9fdba7d17eb9a0dc3fb31699a66026816bc5be69cd43ea6392367da44.glb.gz",
+      "bytes": 200290,
+      "sha256": "fa9204b5e75563a8ecfd01a17fa4b3b43aefa324d8c4189b6ac7b6edbc7d28cf"
+    },
+    {
+      "path": "tour/models/dd442cdeaf0db0c62cbaa9b4bdc729eb256be7e59af0113743eb546088d6bb1d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/dd442cdeaf0db0c62cbaa9b4bdc729eb256be7e59af0113743eb546088d6bb1d.glb.gz",
+      "bytes": 125267,
+      "sha256": "f7e9d775db677922213afeb7d2f5c2148765f24be41afd0b4b0f8c1994338bfd"
+    },
+    {
+      "path": "tour/models/de42c3d2b853a14be6b5aed930fd0a4d0876f6838f8ff6d49d874ae4a05b3cc4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/de42c3d2b853a14be6b5aed930fd0a4d0876f6838f8ff6d49d874ae4a05b3cc4.glb.gz",
+      "bytes": 59913,
+      "sha256": "cc5d708f953fe2b037b7736486cf1bd56d1e00e48fe237fec97644417a394476"
+    },
+    {
+      "path": "tour/models/df3381a8b7baf27eb45063f83be7e049881c0346684695ffbe9710045073e78e.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/df3381a8b7baf27eb45063f83be7e049881c0346684695ffbe9710045073e78e.glb.gz",
+      "bytes": 148549,
+      "sha256": "f57c70693c9d29fb8fdc418bd66ff81dcdd42f97524eb71764a536e695531af9"
+    },
+    {
+      "path": "tour/models/e082f744ff32fb2fb05408093f71652dbcaeda6278e1e0eccdc87bc077c14562.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/e082f744ff32fb2fb05408093f71652dbcaeda6278e1e0eccdc87bc077c14562.glb.gz",
+      "bytes": 99834,
+      "sha256": "8f8b05e1ce5dfdf06bd182a1ea82b3bb29093037b710f496761a4d53f2dffa62"
+    },
+    {
+      "path": "tour/models/e11b87aaa74d62f22f323b80f268870ec4aed7855cdd379e1f2d58c215e1e7a8.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/e11b87aaa74d62f22f323b80f268870ec4aed7855cdd379e1f2d58c215e1e7a8.glb.gz",
+      "bytes": 75973,
+      "sha256": "88ec3d5ded17a1c110fa3886b98be77d25ec88babdc284d7a661c5f83cdcc51c"
+    },
+    {
+      "path": "tour/models/e1714b7dd073a97b664b6362cce1609fd6320a76a785cb0e452c527135340fd5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/e1714b7dd073a97b664b6362cce1609fd6320a76a785cb0e452c527135340fd5.glb.gz",
+      "bytes": 178871,
+      "sha256": "06de00bf9f09fbb14bfa625e4b37dc8d37c56b40de03e3352248892542781953"
+    },
+    {
+      "path": "tour/models/e3192df8a37f7f93aa404d3a9f74df33bdbafa89aafd88a534f899f89212d513.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/e3192df8a37f7f93aa404d3a9f74df33bdbafa89aafd88a534f899f89212d513.glb.gz",
+      "bytes": 93821,
+      "sha256": "9c7b4b1ba5ea74853357bdfdb6762c2316ef7778a56b814e4bf35ce1a7dce871"
+    },
+    {
+      "path": "tour/models/e3423fa2036ba1e0c9b6cb1d599acea1d380e5964cbca6f46ef24e2e565a69f4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/e3423fa2036ba1e0c9b6cb1d599acea1d380e5964cbca6f46ef24e2e565a69f4.glb.gz",
+      "bytes": 98056,
+      "sha256": "2ff6406b516c1c9aa8b0866ee84a9808c994c0d2452465916d23fc9ced69dcdb"
+    },
+    {
+      "path": "tour/models/e507a7f553b563e5ef06f4addbd74a4dc6200df1d490a894cded32c5b95c2b00.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/e507a7f553b563e5ef06f4addbd74a4dc6200df1d490a894cded32c5b95c2b00.glb.gz",
+      "bytes": 81254,
+      "sha256": "3ebeee5fe84d25108e9790904b529a0f7fdf14a02166f0a2014563eafe1a2a38"
+    },
+    {
+      "path": "tour/models/e57440d41dd1c1026040510618d013f8f06fe049799346a86ef59ed6d8aeec36.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/e57440d41dd1c1026040510618d013f8f06fe049799346a86ef59ed6d8aeec36.glb.gz",
+      "bytes": 65903,
+      "sha256": "ff2a0e010a01639edb15b9ade6b5a397dcbd552925fcd838bfbaf6a132cb3022"
+    },
+    {
+      "path": "tour/models/e709870cb23dadb70f805504bc08c89fc58cfa9c4a5b58c79ff6b7c36a49be45.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/e709870cb23dadb70f805504bc08c89fc58cfa9c4a5b58c79ff6b7c36a49be45.glb.gz",
+      "bytes": 131763,
+      "sha256": "5db58952326aad73dfca269d7e13c2ce43c8fbbc7d25ef49808252abbb766a80"
+    },
+    {
+      "path": "tour/models/e9c496d3bb3e744a17b7d314de7886574e18c16bbe27562681c4bf3139f8432a.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/e9c496d3bb3e744a17b7d314de7886574e18c16bbe27562681c4bf3139f8432a.glb.gz",
+      "bytes": 415876,
+      "sha256": "fdaca8b086ae6e8f420fe490961ea0a4efd35888203e8085bf21f7b560b16ec2"
+    },
+    {
+      "path": "tour/models/eab171b087aa9bf6b16f2d98377fda726abc9706957b7c8e7f5502935d660ad4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/eab171b087aa9bf6b16f2d98377fda726abc9706957b7c8e7f5502935d660ad4.glb.gz",
+      "bytes": 79661,
+      "sha256": "fbde5a9ada7c5e8c918de2cc844802cb0e117ac6452e32a6e004f2a3f7692605"
+    },
+    {
+      "path": "tour/models/eafec12ea2624d2c1502e75dd97a55845ae2eb403e56b2fca8e40be278e68726.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/eafec12ea2624d2c1502e75dd97a55845ae2eb403e56b2fca8e40be278e68726.glb.gz",
+      "bytes": 100120,
+      "sha256": "7315cbc2e4ca504786693a2fec0c287050b642d31710f3b065f80456a8b84c48"
+    },
+    {
+      "path": "tour/models/ec0121605abe4d27a00dd37e37cbe54df9772dba5f6cd5382bcfd82377617ac5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ec0121605abe4d27a00dd37e37cbe54df9772dba5f6cd5382bcfd82377617ac5.glb.gz",
+      "bytes": 128220,
+      "sha256": "fb25a57e1f3379b048ae83f50f7a408e7068add43e13281f4f2d71b16b8fada5"
+    },
+    {
+      "path": "tour/models/ed08fa51ca9dfe1b435076d56d6e19b1f8d68c59ea29ef76d5fdf356bd55c574.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ed08fa51ca9dfe1b435076d56d6e19b1f8d68c59ea29ef76d5fdf356bd55c574.glb.gz",
+      "bytes": 80193,
+      "sha256": "f0beb61f3afd3df48bbd105950b812e105559681a988f35cce0350623dbd17b1"
+    },
+    {
+      "path": "tour/models/ed101b13ae13e106c774e0a33a0420da082d770046b4d06b46e3b27f2aac23c8.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ed101b13ae13e106c774e0a33a0420da082d770046b4d06b46e3b27f2aac23c8.glb.gz",
+      "bytes": 156050,
+      "sha256": "a968f34d87fd849f21524c67f58edf3f01930ba52f8cb7d88836466b72da3705"
+    },
+    {
+      "path": "tour/models/ed1c6d76c8cd49be6cfff8ac85b198dcafe82f89952e3ec142afa8fcd38db579.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ed1c6d76c8cd49be6cfff8ac85b198dcafe82f89952e3ec142afa8fcd38db579.glb.gz",
+      "bytes": 50514,
+      "sha256": "3388fe96686427c362919a646f16a2037e9cd319012a769dfe2709b461721813"
+    },
+    {
+      "path": "tour/models/ee57e668d251bb7f905cbb359423c3aeb37660d5cdbd469c26e4916b07896b4d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ee57e668d251bb7f905cbb359423c3aeb37660d5cdbd469c26e4916b07896b4d.glb.gz",
+      "bytes": 16438,
+      "sha256": "5d84069bc641e7ce4d29d29b3dbf16c8a9074e0feaf852a1b3da3b588f9bda47"
+    },
+    {
+      "path": "tour/models/ee5e74851e773def673746c31a9c3fa5e6d2d6cb023c0c237f2d75a8ea65039b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ee5e74851e773def673746c31a9c3fa5e6d2d6cb023c0c237f2d75a8ea65039b.glb.gz",
+      "bytes": 131683,
+      "sha256": "df36d62af9ad1e4733fbc7053185c368edc49c5174da16d383c11f6cf3b1542b"
+    },
+    {
+      "path": "tour/models/efc77920b2ef8d067ba47c5f2b27b11651a393ce475cbd2b13db4e4b90947490.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/efc77920b2ef8d067ba47c5f2b27b11651a393ce475cbd2b13db4e4b90947490.glb.gz",
+      "bytes": 25209,
+      "sha256": "10cec7a2ebe12d3e266d94bbb508fea479d117094a0670e750c29fa22b721fc8"
+    },
+    {
+      "path": "tour/models/f0996ae9473816f198594ba212563c115d0e1a190ff7bc22664111a62d5eddd4.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f0996ae9473816f198594ba212563c115d0e1a190ff7bc22664111a62d5eddd4.glb.gz",
+      "bytes": 90830,
+      "sha256": "5d5ab5a02087fd06a3606437c2012f6a7c986068c471b7353f950a27c1ee1a3a"
+    },
+    {
+      "path": "tour/models/f0d364de9ce9dfb828f70b260c0f5bd8b22c945e284b9e923dc8e1365ba253b0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f0d364de9ce9dfb828f70b260c0f5bd8b22c945e284b9e923dc8e1365ba253b0.glb.gz",
+      "bytes": 26931,
+      "sha256": "b06aa98dea0d50b7f5b79b2f3f3b8f624b5f13763caf797e999c92b5c4394456"
+    },
+    {
+      "path": "tour/models/f137782063a922ae7cc8edb0e5ca6bdc0978924307d5ff37c06306586ffe9581.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f137782063a922ae7cc8edb0e5ca6bdc0978924307d5ff37c06306586ffe9581.glb.gz",
+      "bytes": 14360,
+      "sha256": "e20acb344db240dca597a12fadcc27f345e01eace435ddd94820c9492f5a262b"
+    },
+    {
+      "path": "tour/models/f1856b71445a842b17f754a86c93f690dd6546e74bb26106f61c6027b73c212d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f1856b71445a842b17f754a86c93f690dd6546e74bb26106f61c6027b73c212d.glb.gz",
+      "bytes": 80542,
+      "sha256": "2d6b9f55b697d59ff5cd95029d28b95590abd82bd5c8e23c93c0f1e8aa9bc807"
+    },
+    {
+      "path": "tour/models/f1c5a0c5e3995d99b7813088cb89d3605dd0f79e98fe317702672cd779d25c2b.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f1c5a0c5e3995d99b7813088cb89d3605dd0f79e98fe317702672cd779d25c2b.glb.gz",
+      "bytes": 18523,
+      "sha256": "2ac4035829c189f2f9b2967a3936bbd6513d60492902d5f600ca4223c6500495"
+    },
+    {
+      "path": "tour/models/f1c5bd4f1ee2c00f9e7fe4b8a0929ec4775bfa1ba06d99c87c50b96c8eca0790.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f1c5bd4f1ee2c00f9e7fe4b8a0929ec4775bfa1ba06d99c87c50b96c8eca0790.glb.gz",
+      "bytes": 140152,
+      "sha256": "69192a103eac736ffb448ac8d9232aa5c971de91fd3b418a90e6e2507b488a30"
+    },
+    {
+      "path": "tour/models/f1cb6719451b1f4632cd1272a121532e2dfad7f848f17f7a826e10929ae465ed.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f1cb6719451b1f4632cd1272a121532e2dfad7f848f17f7a826e10929ae465ed.glb.gz",
+      "bytes": 18522,
+      "sha256": "730d586990a13221d4a2d0a0369ad44ad1404d177beb0efad9a8df02c5177c3b"
+    },
+    {
+      "path": "tour/models/f1d6fb1402bf8ee561a26534c60fc0defc38c29218ab3166c162166d41323bf5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f1d6fb1402bf8ee561a26534c60fc0defc38c29218ab3166c162166d41323bf5.glb.gz",
+      "bytes": 402848,
+      "sha256": "23515eb942149bcb026bc33c287b437f6eaa48fed4924105ebd1af7bda16054a"
+    },
+    {
+      "path": "tour/models/f25543d38424a5a9fc21d2a8691d26e92b8bb8ea5b75c2a110d686338af3a57c.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f25543d38424a5a9fc21d2a8691d26e92b8bb8ea5b75c2a110d686338af3a57c.glb.gz",
+      "bytes": 151562,
+      "sha256": "485c3d780892c70e76b2acd4c256bf9d29b91f90e7c2abc285337ed29531dee0"
+    },
+    {
+      "path": "tour/models/f2624bb854ba1d388a34abe269ecdedc60172e62df308d597005b755dfb257f0.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f2624bb854ba1d388a34abe269ecdedc60172e62df308d597005b755dfb257f0.glb.gz",
+      "bytes": 233067,
+      "sha256": "2fa17741310286ae2179ccc813d8a8539e62d55f1e4a1568d9ae083672be53b0"
+    },
+    {
+      "path": "tour/models/f2b37bd4685c3b3c387f1188e235b52b5c5fdf863ad9335a3aa469eddf07ee8d.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f2b37bd4685c3b3c387f1188e235b52b5c5fdf863ad9335a3aa469eddf07ee8d.glb.gz",
+      "bytes": 166704,
+      "sha256": "18c63adb6bb3baf3e7e958f254386e907e02fc7b8b9b918c2f0d8a1718b4b0d6"
+    },
+    {
+      "path": "tour/models/f5604080acf244a03671d2a15a2b0c43c9a59896a13a08e4dfe2dd350cc82b97.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f5604080acf244a03671d2a15a2b0c43c9a59896a13a08e4dfe2dd350cc82b97.glb.gz",
+      "bytes": 134126,
+      "sha256": "904d7db564aa1744d87abaafcdc854ff2801b67708a7a13ffda3b30233442eeb"
+    },
+    {
+      "path": "tour/models/f69f29d372f02b7fa0cd49190fdaf53a8871e74871a1ba19c56ba6a1f9cfaf26.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f69f29d372f02b7fa0cd49190fdaf53a8871e74871a1ba19c56ba6a1f9cfaf26.glb.gz",
+      "bytes": 147913,
+      "sha256": "6ba9e175184ebf40214c9e0d148446c8f630bf470890c31588fe3d3e21a4ff40"
+    },
+    {
+      "path": "tour/models/f6e9707306aeef2f63308aa07b43561556d74aafaecd4ab8cf91caa71e9fe690.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f6e9707306aeef2f63308aa07b43561556d74aafaecd4ab8cf91caa71e9fe690.glb.gz",
+      "bytes": 44281,
+      "sha256": "a2324b3eb6c8e53670141a4ffee74b3cfc98827c930640e7dd9275b23dc135eb"
+    },
+    {
+      "path": "tour/models/f73c2233dc790f73827d4ee5016eff8a73a7a239e5a45b54acef441bba56b426.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f73c2233dc790f73827d4ee5016eff8a73a7a239e5a45b54acef441bba56b426.glb.gz",
+      "bytes": 40236,
+      "sha256": "4b3da2fa1f9cd763255deb03e2889127e180eec96d44137de70212ac9d2b9ee0"
+    },
+    {
+      "path": "tour/models/f8ae1ad02a5d0698f0b48e018c58023d24ee86d9b95a0476d982a824c527d06e.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/f8ae1ad02a5d0698f0b48e018c58023d24ee86d9b95a0476d982a824c527d06e.glb.gz",
+      "bytes": 149662,
+      "sha256": "798a3b084be3e4b90304ef08e7effda5febebb7fdf74827d55779e0ab5b70257"
+    },
+    {
+      "path": "tour/models/fa7ad95149e678334523223af50c190a9377df0d70f19b4b7f0e2c907bbf8319.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/fa7ad95149e678334523223af50c190a9377df0d70f19b4b7f0e2c907bbf8319.glb.gz",
+      "bytes": 90371,
+      "sha256": "4263a3c7cf637efd2b38eebf14f23a3843d958cd2f788bff01dfa169d2cdd480"
+    },
+    {
+      "path": "tour/models/fb7e85ede548de54cf16332eb0a2eb510fb852bc2b776230d6050791a8b8dae5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/fb7e85ede548de54cf16332eb0a2eb510fb852bc2b776230d6050791a8b8dae5.glb.gz",
+      "bytes": 47629,
+      "sha256": "330fcfe57a8e4c563b204b2f1e45d828b7b6a3c4822709c41490da2bf1f5914d"
+    },
+    {
+      "path": "tour/models/fcd3b5f52e52d48b2d0e5b4550fba85d8552f35be5a633943b8b490ce4082032.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/fcd3b5f52e52d48b2d0e5b4550fba85d8552f35be5a633943b8b490ce4082032.glb.gz",
+      "bytes": 96725,
+      "sha256": "cf52b3a0671fdbbaf5cc5a87399385952830aeddc8a931262722df791e3d0d40"
+    },
+    {
+      "path": "tour/models/fd5eabd8129a378792c18adcac5ef53f8dd41e30680548c775b6549ac5a13d73.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/fd5eabd8129a378792c18adcac5ef53f8dd41e30680548c775b6549ac5a13d73.glb.gz",
+      "bytes": 87239,
+      "sha256": "cc600dc8393e497c6b7b3063e7747071a08dd24e5e27cd7107a09fb05a06ca4a"
+    },
+    {
+      "path": "tour/models/fd8af8a8f5e112a50ff4785935583a4399d05069f783598dacea48e386b12cf6.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/fd8af8a8f5e112a50ff4785935583a4399d05069f783598dacea48e386b12cf6.glb.gz",
+      "bytes": 74217,
+      "sha256": "3c5e9168fc8bcf9ca2c1f75f960d13ab578338e7f465e539f0de494f979c088c"
+    },
+    {
+      "path": "tour/models/fdaea9e43ea8ae831cee0b44cab0864ada082b0119d46d75f449311c0217fbe5.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/fdaea9e43ea8ae831cee0b44cab0864ada082b0119d46d75f449311c0217fbe5.glb.gz",
+      "bytes": 151649,
+      "sha256": "724c515f0830c0f53e9718463573defc0e67e46b58d8ab941243a9efbaf4e22b"
+    },
+    {
+      "path": "tour/models/ff13d1e350d445e9d23bf2c7e2132b3a8e9113265e3965f5e45863c0e8cca6e1.glb.gz",
+      "viewer_path": "scenes/london_tube/tour/models/ff13d1e350d445e9d23bf2c7e2132b3a8e9113265e3965f5e45863c0e8cca6e1.glb.gz",
+      "bytes": 100087,
+      "sha256": "5f220f440ac24c8ada29bb39d909e4b4e1017d8610afcdbb540b1ba6a93de928"
+    },
+    {
+      "path": "tour/passengers/940GZZLUBND.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUBND.json.gz",
+      "bytes": 192121,
+      "sha256": "e7b02e8bdd47cf0f4c79a3cd2b9423a94212c0696872973dd614cc5a7e45dd98"
+    },
+    {
+      "path": "tour/passengers/940GZZLUBSC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUBSC.json.gz",
+      "bytes": 191374,
+      "sha256": "7848cd1a9cdbbf8ada1e7d55b9b3ec59550e60f95492baab67c1e54499877f44"
+    },
+    {
+      "path": "tour/passengers/940GZZLUBST.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUBST.json.gz",
+      "bytes": 464751,
+      "sha256": "3d8535a096f124a67461e36cc87a5626995797467f29f710910532faf9a9a8c0"
+    },
+    {
+      "path": "tour/passengers/940GZZLUBWT.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUBWT.json.gz",
+      "bytes": 48458,
+      "sha256": "da776dcc8fbe719bd5f37fdb690fb755c6dfad63b02cf2152b7174e983e35c81"
+    },
+    {
+      "path": "tour/passengers/940GZZLUEAN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUEAN.json.gz",
+      "bytes": 82435,
+      "sha256": "eb9c2e1394cc2e67b987338829dd9dd75c54eed701af735c6b3a7da4374e9cf9"
+    },
+    {
+      "path": "tour/passengers/940GZZLUECT.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUECT.json.gz",
+      "bytes": 386093,
+      "sha256": "cd5917afc59297feefd199cf8dce2241bef0043aa0e414453e4f4a7fab1bdd92"
+    },
+    {
+      "path": "tour/passengers/940GZZLUERB.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUERB.json.gz",
+      "bytes": 30653,
+      "sha256": "7130c67ba1a14766446b4051ed22fa92dca2dd4021775f5bf361a5b88a389c62"
+    },
+    {
+      "path": "tour/passengers/940GZZLUERC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUERC.json.gz",
+      "bytes": 118754,
+      "sha256": "2e01409c6b771e11581d523ea027c32f89bbd716750ce762c45a1a478beeea39"
+    },
+    {
+      "path": "tour/passengers/940GZZLUFBY.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUFBY.json.gz",
+      "bytes": 115462,
+      "sha256": "efaddc7d08743488d3f33c809a1d7720aaaece74421d815da47e7f0f39f82f9c"
+    },
+    {
+      "path": "tour/passengers/940GZZLUGHK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUGHK.json.gz",
+      "bytes": 47519,
+      "sha256": "d1027e9b425a2a00273d244d6d4a53ee90f1516e3747c7b66d0cf9988f4a117a"
+    },
+    {
+      "path": "tour/passengers/940GZZLUGPK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUGPK.json.gz",
+      "bytes": 109943,
+      "sha256": "637f763988bcd0b2b041e605faa4c8a9e15f96830c2c1391f3d4ccc23239f8eb"
+    },
+    {
+      "path": "tour/passengers/940GZZLUGPS.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUGPS.json.gz",
+      "bytes": 186845,
+      "sha256": "a94a6ba34af102d8d2aa41f6dc88ca26452ad4e6cf5d94b38516842a2dcc59cb"
+    },
+    {
+      "path": "tour/passengers/940GZZLUGTR.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUGTR.json.gz",
+      "bytes": 202295,
+      "sha256": "1f617625ef3ea8cb64dda8bc0fe97cb7a5c5c09781331a37ed0db92e3c0b37ca"
+    },
+    {
+      "path": "tour/passengers/940GZZLUHPC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUHPC.json.gz",
+      "bytes": 54667,
+      "sha256": "9c39557fd8e502c91a2b7cc5ebb8fbc0cc4158bcfefab563e84611bb0bbec8e2"
+    },
+    {
+      "path": "tour/passengers/940GZZLUHPK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUHPK.json.gz",
+      "bytes": 45402,
+      "sha256": "2a7e5447338c4cf164e569ab36f85135b9670677c544763e29afc575c5ebc7b6"
+    },
+    {
+      "path": "tour/passengers/940GZZLUHSC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUHSC.json.gz",
+      "bytes": 60663,
+      "sha256": "2326337cb945017192fda684086c251dc4d3652109918b502abab9d39ab56eeb"
+    },
+    {
+      "path": "tour/passengers/940GZZLUHSD.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUHSD.json.gz",
+      "bytes": 319975,
+      "sha256": "ca7dcc7bc9b8d526e5a965a79dc0d612c05d742ff8bba5310b36b19771f2142e"
+    },
+    {
+      "path": "tour/passengers/940GZZLUHSK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUHSK.json.gz",
+      "bytes": 100272,
+      "sha256": "5f556019d34b02779ff4d00b288364f90a7d7766501505742ba52df2ea061ddd"
+    },
+    {
+      "path": "tour/passengers/940GZZLUHSN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUHSN.json.gz",
+      "bytes": 19679,
+      "sha256": "c5befe6991e51e1016dc9a90e77cac19305f5fee03bc5b1bb28e3343b47d0572"
+    },
+    {
+      "path": "tour/passengers/940GZZLUKNB.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUKNB.json.gz",
+      "bytes": 247079,
+      "sha256": "df8c27162a4b4aceceb656660cb2e801cdee22f656b7463142b5733b8bf7f4f9"
+    },
+    {
+      "path": "tour/passengers/940GZZLUKPK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUKPK.json.gz",
+      "bytes": 31200,
+      "sha256": "96ba42162324ee0c5a71c4c66b955d1d10bb17c77e34a71e870bd3d63893837b"
+    },
+    {
+      "path": "tour/passengers/940GZZLUKSL.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUKSL.json.gz",
+      "bytes": 37602,
+      "sha256": "cd2e40729ce5706d4440bf17a230cc9c9dbe068fbaf446b8eab3248750182c91"
+    },
+    {
+      "path": "tour/passengers/940GZZLULAD.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLULAD.json.gz",
+      "bytes": 58218,
+      "sha256": "905ca25f8df29f12030ebcac98cb56e8ba172eddbff7a824a83fc93c7122829d"
+    },
+    {
+      "path": "tour/passengers/940GZZLULGT.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLULGT.json.gz",
+      "bytes": 55333,
+      "sha256": "78aaff31775b4e994da08f077aafaf5533d39f2d75f7c16d99bb87934e059228"
+    },
+    {
+      "path": "tour/passengers/940GZZLULRD.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLULRD.json.gz",
+      "bytes": 42925,
+      "sha256": "918fec2c42f2949f853cb421f7c3ebacb5f3abb8cb5381ecafb74a0c4aad2285"
+    },
+    {
+      "path": "tour/passengers/940GZZLUMBA.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUMBA.json.gz",
+      "bytes": 79436,
+      "sha256": "e5ace8916ceca3c3bee537aa147449e6382a8e2634d0fa36d34b156604613bd3"
+    },
+    {
+      "path": "tour/passengers/940GZZLUMVL.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUMVL.json.gz",
+      "bytes": 31746,
+      "sha256": "40ae19f927254df5db247711482c0eb6716fabf7f57ac84fef518e78089d9d8d"
+    },
+    {
+      "path": "tour/passengers/940GZZLUMYB.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUMYB.json.gz",
+      "bytes": 53634,
+      "sha256": "99ef2d950878ae4ec3229b6c8cfc74432b9c6ebcb2112d54d1cc55748c35b2c3"
+    },
+    {
+      "path": "tour/passengers/940GZZLUNHG.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUNHG.json.gz",
+      "bytes": 232400,
+      "sha256": "84a8cca7acf95a5ea644430dd2c1f93a56e0a76ff8935a6a010e4bce88247ea7"
+    },
+    {
+      "path": "tour/passengers/940GZZLUPAC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUPAC.json.gz",
+      "bytes": 155343,
+      "sha256": "cd829a8530dc360adbfe1c76161cf0607a02f65b3382c3525c652c76ec49196c"
+    },
+    {
+      "path": "tour/passengers/940GZZLUPAH.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUPAH.json.gz",
+      "bytes": 210276,
+      "sha256": "e8af69c1e750b89c1653baded4b5e218841bbd2dd6036f9c7e3e92cdbfba4a5f"
+    },
+    {
+      "path": "tour/passengers/940GZZLUPSG.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUPSG.json.gz",
+      "bytes": 80084,
+      "sha256": "4216766d918f6618221b6bce574b7b485bb123818b5aa4824329b4c0a3072bf0"
+    },
+    {
+      "path": "tour/passengers/940GZZLUQPS.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUQPS.json.gz",
+      "bytes": 198252,
+      "sha256": "a7758c3f7a0d4a30f083868059d372b535a497b51cb2bc4599b8935ed18ca123"
+    },
+    {
+      "path": "tour/passengers/940GZZLUQWY.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUQWY.json.gz",
+      "bytes": 53929,
+      "sha256": "03fed6a88d20d942a8908f59bd8e3f2db754b1fb035a383012bc4605a91904e2"
+    },
+    {
+      "path": "tour/passengers/940GZZLURGP.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLURGP.json.gz",
+      "bytes": 37215,
+      "sha256": "5d0697a9da7fd46ca67f363fd1c9043ba586ab22f60cbe31ba013d9ba09bce9d"
+    },
+    {
+      "path": "tour/passengers/940GZZLURVP.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLURVP.json.gz",
+      "bytes": 47745,
+      "sha256": "6e67ab6d19c9f81b38b4a07125fb53f5609b99cf96bd69f94010bf02bc5946cd"
+    },
+    {
+      "path": "tour/passengers/940GZZLURYO.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLURYO.json.gz",
+      "bytes": 41437,
+      "sha256": "e5c01ce297f95a1bd68428a4b3bc30bcc1748221d00bfcf440c24bed16131f9d"
+    },
+    {
+      "path": "tour/passengers/940GZZLUSBC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUSBC.json.gz",
+      "bytes": 76043,
+      "sha256": "0852e124d4dbfd73baddbbd4e656d83bedb3dfccb3b860216154b6299c56756c"
+    },
+    {
+      "path": "tour/passengers/940GZZLUSBM.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUSBM.json.gz",
+      "bytes": 53678,
+      "sha256": "c732ff6567786877afc8d5814488cdde0b1f3e66ce148ad19a41ee1d207ac375"
+    },
+    {
+      "path": "tour/passengers/940GZZLUSFB.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUSFB.json.gz",
+      "bytes": 45348,
+      "sha256": "5ffa0ea13260daab08b31e5602a0947ba9203fcf680b2535649ba557cbd4426e"
+    },
+    {
+      "path": "tour/passengers/940GZZLUSJW.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUSJW.json.gz",
+      "bytes": 45509,
+      "sha256": "69028d9d15b3561f2df61d32bf5734bf388a9d1dd93503c9ffcb5350f5f4e6b4"
+    },
+    {
+      "path": "tour/passengers/940GZZLUSKS.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUSKS.json.gz",
+      "bytes": 462034,
+      "sha256": "c1f672675613ece88b23b5fd363409a61a39408fb1f337b9c968dde83c384209"
+    },
+    {
+      "path": "tour/passengers/940GZZLUSSQ.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUSSQ.json.gz",
+      "bytes": 461212,
+      "sha256": "22669a08cde30333546ca152cdeda557d237941d02df6aba95d8a5f10218fa50"
+    },
+    {
+      "path": "tour/passengers/940GZZLUTNG.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUTNG.json.gz",
+      "bytes": 189447,
+      "sha256": "5c7f0fa950da9dabc6d9a04dd07dbfc3e1a8a4f2322e9af4e194445fee66927c"
+    },
+    {
+      "path": "tour/passengers/940GZZLUVIC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUVIC.json.gz",
+      "bytes": 279282,
+      "sha256": "baaa58c5764760fd92704f72fd5371456d77302539785fe828e5f9bfb51c4b48"
+    },
+    {
+      "path": "tour/passengers/940GZZLUWBN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUWBN.json.gz",
+      "bytes": 87118,
+      "sha256": "7d8aeaa5cae2cf940195871434b6220a22cb92b530d458ca5f6c58a2bda3ef66"
+    },
+    {
+      "path": "tour/passengers/940GZZLUWCY.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUWCY.json.gz",
+      "bytes": 228419,
+      "sha256": "2dceb54ee31e5f75f6fa4282699be7beea4d830cab17648b3ba8ce64d811673b"
+    },
+    {
+      "path": "tour/passengers/940GZZLUWJN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUWJN.json.gz",
+      "bytes": 56648,
+      "sha256": "072113601fda4ec8b9649d8da8972b3055a289c910cc1689e66f102e163e541b"
+    },
+    {
+      "path": "tour/passengers/940GZZLUWKA.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUWKA.json.gz",
+      "bytes": 33006,
+      "sha256": "ff9c196fd00f8f688a6f9069ddba29301d3c829893a15d8136506ae38986ce6b"
+    },
+    {
+      "path": "tour/passengers/940GZZLUWKN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUWKN.json.gz",
+      "bytes": 66616,
+      "sha256": "c5c1878bffc125944b6e2cb629a62a48b1c466b54e97716f6988983417f533a2"
+    },
+    {
+      "path": "tour/passengers/940GZZLUWLA.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUWLA.json.gz",
+      "bytes": 57003,
+      "sha256": "5b5e61505db5f11871dbc65ee1a2d3bb5170d51d60377eaf2a21d891d67ef504"
+    },
+    {
+      "path": "tour/passengers/940GZZLUWSP.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/940GZZLUWSP.json.gz",
+      "bytes": 70954,
+      "sha256": "192d3e05f02585f5770b92069565d35a0f822a8c1950dd16478480850889226f"
+    },
+    {
+      "path": "tour/passengers/common.json.gz",
+      "viewer_path": "scenes/london_tube/tour/passengers/common.json.gz",
+      "bytes": 41730,
+      "sha256": "2d3a2f1c9aaf96695056c12134f22cfdd010b773114d1eb035f7f566d2e62f28"
+    },
+    {
+      "path": "tour/stations/940GZZLUBND.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUBND.json.gz",
+      "bytes": 345,
+      "sha256": "64f9235ad51663230046c6faf8e6cd26553d1f29287a37ca6f432ad0765e3f19"
+    },
+    {
+      "path": "tour/stations/940GZZLUBSC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUBSC.json.gz",
+      "bytes": 552,
+      "sha256": "cc8451bbf730b460e12170c2da734b9e72fe95518a57f2c0f1db804c152ae152"
+    },
+    {
+      "path": "tour/stations/940GZZLUBST.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUBST.json.gz",
+      "bytes": 1126,
+      "sha256": "dbc3b2ae946c9f838f790f4caa773c69a375fa89beb62e78d13f50b5c438b761"
+    },
+    {
+      "path": "tour/stations/940GZZLUBWT.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUBWT.json.gz",
+      "bytes": 376,
+      "sha256": "af8e770e4bc2cdcb2d63ed7ca16604c1f5e395e947a7c0448bb0cd53cbad5d0e"
+    },
+    {
+      "path": "tour/stations/940GZZLUEAN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUEAN.json.gz",
+      "bytes": 387,
+      "sha256": "3de0d64189c5758fbcf7ad89aba814e18f6dfb755666b5ce01dd34d40e3a5318"
+    },
+    {
+      "path": "tour/stations/940GZZLUECT.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUECT.json.gz",
+      "bytes": 734,
+      "sha256": "fb8a3d5877a2d8f886ca2f1d53f07760d8efacbcf4dafbcdf353d14e09699d63"
+    },
+    {
+      "path": "tour/stations/940GZZLUERB.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUERB.json.gz",
+      "bytes": 248,
+      "sha256": "5479bce47a9c8c50beadc9e41a32a6abb88923f0a69bd5dcd124910cd8027065"
+    },
+    {
+      "path": "tour/stations/940GZZLUERC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUERC.json.gz",
+      "bytes": 532,
+      "sha256": "4e90e62f18afdaa06141296dff5b24d899dbbaafd7a0fbeead322a6610df3fda"
+    },
+    {
+      "path": "tour/stations/940GZZLUFBY.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUFBY.json.gz",
+      "bytes": 423,
+      "sha256": "3aa934697918f6c8d899e91686ea355e42f7ffe3cb9da6e345c346ebc847b62e"
+    },
+    {
+      "path": "tour/stations/940GZZLUGHK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUGHK.json.gz",
+      "bytes": 383,
+      "sha256": "e10125456a761422aaead9cbe5e59e0221a02b91f9774544f36c363a0d92d6d6"
+    },
+    {
+      "path": "tour/stations/940GZZLUGPK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUGPK.json.gz",
+      "bytes": 247,
+      "sha256": "e4dd6c525c05c469b08a67c278501df0100ddd2220b29cdd6f4a1988e1fd7faf"
+    },
+    {
+      "path": "tour/stations/940GZZLUGPS.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUGPS.json.gz",
+      "bytes": 423,
+      "sha256": "9e261ab50d93b5e8d0aa0eb77e8941caf06aa542b6df7660c917645dce0fd7ae"
+    },
+    {
+      "path": "tour/stations/940GZZLUGTR.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUGTR.json.gz",
+      "bytes": 589,
+      "sha256": "de925a0eba154cc833ba45362200f08957beb3956c06a8b4b731d8100c74be75"
+    },
+    {
+      "path": "tour/stations/940GZZLUHPC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUHPC.json.gz",
+      "bytes": 247,
+      "sha256": "d854ca49ef4af2bba8de45e5a48b39cf83869fface1173299d366190f029a5c5"
+    },
+    {
+      "path": "tour/stations/940GZZLUHPK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUHPK.json.gz",
+      "bytes": 250,
+      "sha256": "1c6b87081cacce593332ca5c5124f0014ab0d6d21af50e105800fc68bb4bf6a5"
+    },
+    {
+      "path": "tour/stations/940GZZLUHSC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUHSC.json.gz",
+      "bytes": 385,
+      "sha256": "455927bc73039214a7d70c57bb2f05d6d8f2802167b5895cd0445e53c890668c"
+    },
+    {
+      "path": "tour/stations/940GZZLUHSD.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUHSD.json.gz",
+      "bytes": 549,
+      "sha256": "0377027f3c83028ef34e3ab646b4bfc203e4bc8afc6a6690c0be734da4c95ab4"
+    },
+    {
+      "path": "tour/stations/940GZZLUHSK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUHSK.json.gz",
+      "bytes": 452,
+      "sha256": "30112a522fd8099abca6a77193f7df5a5f427bd9369ca8292b99b49186840793"
+    },
+    {
+      "path": "tour/stations/940GZZLUHSN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUHSN.json.gz",
+      "bytes": 308,
+      "sha256": "2853c841e0fdaf9df6d89ddf69025069bc1e6acef3a65f4a2e50b58a3dcd4a8f"
+    },
+    {
+      "path": "tour/stations/940GZZLUKNB.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUKNB.json.gz",
+      "bytes": 464,
+      "sha256": "65f29eadd06b6a0399ff16298c0054f02d5be3caa53a91343d41906be18f9da7"
+    },
+    {
+      "path": "tour/stations/940GZZLUKOY.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUKOY.json.gz",
+      "bytes": 238,
+      "sha256": "82a8a8ff9b0010b76c8758461c142a627468c42e18e25f524e646bb52addab1c"
+    },
+    {
+      "path": "tour/stations/940GZZLUKPK.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUKPK.json.gz",
+      "bytes": 249,
+      "sha256": "c97b6e9a95077a55b7f1d4b4bee1b8db32214629f62c80c7204c6c7662c4013b"
+    },
+    {
+      "path": "tour/stations/940GZZLUKSL.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUKSL.json.gz",
+      "bytes": 388,
+      "sha256": "876a4d38f781157408aba2be56433618d7ab57d108515f451eb584185f6132a9"
+    },
+    {
+      "path": "tour/stations/940GZZLULAD.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLULAD.json.gz",
+      "bytes": 393,
+      "sha256": "2b3a6770c4d835cdbe6633611544424ede003a897db4856457fc5c3eed5b6a84"
+    },
+    {
+      "path": "tour/stations/940GZZLULGT.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLULGT.json.gz",
+      "bytes": 250,
+      "sha256": "a77bb2dc781094ef6f2a82253959503244d15abdfe3b363417cf2e543f962da1"
+    },
+    {
+      "path": "tour/stations/940GZZLULRD.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLULRD.json.gz",
+      "bytes": 408,
+      "sha256": "a23c73b59668b931360f3ca8a736a78a2c06c3d66044e2dc645e1c57e56fb428"
+    },
+    {
+      "path": "tour/stations/940GZZLUMBA.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUMBA.json.gz",
+      "bytes": 249,
+      "sha256": "bfd444d6a772ed5c6796905a30e3019939031b0591164c3093c29a31ca5cedb4"
+    },
+    {
+      "path": "tour/stations/940GZZLUMVL.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUMVL.json.gz",
+      "bytes": 263,
+      "sha256": "0a0d95bf77751934e99a899709a3572a9f5e3a7f98597d3378cf8082f1bcdf0b"
+    },
+    {
+      "path": "tour/stations/940GZZLUMYB.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUMYB.json.gz",
+      "bytes": 285,
+      "sha256": "c4f238cd707e28dad2c87c840d47d1b51f4e57a9baae1df8be35a814f3b0b593"
+    },
+    {
+      "path": "tour/stations/940GZZLUNHG.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUNHG.json.gz",
+      "bytes": 518,
+      "sha256": "8bea162966482935e8240e6731667641f03fb77bfa365fcd77dfcec7953c9ec5"
+    },
+    {
+      "path": "tour/stations/940GZZLUPAC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUPAC.json.gz",
+      "bytes": 518,
+      "sha256": "845fd0f091b659591f4a197a829a8f4d72e7c019b16761540d8cf4d654b2015a"
+    },
+    {
+      "path": "tour/stations/940GZZLUPAH.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUPAH.json.gz",
+      "bytes": 420,
+      "sha256": "063a91623818fbd9c0e28699c0a217896384987b46c9cac43be0a9d593daede7"
+    },
+    {
+      "path": "tour/stations/940GZZLUPSG.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUPSG.json.gz",
+      "bytes": 404,
+      "sha256": "d5a8dae1e64b7b4927cd61066e1177737b4f704ab5274da134823c47f2cd666b"
+    },
+    {
+      "path": "tour/stations/940GZZLUQPS.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUQPS.json.gz",
+      "bytes": 423,
+      "sha256": "863efd32ccbeaa75397398f9e4b97ba26727d47180ac0bb0c7ffd53069568755"
+    },
+    {
+      "path": "tour/stations/940GZZLUQWY.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUQWY.json.gz",
+      "bytes": 249,
+      "sha256": "317881de042040f9542874ce5f9f967993d9df8ebc3403a4e3d305dadc50fd6e"
+    },
+    {
+      "path": "tour/stations/940GZZLURGP.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLURGP.json.gz",
+      "bytes": 249,
+      "sha256": "1f5a2aeaefd1bf98169191abdad836e1953a22f46d0ad54268dd9ad74c8ef49e"
+    },
+    {
+      "path": "tour/stations/940GZZLURVP.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLURVP.json.gz",
+      "bytes": 406,
+      "sha256": "673f47cfac5ca998dd6d2b04171c842a5955c3d0103ae3a6f5f8feabf0618bce"
+    },
+    {
+      "path": "tour/stations/940GZZLURYO.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLURYO.json.gz",
+      "bytes": 382,
+      "sha256": "edce07b398c2bd86e568a36fcf1be6343d6e5428cea335475677258fac64c941"
+    },
+    {
+      "path": "tour/stations/940GZZLUSBC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUSBC.json.gz",
+      "bytes": 249,
+      "sha256": "1678bb3dd4a2fa5c3cddaa24e3abcdc85cb7bb9c13b91b9d6f545d3fc164387c"
+    },
+    {
+      "path": "tour/stations/940GZZLUSBM.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUSBM.json.gz",
+      "bytes": 429,
+      "sha256": "15d1871707d4ad08fba970005a2996163b42a9ae7e701696dbb8cf0adfe6ff4b"
+    },
+    {
+      "path": "tour/stations/940GZZLUSFB.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUSFB.json.gz",
+      "bytes": 379,
+      "sha256": "41c3b5d24931f4fbf577a0fc7dcd5f8bc0772404c8c8043be7ed25256104aef7"
+    },
+    {
+      "path": "tour/stations/940GZZLUSJW.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUSJW.json.gz",
+      "bytes": 248,
+      "sha256": "71fc3a969fe2f9317972b1669105235bc4d95267a7e2ae13fd5d724b5c327e65"
+    },
+    {
+      "path": "tour/stations/940GZZLUSKS.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUSKS.json.gz",
+      "bytes": 705,
+      "sha256": "1b2e1df6fc13ecfa84b804ed70187fa54783348571f076f5e96d44452013d9f3"
+    },
+    {
+      "path": "tour/stations/940GZZLUSSQ.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUSSQ.json.gz",
+      "bytes": 388,
+      "sha256": "68f8762641dff52c1eeea62cec89e6907aefe45401b95704410b0205fa73b504"
+    },
+    {
+      "path": "tour/stations/940GZZLUTNG.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUTNG.json.gz",
+      "bytes": 545,
+      "sha256": "041c585466ab9c1a493cdbdcb170584c438bb601cfe34f5a3052f9fa830e6fa8"
+    },
+    {
+      "path": "tour/stations/940GZZLUVIC.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUVIC.json.gz",
+      "bytes": 486,
+      "sha256": "d01da0f008a3b6a61b0d2b9f3622e731925e721d0c290260e8d05ae5374951e3"
+    },
+    {
+      "path": "tour/stations/940GZZLUWBN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUWBN.json.gz",
+      "bytes": 394,
+      "sha256": "52dbe71633e743555a62903e6b96fdbd278f85cc3ae707f2cf2e65c53c40c443"
+    },
+    {
+      "path": "tour/stations/940GZZLUWCY.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUWCY.json.gz",
+      "bytes": 459,
+      "sha256": "1f495f314da14d267765aa692ad51676a9d9da8fea81aeed8bb2a7ece24bb376"
+    },
+    {
+      "path": "tour/stations/940GZZLUWJN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUWJN.json.gz",
+      "bytes": 385,
+      "sha256": "47647f4130e04cb4fe0185bd5860c9f15f0d7001990941ba9f8a0befa1a689d2"
+    },
+    {
+      "path": "tour/stations/940GZZLUWKA.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUWKA.json.gz",
+      "bytes": 248,
+      "sha256": "31edca7bcc72b22cb8cebfb5ee82af998d0716c3de5b53ce2c21d221ccdb7a21"
+    },
+    {
+      "path": "tour/stations/940GZZLUWKN.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUWKN.json.gz",
+      "bytes": 383,
+      "sha256": "886bb21320b0bd41a3fca23499a9e5436c89ab28132e3eb0a3494d5c90477f3c"
+    },
+    {
+      "path": "tour/stations/940GZZLUWLA.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUWLA.json.gz",
+      "bytes": 388,
+      "sha256": "8f29b5477697b5e07e9b0b53129488fb1bb96e29c4da1ea32aa6c6871cda53e4"
+    },
+    {
+      "path": "tour/stations/940GZZLUWSP.json.gz",
+      "viewer_path": "scenes/london_tube/tour/stations/940GZZLUWSP.json.gz",
+      "bytes": 409,
+      "sha256": "4175fb374d7d81c420130b502f02741d151ceb88e465608136383d760240515d"
+    }
+  ]
+}

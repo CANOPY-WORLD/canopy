@@ -9,6 +9,14 @@
       "description": "Explore an 8 km × 8 km area of London spanning South Kensington and White City, with city geometry, recorded traffic, UAV flights and urban physics.",
       "viewer_url": "viewer/3d/?scene=imperial_corridor_8km",
       "resource_ids": []
+    },
+    {
+      "scene_id": "london_tube",
+      "title": "London Tube",
+      "tag": "Transport",
+      "description": "Explore 53 London Underground stations and replay modelled passenger journeys.",
+      "viewer_url": "https://canopy-world.github.io/canopy-scenario-london-tube/",
+      "resource_ids": []
     }
   ],
   "published_site": "https://canopy-world.github.io/canopy/"

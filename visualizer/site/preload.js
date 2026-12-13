@@ -6,6 +6,7 @@ export async function downloadAll({redirect=true}={}){if(running)return;running=
  await navigator.serviceWorker.ready;if(!navigator.serviceWorker.controller)await new Promise(resolve=>navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));
  const metadata=await caches.open('canopy-preload-metadata');async function readMetadata(path){const url=new URL(path,root);try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('Metadata unavailable: '+path);await metadata.put(url,r.clone());return r;}catch(error){const saved=await metadata.match(url);if(saved)return saved;throw error;}}
  const catalogResponse=await readMetadata('scenario-index.json');if(!catalogResponse.ok)throw Error('Unable to read the Scenario index.');const catalog=await catalogResponse.json();const scenarioId=new URLSearchParams(location.search).get('scene')||catalog.default;const selected=catalog.scenarios.find(scene=>scene.id===scenarioId);if(!selected)throw Error('This Scenario is not published.');
+ if(redirect && selected.data_website && selected.viewer_url===selected.data_website){location.replace(selected.viewer_url);return;}
  const introResponse=await readMetadata('src/visualization/public-scenes.json');if(!introResponse.ok)throw Error('Unable to read the Scenario introduction.');const introCatalog=await introResponse.json();const intro=introCatalog.scenes.find(scene=>scene.scene_id===selected.id);document.querySelector('#loading-scenario').textContent=intro?.title||selected.title;document.querySelector('#loading-description').textContent=intro?.description||'Preparing geometry and recorded results for this scenario.';
 
  const response=await readMetadata(selected.download_manifest);if(!response.ok)throw Error('Unable to read the download list.');const manifest=await response.json();if(manifest.scenario_id!==selected.id)throw Error('The download list belongs to another Scenario.');const name='canopy-complete-'+manifest.version,cache=await caches.open(name);const existing=new Set((await cache.keys()).map(r=>new URL(r.url).pathname));let done=0,count=0;const pendingFiles=[];
@@ -19,4 +20,16 @@ export async function downloadAll({redirect=true}={}){if(running)return;running=
  const requestedShot=new URLSearchParams(location.search).get('shot');const shot=['overview','uavs','birds','traffic','whiteCity'].includes(requestedShot)?requestedShot:'overview';const viewerURL=new URL(selected.viewer_url,root);for(const [key,value] of new URLSearchParams(location.search))viewerURL.searchParams.set(key,value);viewerURL.searchParams.set('pose','campus');viewerURL.searchParams.set('fields','0');viewerURL.searchParams.set('shot',shot);viewerURL.searchParams.set('hold','1');viewerURL.searchParams.set('lite',new URLSearchParams(location.search).get('lite')==='1'?'1':'0');location.replace(viewerURL);
 }catch(e){label.textContent='Download paused';status.textContent=e.message+' Completed files are saved.';retry.hidden=false;if(!redirect)throw e;}finally{running=false}}
 retry.onclick=()=>location.reload();
-if(location.pathname===root.pathname || location.pathname===new URL('index.html',root).pathname)downloadAll();
+if (location.pathname === root.pathname || location.pathname === new URL('index.html', root).pathname) {
+  const params = new URLSearchParams(location.search);
+  if (params.get('scene') === 'white_city_indoor') {
+    location.replace(new URL('viewer/scenes/white_city_indoor/', root));
+  } else if (!params.size) {
+    document.querySelector('#loading-scenario').textContent = 'Choose a scenario';
+    document.querySelector('#loading-description').hidden = true;
+    document.querySelector('.loading-progress').hidden = true;
+    document.querySelector('#scene-picker').hidden = false;
+  } else {
+    downloadAll();
+  }
+}

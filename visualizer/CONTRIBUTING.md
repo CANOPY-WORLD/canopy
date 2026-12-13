@@ -2,7 +2,7 @@
 
 [Component overview](README.md) · [All component standards](../model/docs/framework/contributing.md)
 
-The standard viewer is a read-only consumer of Geometry and Physics Assets. Extend its shared interfaces before introducing scenario-specific presentation. The curated Scenario is London's `imperial_corridor_8km`.
+The standard viewer is a read-only consumer of Geometry and Physics Assets. Extend its shared interfaces before introducing scenario-specific presentation. London Tube has a standalone public presentation. The curated scientific Scenario is London's `imperial_corridor_8km`.
 
 Use one shared Viewer across Scenarios. A new Scenario must not copy the Viewer, start another renderer or add a Scenario-ID branch to shared rendering logic. Extend a shared layer, representation reader or small declarative preset. The [architecture review](docs/architecture-review.md) describes the two existing rendering paths; the [upgrade plan](docs/upgrade-plan.md) defines their consolidation. Proposed Source and registry APIs are not available until implemented and tested.
 
