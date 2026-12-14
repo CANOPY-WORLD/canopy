@@ -1,7 +1,7 @@
 {
-  "version": "544d3728afb345cc8093",
+  "version": "54f6a1074f689d517153",
   "scenario_id": "london_tube",
-  "bytes": 95551230,
+  "bytes": 95551991,
   "files": [
     {
       "path": "agents/auspex/bird.glb",
@@ -2620,8 +2620,8 @@
     },
     {
       "path": "viewer/3d/index.html",
-      "bytes": 13354,
-      "sha256": "684cb9af2a16dce18c77ecdea1d1ae488de858657dbe2f737bebee8de0497cc5"
+      "bytes": 13395,
+      "sha256": "60e979d35937876b512b8529168803fa3f061425fe301fbc363acb47f8e3f797"
     },
     {
       "path": "viewer/3d/interior.js",
@@ -2815,8 +2815,8 @@
     },
     {
       "path": "viewer/bootstrap.js",
-      "bytes": 2644,
-      "sha256": "4d6d719412d7b842cf41653e1890818f2b59fd961caefa4167ba2ac66409c715"
+      "bytes": 3364,
+      "sha256": "6c7aea0b8ce8b92c70d18fe0318c5c521abad5cd46b9d189c46d129a93b87d7e"
     },
     {
       "path": "viewer/compressed-assets.js",
