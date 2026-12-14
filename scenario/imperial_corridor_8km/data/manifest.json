@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "kind": "canopy.publication",
   "scenario_id": "imperial_corridor_8km",
-  "snapshot": "london-noise-traffic-20261127",
+  "snapshot": "london-white-city-exteriors-v19-20261213",
   "representation": "london-website-compatibility",
   "source": {
     "repository": "https://github.com/acse-yl222/canopy",
@@ -13,10 +13,11 @@
       "https://github.com/acse-yl222/physics-grounded-4d-world-model-framework/releases/tag/imperial-corridor-native-20261102"
     ]
   },
-  "bytes": 346905282,
+  "bytes": 355109943,
   "derivation": {
-    "source_snapshot": "london-birds-auspex-20261126",
-    "added": "road-traffic noise map (physics/chunks/quantized8/noise, scene.json layers.noise)"
+    "source_snapshot": "london-noise-traffic-20261127",
+    "scope": "White City exterior geometry and detail tile index only. Recorded fields and interior assets remain unchanged.",
+    "geometry": "Approved v19 exterior payloads, including inferred facade detail. No new physics run."
   },
   "files": [
     {
@@ -4222,9 +4223,8 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/index.json",
       "viewer_path": "tiles/detail_tiles_enu_20261030/index.json",
-      "bytes": 84487,
-      "sha256": "ab9d8cb2b6402c3989d782e4e15097e739c31fb06390732476796d6c2b789e8a",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 84506,
+      "sha256": "191d3ba95ddfb37f31d979e52254a32ad728f268d8bf67940886cba16e6ec4b5"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/abdus_salam_library.glb.gz",
@@ -4418,9 +4418,8 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/catherine_lewis_centre.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/catherine_lewis_centre.glb.gz",
-      "bytes": 19026,
-      "sha256": "8ee64a59afa1794c59c02af737c2b1544a596dea9b1b5fa9c3322a7e56514df4",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 171610,
+      "sha256": "197436719ac692b1e4788880bd65f137400429b8f0c2389e69149114b5d09c67"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/charing_cross_hospital.glb.gz",
@@ -4565,9 +4564,8 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/eighty_eight_wood_lane.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/eighty_eight_wood_lane.glb.gz",
-      "bytes": 100646,
-      "sha256": "e8835bdf40e9a097fe1c626c7884fe3b59c230498fc2c899d6022c5abd6bad8d",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 1162147,
+      "sha256": "e0877a3c7fe911b769cd277bcce362bb23982b190ce6269b7edce44cb5ed9bbd"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/electric_cinema.glb.gz",
@@ -4649,9 +4647,8 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/garry_weston_centre.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/garry_weston_centre.glb.gz",
-      "bytes": 19859,
-      "sha256": "bf20e72c242ba17ac2778515e39a2c602ce55886df94e93584a6a7013343a54a",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 105833,
+      "sha256": "5e136e33f9fa3239fa0e881be20eddd694872381e07a621ae506f0b000ef57ab"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/gateway_central.glb.gz",
@@ -4726,9 +4723,8 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/hammersmith_campus.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/hammersmith_campus.glb.gz",
-      "bytes": 73368,
-      "sha256": "02129d0c22b0d15b82c7fec8c4e631a6260b9559a9763c46eb4c8efea13f92c4",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 1588277,
+      "sha256": "4cfe65a8b8d8bf665a69a8d735612ebf0c5639e1d281c4fd44b207e59607c1a5"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/hammersmith_hc_station.glb.gz",
@@ -4943,23 +4939,20 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/imperial_i_hub.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/imperial_i_hub.glb.gz",
-      "bytes": 94869,
-      "sha256": "1c9352cf75fcff226b48c5477816f400724d030cb3abd2891a9ff30746a2a769",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 867614,
+      "sha256": "e37b7999f461a9fa328f97e24f50ce6f315bea305bb46fcf9583d82a193ffca6"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/imperial_msrh.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/imperial_msrh.glb.gz",
-      "bytes": 77843,
-      "sha256": "8282425c5474a66e62c6bd97ffe6521ab3dccaf8d16346e1ef527833388dfde4",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 709999,
+      "sha256": "2e574389a65915638ed64b2fe9216724f597d8f76b143b71a737b478774eaff3"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/imperial_school_of_public_health.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/imperial_school_of_public_health.glb.gz",
-      "bytes": 58566,
-      "sha256": "6f145d2e0add76dcb563418a37499ce5716c9703a96abe897f803d5414202082",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 373826,
+      "sha256": "8833e9f1643379a68dbc421a3607d227a3f1cf9ddf244af0c00ed0be88daf92a"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/imperial_sir_ernst_chain.glb.gz",
@@ -5209,16 +5202,14 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/mrc_clinical_sciences_centre.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/mrc_clinical_sciences_centre.glb.gz",
-      "bytes": 31177,
-      "sha256": "5a4bddb2471b88c8223a4c55803aa1d78d72873b5ac0b4660fd1efd201e1fe3d",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 234039,
+      "sha256": "430ed07773e122a330aaf836ae9911a67426d9a5bf6dc09150d45a0bec6a766b"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/mrc_lms_hammersmith.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/mrc_lms_hammersmith.glb.gz",
-      "bytes": 32650,
-      "sha256": "5698e38236c8e335163dd03090fb8ead51732a5659918fecf5d00749afbb66ba",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 607026,
+      "sha256": "8dfcb99864ddcc91d6da757703ead57a756bc43f490827a9e2898f6177da0c6f"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/national_army_museum.glb.gz",
@@ -5398,9 +5389,8 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/queen_charlottes_chelsea_hospital.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/queen_charlottes_chelsea_hospital.glb.gz",
-      "bytes": 32087,
-      "sha256": "709a37b332590f0c0c096bd104a663665d0bef66f1e03c0b44999df3b0d5979e",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 627145,
+      "sha256": "4f13d5e44534cd99a919daaba8239fd3d995b650286c36b10d537b3941fc55b7"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/queens_gate_east_houses.glb.gz",
@@ -5706,9 +5696,8 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/sir_michael_uren_hub.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/sir_michael_uren_hub.glb.gz",
-      "bytes": 75255,
-      "sha256": "fe42259cc4d1189b297093de1a8584a00e984b2cc2ffa291fc1c0cbfbb1b8bb8",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 1078242,
+      "sha256": "a8cc5ffec52ed8c0ef138224c75dc62fd9cf04b1e8da566dc28dc6ecd77fc8fd"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/skempton_building.glb.gz",
@@ -6084,9 +6073,8 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/wood_lane_studios.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/landmarks/wood_lane_studios.glb.gz",
-      "bytes": 248241,
-      "sha256": "b6481262e89f10aa1445956a7544f52d0b4158b357a03f0d2aca0ed2eecdf6ba",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 1527570,
+      "sha256": "cf20e46544bfe198d87510f3936dc0feba00f8e14e0f55a4abc320069ea73d59"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/landmarks/wormwood_scrubs_gatehouse.glb.gz",
@@ -10137,9 +10125,8 @@
     {
       "path": "tiles/detail_tiles_enu_20261030/tiles/b_1_5.glb.gz",
       "viewer_path": "tiles/detail_tiles_enu_20261030/tiles/b_1_5.glb.gz",
-      "bytes": 83186,
-      "sha256": "3ec5fcb0fbc2f6d228b5a18d0ee16a695c916b58c17475221dc4cf34abf10cf8",
-      "source_snapshot": "london-compact-20261122"
+      "bytes": 98087,
+      "sha256": "5e4af768bfe20801941d92408194a1e6d476dfbb76428a0e17f78a4dbe99479c"
     },
     {
       "path": "tiles/detail_tiles_enu_20261030/tiles/b_1_6.glb.gz",
@@ -10579,79 +10566,92 @@
       "path": "physics/chunks/quantized8/noise/0000.gz",
       "viewer_path": "scenes/imperial_corridor_8km/physics/chunks/quantized8/noise/0000.gz",
       "bytes": 509663,
-      "sha256": "1be890ac6d2df4406191811242c7aba4b2dbe9e2a0a04ba480dd8590385edd4b"
+      "sha256": "1be890ac6d2df4406191811242c7aba4b2dbe9e2a0a04ba480dd8590385edd4b",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/chunks/quantized8/noise/0001.gz",
       "viewer_path": "scenes/imperial_corridor_8km/physics/chunks/quantized8/noise/0001.gz",
       "bytes": 457880,
-      "sha256": "ac8c2f84a68048f40251fb8a87aa9c06ddc794f047fb5b17a2b67169599a66fe"
+      "sha256": "ac8c2f84a68048f40251fb8a87aa9c06ddc794f047fb5b17a2b67169599a66fe",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/chunks/quantized8/noise/0002.gz",
       "viewer_path": "scenes/imperial_corridor_8km/physics/chunks/quantized8/noise/0002.gz",
       "bytes": 476749,
-      "sha256": "aa4fcda2182092a95a9f18c7132dda5432802a8307ba68094a7fd4f72b85dada"
+      "sha256": "aa4fcda2182092a95a9f18c7132dda5432802a8307ba68094a7fd4f72b85dada",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/chunks/quantized8/noise/0003.gz",
       "viewer_path": "scenes/imperial_corridor_8km/physics/chunks/quantized8/noise/0003.gz",
       "bytes": 488050,
-      "sha256": "955ac1324b7374c274302e6fecc93a6bb683d7dd5ef5e468e71001bb930840a1"
+      "sha256": "955ac1324b7374c274302e6fecc93a6bb683d7dd5ef5e468e71001bb930840a1",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/chunks/quantized8/noise/0004.gz",
       "viewer_path": "scenes/imperial_corridor_8km/physics/chunks/quantized8/noise/0004.gz",
       "bytes": 500254,
-      "sha256": "4fa76d75b8fb8be288ff0a125892387d9f23f46bbf14977e2ffcd42943a12f42"
+      "sha256": "4fa76d75b8fb8be288ff0a125892387d9f23f46bbf14977e2ffcd42943a12f42",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/chunks/quantized8/noise/0005.gz",
       "viewer_path": "scenes/imperial_corridor_8km/physics/chunks/quantized8/noise/0005.gz",
       "bytes": 520160,
-      "sha256": "830d1c1e0e4872316f642dd58a2e44ae2898983068df1623d12eaa1fc8292518"
+      "sha256": "830d1c1e0e4872316f642dd58a2e44ae2898983068df1623d12eaa1fc8292518",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/chunks/quantized8/noise/0006.gz",
       "viewer_path": "scenes/imperial_corridor_8km/physics/chunks/quantized8/noise/0006.gz",
       "bytes": 533408,
-      "sha256": "106ecce4d90ca9ff9ba8ed3092751b75254aafc43c0dce33ee6eff313a24ad3b"
+      "sha256": "106ecce4d90ca9ff9ba8ed3092751b75254aafc43c0dce33ee6eff313a24ad3b",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/chunks/quantized8/noise/0007.gz",
       "viewer_path": "scenes/imperial_corridor_8km/physics/chunks/quantized8/noise/0007.gz",
       "bytes": 554426,
-      "sha256": "abc50798cee13581f350d2c87cd76d7e90e08d3a7ce598ed56d52a91e3824ce3"
+      "sha256": "abc50798cee13581f350d2c87cd76d7e90e08d3a7ce598ed56d52a91e3824ce3",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/chunks/quantized8/noise/0008.gz",
       "viewer_path": "scenes/imperial_corridor_8km/physics/chunks/quantized8/noise/0008.gz",
       "bytes": 577761,
-      "sha256": "05068f7b850e2e688b1179eda02145a66a9530e41c6b8dafc78e32d4c3e9f10a"
+      "sha256": "05068f7b850e2e688b1179eda02145a66a9530e41c6b8dafc78e32d4c3e9f10a",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/noise_provenance/README.txt",
       "viewer_path": "scenes/imperial_corridor_8km/physics/noise_provenance/README.txt",
       "bytes": 522,
-      "sha256": "a6c2b3a38db14761650456930cfc9d2948f66f8058810381cb37b2ca348a67ca"
+      "sha256": "a6c2b3a38db14761650456930cfc9d2948f66f8058810381cb37b2ca348a67ca",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/noise_provenance/export_manifest.json",
       "viewer_path": "scenes/imperial_corridor_8km/physics/noise_provenance/export_manifest.json",
       "bytes": 6729,
-      "sha256": "4f6ac27d2c86475cf12ba887b2673305db4339a3762824a6bf2a88164590c4ce"
+      "sha256": "4f6ac27d2c86475cf12ba887b2673305db4339a3762824a6bf2a88164590c4ce",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "physics/noise_provenance/noise_grid.json",
       "viewer_path": "scenes/imperial_corridor_8km/physics/noise_provenance/noise_grid.json",
       "bytes": 3779,
-      "sha256": "5d432c23f8254b4a096014c69a031f9aec9724110e6254f1953103f2c483f128"
+      "sha256": "5d432c23f8254b4a096014c69a031f9aec9724110e6254f1953103f2c483f128",
+      "source_snapshot": "london-noise-traffic-20261127"
     },
     {
       "path": "scene.json",
       "viewer_path": "scenes/imperial_corridor_8km/scene.json",
       "bytes": 119829,
-      "sha256": "d972b75d572c2909a0b290f5febf449793ee15e08d0e7fc7a6f2899537f1de5d"
+      "sha256": "d972b75d572c2909a0b290f5febf449793ee15e08d0e7fc7a6f2899537f1de5d",
+      "source_snapshot": "london-noise-traffic-20261127"
     }
   ]
 }
