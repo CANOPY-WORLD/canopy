@@ -1,7 +1,7 @@
 {
-  "version": "6748d85ef7dbada37fe6",
+  "version": "544d3728afb345cc8093",
   "scenario_id": "london_tube",
-  "bytes": 95550842,
+  "bytes": 95551230,
   "files": [
     {
       "path": "agents/auspex/bird.glb",
@@ -86,12 +86,12 @@
     {
       "path": "asset-router.js",
       "bytes": 6285,
-      "sha256": "d4f2f535cd88a572eec9ae97d707784bfcfa0012a4ed9f3899a1a997af53fa15"
+      "sha256": "08a86e11c4ab7e8298ff0ffa2beb2beb3b24ab9593328ccbace4a4469b636617"
     },
     {
       "path": "asset-sources.json",
-      "bytes": 838310,
-      "sha256": "64effb08e3880ede39939b1b20b118b850bb0d4dbe79f919a7420fe32f93ef5f"
+      "bytes": 838676,
+      "sha256": "872b29b86b43f54d7850344e137ae1946669edb4327f811ffab1e014bc151bb7"
     },
     {
       "path": "guide/app.js",
@@ -130,8 +130,8 @@
     },
     {
       "path": "scenario-index.json",
-      "bytes": 2527,
-      "sha256": "c4cff6f8544d2198b0623de88148cf314cf2a18817981bab20c9cafdbad1b54f"
+      "bytes": 2549,
+      "sha256": "04967d20622816b2c5d66b2293eb2f6e7578658d1de2ed61d27003d107f9e1b6"
     },
     {
       "path": "scenario/london_tube/data/manifest.json",

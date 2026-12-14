@@ -3,12 +3,12 @@
   "kind": "canopy.publication-reference",
   "scenario_id": "imperial_corridor_8km",
   "repository": "https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km",
-  "revision": "51e2dc6643cae7b77d2ec813aba0c245434e6493",
+  "revision": "928f4713e39758fc5ad4303584237c05f9db4f1d",
   "website": "https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km/",
-  "base_url": "https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km/snapshots/london-noise-traffic-20261127/",
-  "snapshot": "london-noise-traffic-20261127",
+  "base_url": "https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km/snapshots/london-white-city-exteriors-v19-20261213/",
+  "snapshot": "london-white-city-exteriors-v19-20261213",
   "manifest": {
     "path": "data/manifest.json",
-    "sha256": "6a807455cfc195f0a30085e89afb0e8ded27eb70efd39f522ee86ceb86b6c508"
+    "sha256": "6ba1879879dea85dca1aeaf06abaf00076e2000e2435979e68029a96f8744344"
   }
 }

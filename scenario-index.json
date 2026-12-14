@@ -8,14 +8,14 @@
       "title": "Imperial Corridor 8 km · South Kensington + White City",
       "viewer_url": "viewer/3d/?scene=imperial_corridor_8km",
       "download_manifest": "download-manifests/imperial_corridor_8km.json",
-      "snapshot": "london-noise-traffic-20261127",
-      "bytes": 346905282,
+      "snapshot": "london-white-city-exteriors-v19-20261213",
+      "bytes": 355109943,
       "files": 1521,
       "repository": "https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km",
-      "revision": "51e2dc6643cae7b77d2ec813aba0c245434e6493",
+      "revision": "928f4713e39758fc5ad4303584237c05f9db4f1d",
       "data_website": "https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km/",
-      "manifest_url": "https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km/snapshots/london-noise-traffic-20261127/manifest.json",
-      "manifest_sha256": "6a807455cfc195f0a30085e89afb0e8ded27eb70efd39f522ee86ceb86b6c508"
+      "manifest_url": "https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km/snapshots/london-white-city-exteriors-v19-20261213/manifest.json",
+      "manifest_sha256": "6ba1879879dea85dca1aeaf06abaf00076e2000e2435979e68029a96f8744344"
     },
     {
       "id": "london_tube",

@@ -134,4 +134,4 @@ self.addEventListener('fetch', event => {
   })());
 });
 
-// Publication routing: 64effb08e3880ede39939b1b20b118b850bb0d4dbe79f919a7420fe32f93ef5f
+// Publication routing: 872b29b86b43f54d7850344e137ae1946669edb4327f811ffab1e014bc151bb7
