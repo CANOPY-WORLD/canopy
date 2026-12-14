@@ -41,5 +41,22 @@ if (quality) {
     location.assign(url.href);
   });
 }
-try { await import('./3d/main.js'); }
-catch(error) { fail(error); }
+// The download may have activated a newer cache after this document opened.
+// This module loads after activation, so compare before touching scene controls.
+try {
+  const url = new URL(location.href);
+  const retryKey = '_canopyReload';
+  if (document.documentElement.dataset.viewerShell !== '8e1897fdf00f6dce2bef') {
+    if (url.searchParams.has(retryKey)) {
+      throw new Error('The viewer page is out of date. Force reload this tab or open the scene in a private window.');
+    }
+    url.searchParams.set(retryKey, '1');
+    location.replace(url.href);
+  } else {
+    if (url.searchParams.has(retryKey)) {
+      url.searchParams.delete(retryKey);
+      history.replaceState(history.state, '', url.href);
+    }
+    await import('./3d/main.js');
+  }
+} catch (error) { fail(error); }
