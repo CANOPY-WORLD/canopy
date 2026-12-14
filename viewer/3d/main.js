@@ -1,5 +1,6 @@
 import { createNavigation } from './navigation.js';
 import { installModelCard } from './model-card.js';
+import { installGeometryReview } from './geometry-review.js';
 import { installCosmosDemos } from './cosmos-demos.js';
 import {TUBE_PRESETS} from './tube-preset.mjs';
 import {createTubeLayer} from './tube-layer.js';
@@ -272,6 +273,8 @@ function setupSceneUI() {
     auto,
   );
   installCosmosDemos(tabs);
+  if (SCENE.id === 'imperial_corridor_8km' && !qs0.has('run') && !qs0.has('presentation'))
+    installGeometryReview(tabs,SCENE.id).catch(error => console.warn('Geometry review unavailable',error));
   for (const el of document.querySelectorAll('[data-layer]'))
     el.style.display = has(el.dataset.layer) ? '' : 'none';
   const legend = (k, L) => {
@@ -2678,6 +2681,7 @@ function syncNativeTrafficView(){
 }
 function animate(now) {
   requestAnimationFrame(animate);
+  if (document.getElementById('geometry-review')?.open) { last = now; return; }
   startCityLayers();
   detailTiles?.update(now);
   if (document.hidden) {

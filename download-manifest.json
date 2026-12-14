@@ -1,7 +1,7 @@
 {
-  "version": "edb179ef39dede923f4c",
+  "version": "3dce330e6082f7a8b157",
   "scenario_id": "imperial_corridor_8km",
-  "bytes": 374021704,
+  "bytes": 374026834,
   "files": [
     {
       "path": "agents/auspex/bird.glb",
@@ -8034,6 +8034,11 @@
       "sha256": "ee1e458a2107ab7a30be21c7ceb1dee22e5481ab28634352d904a831332ff640"
     },
     {
+      "path": "viewer/3d/geometry-review.js",
+      "bytes": 2971,
+      "sha256": "f3a389f5f05c801a7528692d4368af90c6119bcb3dcbe053c7457ba99de27e7d"
+    },
+    {
       "path": "viewer/3d/ground-furniture.js",
       "bytes": 3049,
       "sha256": "06815acf7ad39e0ff69c1bc45450aab2cb6a3ae897f8a2e1664a2cc6fdf15e4c"
@@ -8055,8 +8060,8 @@
     },
     {
       "path": "viewer/3d/main.js",
-      "bytes": 151415,
-      "sha256": "649d004e3a858bbb09b545763d7952405a47cd280de2a2ea22367a6dcf2f5f4d"
+      "bytes": 151756,
+      "sha256": "103228d0e8a38a3662d8f8016d17308edd84d397c2786db6485113746b829c75"
     },
     {
       "path": "viewer/3d/model-card.js",
@@ -8135,8 +8140,8 @@
     },
     {
       "path": "viewer/3d/style.css",
-      "bytes": 18710,
-      "sha256": "560fcddec9bb44d5118767d67fcc6186c78967575082d157e02eb9c35cbf7c31"
+      "bytes": 19539,
+      "sha256": "daf1f406b02e4abd3a29a7e7c455e2db3478e1ad1ed9f0225c1eb0d451987daf"
     },
     {
       "path": "viewer/3d/tile.js",
@@ -8269,6 +8274,11 @@
       "sha256": "f20a30a6f3c63e9adf4774c575951a48c7d1246f058e1555e9765b6017664478"
     },
     {
+      "path": "viewer/geometry-review/imperial_corridor_8km.json",
+      "bytes": 524,
+      "sha256": "8567046767c352351df8ba8f486c57384361575e1c068b1dc5978b43b23a55b2"
+    },
+    {
       "path": "viewer/index.html",
       "bytes": 227,
       "sha256": "83583d71e248ef79ac04ce304e31571e454d8c83c58e66ff4ce9a2ab134d72d1"
@@ -8295,8 +8305,8 @@
     },
     {
       "path": "viewer/pages-bootstrap.js",
-      "bytes": 1799,
-      "sha256": "842b9dec375841c504aab90001f36a0cb6456a5c525abbb252a9e33d1b1e5304"
+      "bytes": 2264,
+      "sha256": "ff8260f8d29e8242ea39d4075e6a6d9913896dfc2fc4b456bde7297c20117f17"
     },
     {
       "path": "viewer/quantized-field.mjs",
