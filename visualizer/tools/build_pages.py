@@ -167,6 +167,15 @@ def frontend(root):
         files[route + 'profile.json'] = encode(dict(config, base=reference['base_url'],
             snapshot=reference['snapshot'], manifestSHA256=reference['manifest']['sha256']))
         files[route + 'index.html'] = (source / 'viewer/presentation.html').read_bytes()
+    # Match the loaded document to the active cache before starting the 3D app.
+    # Stamp before hashing the download inventory so offline verification agrees.
+    document = 'viewer/3d/index.html'
+    if document in files:
+        version = hashlib.sha256(files[document]).hexdigest()[:20].encode()
+        for path in (document, 'viewer/bootstrap.js'):
+            if files[path].count(b'__CANOPY_SHELL__') != 1:
+                raise ValueError(f'Missing or duplicated Viewer version marker in {path}')
+            files[path] = files[path].replace(b'__CANOPY_SHELL__', version)
     return files
 
 
