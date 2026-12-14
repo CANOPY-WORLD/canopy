@@ -4,6 +4,8 @@
 
 The London 8 km case uses [scenario.json](scenario.json) to select the shared Models, index its own Geometry and Physics Assets, and configure the standard Visualizer with the city preset. Declared bounds preserve the source coverage, approximately 8.2 km in each horizontal direction, rather than resampling every dataset to an exact 8,000 m square.
 
+The optional [Greater London geometry review](presentation/README.md#greater-london-geometry-review) provides wider visual context while preserving the recorded 8 km simulation domain.
+
 | Component | Current integration |
 | --- | --- |
 | Scenario | ENU frame, terrain-normalized vertical datum and explicit Asset references |

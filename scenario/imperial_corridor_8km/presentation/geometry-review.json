@@ -1,0 +1,13 @@
+{
+  "label": "Greater London",
+  "viewer": "https://canopy-world.github.io/canopy-geometry-demo/london/#whole",
+  "viewerRevision": "75661c41d8d7646c747ba27856c670ab13289522",
+  "source": "https://github.com/SRST-by722/london-geometry-atlas",
+  "revision": "02f66f964a0a897f13719cf4c1454fad32a659db",
+  "catalogueSHA256": "ae6409c815c3ea3f6fbac184045c541a9618134b4e4686e6682730a50d17c96e",
+  "release": "release-002",
+  "originLatLon": [51.506427, -0.200473],
+  "cells": 1735,
+  "outerCells": 1671,
+  "outerLandmarks": 14
+}

@@ -42,6 +42,17 @@ class PublicationTests(unittest.TestCase):
                 target = posixpath.normpath(posixpath.join(posixpath.dirname(name), relative))
                 self.assertIn(target, files, name + ' imports missing ' + target)
 
+    def test_geometry_review_packages_only_the_london_reference(self):
+        files = pages.frontend(pages.ROOT)
+        path = 'viewer/geometry-review/imperial_corridor_8km.json'
+        self.assertEqual([p for p in files if p.startswith('viewer/geometry-review/')], [path])
+        self.assertIn('viewer/3d/geometry-review.js', files)
+        pin = json.loads(files[path])
+        self.assertRegex(pin['revision'], r'^[0-9a-f]{40}$')
+        self.assertRegex(pin['catalogueSHA256'], r'^[0-9a-f]{64}$')
+        self.assertEqual(pin['cells'] - pin['outerCells'], 64)
+        self.assertFalse(any(p.startswith(('canopy-geometry-demo/', 'atlas/')) for p in files))
+
     def test_only_declared_scenario_data_is_selected(self):
         private = self.root / 'asset/data/project/test/secret.bin'
         private.parent.mkdir(parents=True)
