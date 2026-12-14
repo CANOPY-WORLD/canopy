@@ -49,13 +49,23 @@ const puppeteer = require(process.env.PUPPETEER_MODULE || 'puppeteer-core');
     const minimal = async () => {
       const controls=await page.evaluate(() => [...document.querySelectorAll('button,input,select,a,summary')]
         .filter(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden')
-        .map(el => ({id:el.id,widget:!!el.closest('#tabs')})));
+        .map(el => ({id:el.id,widget:!!el.closest('#tabs'),
+          modelInfo:el.matches('#model-card header button[aria-controls="model-card-body"], #model-card-body nav a, #model-card-body details summary')})));
       assert(controls.length>2);
-      assert(controls.every(c=>c.widget || ['play','step'].includes(c.id)),JSON.stringify(controls));
+      assert(controls.every(c=>c.widget || c.modelInfo || ['play','step'].includes(c.id)),JSON.stringify(controls));
       assert.equal(await page.$eval('#viewer-details',el=>el.getBoundingClientRect().height),0);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     };
     await ready(); await minimal(); await pause();
+    const reviewButton = '[aria-controls="geometry-review"]';
+    await page.waitForSelector(reviewButton);
+    await page.click(reviewButton);
+    await page.waitForSelector('#geometry-review[open] iframe');
+    await page.click('#geometry-review button');
+    await page.waitForFunction(() => !document.querySelector('#geometry-review iframe'));
+    assert.equal(await page.$eval('[data-shot="overview"]',el => el.getAttribute('aria-pressed')),'true');
+    assert.equal(await page.$eval('#play',el => el.getAttribute('aria-label')),'Play');
+    checks.push('Geometry review closes without replacing the paused London view');
     await seek(20);
     const orbit = () => Number(document.querySelector('#step').value);
     assert.equal(await page.evaluate(orbit),20);

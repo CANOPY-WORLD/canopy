@@ -152,6 +152,8 @@ def frontend(root):
         files['guide/' + name] = (root / 'visualizer/guide' / name).read_bytes()
     for path in sorted((root / 'scenario').glob('*/presentation/model-cards.json')):
         files['viewer/model-cards/' + path.parent.parent.name + '.json'] = path.read_bytes()
+    for path in sorted((root / 'scenario').glob('*/presentation/geometry-review.json')):
+        files['viewer/geometry-review/' + path.parent.parent.name + '.json'] = path.read_bytes()
     source = root / 'visualizer/src/visualization'
     for folder in ('viewer', 'widgets', 'shared', 'vendor'):
         for path in (source / folder).rglob('*'):

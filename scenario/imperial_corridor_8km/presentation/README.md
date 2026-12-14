@@ -33,3 +33,20 @@ The preset also restores the continuous warm-white ceiling from the retained
 v10 layout footprint at local height 3.77 m and thickness 0.10 m. This authored
 presentation element was omitted by the source visible-only GLB export. The
 full exterior shell and roof remain intact.
+
+## Greater London geometry review
+
+[Geometry review configuration](geometry-review.json) records the public
+[London Geometry Atlas](https://github.com/SRST-by722/london-geometry-atlas/tree/02f66f964a0a897f13719cf4c1454fad32a659db)
+by BoHan Ye and the reviewed CANOPY Geometry viewer revision. The optional
+review covers 64 existing and 1,671 surrounding cells. Of the latter, 1,619
+have building scenes and 52 have ground only. Fourteen additional landmarks
+are included. The local review uses the exact pinned sources. The hosted
+review opens the independently maintained CANOPY Geometry site, which may
+advance separately. Preserve [source credits](https://github.com/SRST-by722/london-geometry-atlas/blob/02f66f964a0a897f13719cf4c1454fad32a659db/THIRD_PARTY.md).
+
+The review uses a level ground plane, inferred roof forms and a mixture of
+measured and estimated heights. Road classes can differ at the district
+boundary. The atlas has no recorded simulation layers. Never register it
+as a replacement for the terrain or extend the field masks to its extent.
+See the [local review procedure](../../../visualizer/site/README.md#greater-london-review).
