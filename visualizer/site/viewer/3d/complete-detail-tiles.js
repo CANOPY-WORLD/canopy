@@ -36,8 +36,31 @@ export function createDetailTiles({scene,camera,coarse,indexUrl,priorityCentre=n
   for(const m of originalMaterials)if(!keptM.has(m))m.dispose();for(const t of originalTextures)if(!keptT.has(t))t.dispose();
   return ()=>{const gs=new Set();gltf.scene.traverse(o=>{if(o.geometry)gs.add(o.geometry);});for(const g of gs)g.dispose();for(const k of materialKeys)release(materialPool,k);for(const k of textureKeys)release(texturePool,k);};
  }
+ // Every detail tile remains resident. At pedestrian height the original city model
+ // supplies distant silhouettes; nearby tiles and routes use their source detail.
+ const previousView=new THREE.Vector3();
+ let haveView=false;
+ function showDetail(record,newApproach){
+  if(!record.complete)return false;
+  if(routePins.has(record.tile.id)||camera.position.y>120)return true;
+  const t=record.tile,dx=Math.max(0,Math.abs(camera.position.x-t.centre_xz[0])-t.half_m);
+  const dz=Math.max(0,Math.abs(camera.position.z-t.centre_xz[1])-t.half_m);
+  const radius=newApproach||!record.detailDisplayed?1250:1450;
+  return dx*dx+dz*dz<=radius*radius;
+ }
  function refresh(){
-  if(occupancy){occupancy.image.data.fill(0);for(const r of records.values())if(r.complete&&enabled)occupancy.image.data[r.tile._cell]=255;occupancy.needsUpdate=true;}
+  if(occupancy){
+   const p=camera.position;
+   const newApproach=p.y<=120 && (!haveView || previousView.y>120 ||
+    Math.hypot(p.x-previousView.x,p.z-previousView.z)>200);
+   previousView.copy(p);haveView=true;
+   occupancy.image.data.fill(0);
+   for(const r of records.values()){
+    r.detailDisplayed=enabled && showDetail(r,newApproach);r.root.visible=r.detailDisplayed;
+    if(r.detailDisplayed)occupancy.image.data[r.tile._cell]=255;
+   }
+   occupancy.needsUpdate=true;
+  }
   stats.textures=texturePool.size;stats.materials=materialPool.size;stats.residentTiles=records.size;stats.inFlight=active;
   progress.loaded=[...records.values()].filter(r=>r.complete).length;progress.total=tiles.length;progress.complete=indexLoaded&&enabled&&progress.loaded===progress.total&&!active;
   if(progress.complete)completeResolve(progress.loaded);
@@ -77,5 +100,31 @@ export function createDetailTiles({scene,camera,coarse,indexUrl,priorityCentre=n
   occupancy=new THREE.DataTexture(new Uint8Array(grid[0]*grid[1]),...grid,THREE.RedFormat);occupancy.minFilter=occupancy.magFilter=THREE.NearestFilter;occupancy.generateMipmaps=false;
   for(const t of tiles)t._cell=xs.indexOf(t.centre_xz[0])+grid[0]*zs.indexOf(t.centre_xz[1]);indexLoaded=true;update();return tiles.length;
  })().catch(e=>{progress.errors.push(String(e));completeReject(e);console.error(e);return 0;});
- return {ready,complete,group,progress,stats,update,setSourceVisible(file,on){if(!file||sourceVisibility.get(file)===on)return;sourceVisibility.set(file,on);for(const r of records.values())for(const child of r.root.children)if(child.userData.sourceAsset===file)child.visible=on;onChange();},setEnabled(on){enabled=on;last=-Infinity;update();refresh();},get loaded(){return [...records.values()].filter(r=>r.complete).map(r=>r.tile.id);},hasPoints(points){const needed=new Set();for(const p of points){const t=tiles.find(t=>Math.abs(p[0]-t.centre_xz[0])<=t.half_m&&Math.abs(p[2]-t.centre_xz[1])<=t.half_m);if(!t)return false;needed.add(t.id);}routePins=needed;pinUntil=performance.now()+2000;return [...needed].every(id=>records.get(id)?.complete);}};
+ function coveredCoarseTiles(){
+  if(!progress.complete || !group.visible || !coarse.visible || !occupancy ||
+     !occupancy.image.data.every(cell=>cell===255))return [];
+  const result=[], box=new THREE.Box3(), tileBox=new THREE.Box3(), margin=.05;
+  coarse.updateWorldMatrix(true,true);
+  for(const root of coarse.children){
+   for(const tile of root.children){
+    if(!tile.visible || !/^tile_-?\d+_-?\d+$/.test(tile.name))continue;
+    let valid=true;
+    tileBox.makeEmpty();
+    tile.traverse(o=>{
+     if(!o.isMesh){if(o.isLine || o.isPoints || o.isSprite || o.isLight || o.isLOD)valid=false;return;}
+     const g=o.geometry, materials=Array.isArray(o.material)?o.material:[o.material];
+     if(o.type!=='Mesh' || o.isInstancedMesh || o.isSkinnedMesh || o.children.length ||
+        !g?.attributes.position || Object.values(g.morphAttributes).some(a=>a.length) ||
+        materials.some(m=>!m || !patched.has(m) || m.displacementMap || m.transparent ||
+          !m.customProgramCacheKey().endsWith('|detail-stream-v1'))){ valid=false;return; }
+     if(!g.boundingBox)g.computeBoundingBox();
+     box.copy(g.boundingBox).applyMatrix4(o.matrixWorld);tileBox.union(box);
+    });
+    if(valid && !tileBox.isEmpty() && tileBox.min.x>extent.x+margin && tileBox.max.x<extent.x+extent.z-margin &&
+       tileBox.min.z>extent.y+margin && tileBox.max.z<extent.y+extent.w-margin)result.push(tile);
+   }
+  }
+  return result;
+ }
+ return {ready,complete,coveredCoarseTiles,group,progress,stats,update,setSourceVisible(file,on){if(!file||sourceVisibility.get(file)===on)return;sourceVisibility.set(file,on);for(const r of records.values())for(const child of r.root.children)if(child.userData.sourceAsset===file)child.visible=on;onChange();},setEnabled(on){enabled=on;last=-Infinity;update();refresh();},get loaded(){return [...records.values()].filter(r=>r.complete).map(r=>r.tile.id);},hasPoints(points){const needed=new Set();for(const p of points){const t=tiles.find(t=>Math.abs(p[0]-t.centre_xz[0])<=t.half_m&&Math.abs(p[2]-t.centre_xz[1])<=t.half_m);if(!t)return false;needed.add(t.id);}routePins=needed;pinUntil=performance.now()+2000;return [...needed].every(id=>records.get(id)?.complete);}};
 }

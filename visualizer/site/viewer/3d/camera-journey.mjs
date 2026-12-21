@@ -5,13 +5,13 @@ export function sampleJourney(frames,time){
   const a=frames[i-1],b=frames[i],u=(t-a.time)/(b.time-a.time),s=u*u*(3-2*u);
   return {position:a.position.map((v,k)=>v+(b.position[k]-v)*s),target:a.target.map((v,k)=>v+(b.target[k]-v)*s)};
 }
-export function createCameraJourney(keyframes, {safeApproach=false}={}){
+export function createCameraJourney(keyframes, {safeApproach=false,minimumApproach=3.2}={}){
   if(!keyframes?.length||keyframes.some((f,i)=>!Number.isFinite(f.time)||f.time<=0||(i&&f.time<=keyframes[i-1].time)||['position','target'].some(k=>f[k]?.length!==3||!f[k].every(Number.isFinite))))throw Error('Invalid camera journey');
   let frames=null, approach=null;
   const j={time:0,duration:keyframes.at(-1).time,playing:false,speed:1,
     start(position,target,reduced=false){frames=[{time:0,position:[...position],target:[...target]},...keyframes];approach=null;
       if(safeApproach && Math.hypot(position[0]-keyframes[0].position[0],position[2]-keyframes[0].position[2])>150){
-        const extra=Math.max(0,3.2-keyframes[0].time);
+        const extra=Math.max(0,minimumApproach-keyframes[0].time);
         frames=frames.map((f,i)=>i?{...f,time:f.time+extra}:f);
         approach={height:Math.max(180,position[1],frames[1].position[1]),end:frames[1].time};
       }

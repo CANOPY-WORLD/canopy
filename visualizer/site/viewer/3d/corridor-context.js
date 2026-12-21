@@ -10,6 +10,90 @@ import {createCorridorSignals} from './corridor-signals.js';
 import {createGroundFurniture} from './ground-furniture.js';
 import {createVectorLandscape} from './vector-landscape.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+// Per-surface cells include both the original and shader-displaced Y, even where a triangle
+// crosses a cell boundary. Keep original primitive order and the native mesh for picking.
+function prepareSurfaceCells(g) {
+ const pos=g.getAttribute('position'),height=g.getAttribute('canopyHeight'),xyz=pos.array,h=height?.array;
+ const count=pos.count,cells=[],byKey=new Map(),tags=new Uint16Array(count/3);
+ for(let i=0,t=0;i<xyz.length;i+=9,t++){
+  const col=Math.floor((xyz[i]+xyz[i+3]+xyz[i+6])/1050),row=Math.floor((xyz[i+2]+xyz[i+5]+xyz[i+8])/1050);
+  const key=col+','+row;
+  let id=byKey.get(key);
+  if(id===undefined){
+   id=cells.length;
+   if(id>=65536)return null;
+   byKey.set(key,id);cells.push({box:new THREE.Box3(),margin:null,visible:false,count:0});
+  }
+  tags[t]=id;
+  const cell=cells[id],box=cell.box;cell.count++;
+  for(let k=0;k<9;k+=3){
+   const x=xyz[i+k],y=xyz[i+k+1],z=xyz[i+k+2],raised=y+(h?.[(i+k)/3]??0);
+   box.min.x=Math.min(box.min.x,x);box.max.x=Math.max(box.max.x,x);
+   box.min.y=Math.min(box.min.y,y,raised);box.max.y=Math.max(box.max.y,y,raised);
+   box.min.z=Math.min(box.min.z,z);box.max.z=Math.max(box.max.z,z);
+  }
+ }
+ if(cells.length<2)return null;
+ for(const cell of cells)cell.margin=cell.box.clone().expandByScalar(15);
+ const indices=new Uint32Array(count),index=new THREE.BufferAttribute(indices,1).setUsage(THREE.DynamicDrawUsage);
+ const matrix=new THREE.Matrix4(),last=new THREE.Matrix4(),frustum=new THREE.Frustum();
+ let selected=-1,rebuilds=0,retained=0;
+ const posVersion=pos.version,heightVersion=height?.version;
+ const invalidated=()=>g.getAttribute('position')!==pos||g.getAttribute('canopyHeight')!==height||
+  pos.version!==posVersion||height?.version!==heightVersion;
+ function select(camera,world){
+  if(invalidated())return count;
+  matrix.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse).multiply(world);
+  if(selected>=0&&matrix.equals(last))return retained;
+  last.copy(matrix);
+  frustum.setFromProjectionMatrix(matrix,THREE.WebGLCoordinateSystem,camera.reversedDepth);
+  let mustGrow=selected<0,required=0;
+  for(const cell of cells){
+   if(!frustum.intersectsBox(cell.box))continue;
+   required+=cell.count;
+   if(!cell.visible)mustGrow=true;
+  }
+  // Between close camera positions the previous conservative set can be reused.
+  if(!mustGrow&&selected-required<=Math.max(64,.035*tags.length))return retained;
+  selected=0;
+  for(const cell of cells){cell.visible=frustum.intersectsBox(cell.margin);if(cell.visible)selected+=cell.count;}
+  retained=3*selected;
+  if(retained===count||retained===0)return retained;
+  let out=0;
+  for(let t=0;t<tags.length;t++){
+   if(!cells[tags[t]].visible)continue;
+   const i=3*t;indices[out++]=i;indices[out++]=i+1;indices[out++]=i+2;
+  }
+  index.clearUpdateRanges();index.addUpdateRange(0,retained);index.needsUpdate=true;rebuilds++;
+  return retained;
+ }
+ return {select,index,count,read:()=>({cells:cells.length,retained,rebuilds,invalidated:invalidated()})};
+}
+function installSurfaceCells(groups) {
+ let enabled=new URL(location.href).searchParams.get('surfaceCells')!=='0';
+ window.addEventListener('popstate',()=>{enabled=new URL(location.href).searchParams.get('surfaceCells')!=='0';});
+ for(const group of groups)for(const mesh of group.children){
+  const g=mesh.geometry;
+  if(!mesh.isMesh||mesh.isInstancedMesh||mesh.castShadow||!g||g.index||g.groups.length||Array.isArray(mesh.material)||
+     g.getAttribute('position').count<3000||g.drawRange.start!==0||g.drawRange.count!==Infinity)continue;
+  const cells=prepareSurfaceCells(g);if(!cells)continue;
+  const before=mesh.onBeforeRender,after=mesh.onAfterRender;
+  let changed=false;
+  mesh.onBeforeRender=function(renderer,scene,camera,geometry,material,range){
+   before.call(this,renderer,scene,camera,geometry,material,range);
+   if(!enabled||camera.isArrayCamera||geometry!==g||g.index||g.drawRange.start!==0||g.drawRange.count!==Infinity)return;
+   const n=cells.select(camera,this.matrixWorld);
+   if(n===cells.count)return;
+   changed=true;g.setIndex(cells.index);g.setDrawRange(0,n);
+  };
+  mesh.onAfterRender=function(renderer,scene,camera,geometry,material,range){
+   if(changed){g.setIndex(null);g.setDrawRange(0,Infinity);changed=false;}
+   after.call(this,renderer,scene,camera,geometry,material,range);
+  };
+  mesh.userData.surfaceCellStats=cells.read;
+ }
+}
+
 export async function createCorridorContext({scene, config, url, onChange}) {
   const group = new THREE.Group(); group.name='corridor_context'; scene.add(group);
   const panel=document.createElement('details'); panel.open=true;
@@ -17,7 +101,7 @@ export async function createCorridorContext({scene, config, url, onChange}) {
   panel.innerHTML=`<summary style="cursor:pointer;font-weight:bold">Ground & recorded traffic</summary><p>3D terrain · original 10 m heights</p><p id="corridor-terrain-status">Terrain aligned display. Physics views use the original flat simulation geometry. Bridge heights include source estimates; tunnel depths unavailable.</p><label>Ground <select id="corridor-ground"><option value="surface">Roads / green / water</option><option value="elevation">Terrain elevation colour</option></select></label><p id="corridor-ground-key">Grey roads · green vegetation · blue water</p>${config.roads_mesh?'<p><label><input id="corridor-roads-visible" type="checkbox" checked> Vector road surfaces</label></p><p><label><input id="corridor-lane-boundaries" type="checkbox"> Lane-width boundaries (schematic)</label></p><p id="corridor-roads-status">Loading vector roads…</p>':''}<label><input id="corridor-traffic-visible" type="checkbox" checked> SUMO AM peak · saved subset</label><p><button id="corridor-traffic-play">Play traffic</button> <select id="corridor-traffic-rate" aria-label="Traffic playback speed"><option value="0.5">0.5×</option><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option><option value="10">10×</option></select> <span id="corridor-traffic-time">Loading…</span></p><input id="corridor-traffic-step" type="range" min="0" value="0" style="width:100%"><p>Independent traffic clock · 1 s saved frames with smooth display interpolation · not observed traffic. Generic type-specific styling; original trajectories unchanged.</p><p>Wind speed magnitude · 16 m averaged grid · 100 sampled frames · float16. Original times retained (75–100 s gaps).</p>${config.temperature_hidden?'':'<p>Temperature: 32 m grid, sampled 8 m above ground.</p>'}`;
   const container=document.querySelector('#l-ground').closest('aside, .panel, #panel') || document.querySelector('#geometry-quality').parentElement.parentElement;
   container.querySelector('.quality-note').after(panel);
-  const [landscape,roadAsset]=await Promise.all([createVectorLandscape({url,onChange}),new GLTFLoader().loadAsync(url(config.roads_mesh))]);
+  const [landscape,roadAsset]=await Promise.all([createVectorLandscape({url,onChange,scene}),new GLTFLoader().loadAsync(url(config.roads_mesh))]);
   const signals=createCorridorSignals(landscape.signalPlacements);group.add(signals);
   const signalControl=document.createElement('div');signalControl.innerHTML=`<p><label><input id="corridor-signals-visible" type="checkbox" checked> Mapped traffic signals</label></p><p id="corridor-signals-status">${signals.userData.count.toLocaleString('en')} source placements · original detailed geometry. Static coloured aspects; signal timing is unavailable and is not linked to vehicle playback.</p>`;panel.querySelector('#corridor-traffic-visible').closest('label').before(signalControl);
   signalControl.onchange=()=>{signals.visible=signalControl.querySelector('input').checked;onChange()};
@@ -27,6 +111,7 @@ export async function createCorridorContext({scene, config, url, onChange}) {
   const switches=document.createElement('div');switches.innerHTML='<p><label><input id="vector-surface-visible" type="checkbox" checked> Vector land / water / paths</label></p><p><label><input id="vector-vegetation-visible" type="checkbox" checked> Mapped trees / hedges</label></p><p id="vector-landscape-counts">'+landscape.meta.trees+' mapped trees · '+landscape.meta.hedges+' hedges · '+landscape.meta.areas+' areas · '+landscape.meta.water+' waters · '+landscape.meta.paths+' paths</p><p>Tree species/heights and hedge dimensions are inferred from original display rules. Source coverage: 8 km; outer 96 m rim unclassified.</p>';panel.querySelector('#corridor-ground-key').after(switches);
   switches.onchange=()=>{syncGround();onChange()};
   const terrain=currentTerrain(),elevatedRoads=createElevatedRoads();group.add(elevatedRoads);
+  installSurfaceCells([elevatedRoads,landscape.surface]);
   const furniture=createGroundFurniture(landscape.sourcePlacements,terrain);group.add(furniture);
   const detailControls=document.createElement('div');detailControls.innerHTML=`<p><label><input id="ground-furniture-visible" type="checkbox" checked> Source street furniture</label></p><p>${furniture.userData.total.toLocaleString('en')} source placements · benches, cycle stands, lamps and other fixtures. Generic inferred shapes/sizes; shown within 480 m. Position accuracy not independently verified.</p><p>Illustrative ground materials · no image textures.</p>`;
   switches.after(detailControls);detailControls.onchange=()=>{syncGround();onChange()};

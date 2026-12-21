@@ -1,3 +1,4 @@
+import {createStandingDetail} from './station-detail.js';
 import { createNavigation } from './navigation.js';
 import { installModelCard } from './model-card.js';
 import { installGeometryReview } from './geometry-review.js';
@@ -2245,6 +2246,14 @@ function runCampus(shot = 'overview') {
         tubeLayer=layer;window.canopyTube=layer;
         tubeSelect=document.createElement('select');tubeSelect.id='tube-view';tubeSelect.className='tab';tubeSelect.hidden=true;tubeSelect.setAttribute('aria-label','Tube station or network overview');
         tubeSelect.replaceChildren(new Option(layer.regional?'Network overview · scheduled trains':'Network overview','network'),...layer.stations.map(s=>new Option(s.label,s.id)));tubeSelect.value=layer.selection;
+        if (layer.prepareChoice) {
+          tubeSelect.addEventListener('pointerdown', event => {
+            if (event.isPrimary && event.button === 0) layer.prepareChoice();
+          });
+          tubeSelect.addEventListener('keydown', event => {
+            if (['ArrowDown', 'ArrowUp', 'Enter', ' ', 'F4'].includes(event.key)) layer.prepareChoice();
+          });
+        }
         tubeSelect.addEventListener('change',()=>{
           if(section!=='campus'||tour.shot!=='londonTube')return;
           const done=layer.select(tubeSelect.value);
@@ -2679,6 +2688,15 @@ function syncNativeTrafficView(){
   if(active!==nativeTrafficActive)invalidate();
   nativeTrafficActive=active;
 }
+const standingDetail=createStandingDetail();
+let standingTestEnabled=true;
+// A local QA switch compares the running viewer with stock drawing in the same session.
+if(new URLSearchParams(location.search).has('stationRenderTest')){
+  window.stationRenderTest={stats:standingDetail.stats,setEnabled(on){standingTestEnabled=on;standingDetail.reset();invalidate();}};
+}
+for(const type of ['change','input','pointerdown','wheel','keydown','resize']){
+  window.addEventListener(type,standingDetail.reset,{capture:true,passive:true});
+}
 function animate(now) {
   requestAnimationFrame(animate);
   if (document.getElementById('geometry-review')?.open) { last = now; return; }
@@ -2764,7 +2782,12 @@ function animate(now) {
   if (particles) stepParticles(dt);
   // Draw only when the visible result changes; preserve full source data and geometry.
   if (ui.loading.classList.contains('hide') && (renderDirty || moving || fading || particles)) {
-    renderer.render(scene, camera);
+    if(standingTestEnabled && section==='campus' && tour.shot==='londonTube' && tubeLayer?.regional){
+      standingDetail.render(renderer,scene,camera,controls,tubeLayer,detailTiles,now);
+    }else{
+      standingDetail.reset();
+      renderer.render(scene,camera);
+    }
     performanceStats.renders++;
     renderDirty = false;
   }
@@ -2794,8 +2817,12 @@ window.addEventListener('resize', () => {
   renderer.setSize(window.innerWidth, window.innerHeight);
   if(section==='campus'&&tour.shot==='londonTube'&&tubeLayer?.regional){
     // Regional data: refit what is on screen without re-selecting it, so a station that is still loading is not cancelled.
-    tubeLayer.refit();
-    if(tubeLayer.networkView)startTour('londonTube');
+    // A station already has an active or completed journey. Keep its frames
+    // and current position when a resize arrives during selection or scrubbing.
+    if(tubeLayer.networkView){
+      tubeLayer.refit();
+      startTour('londonTube');
+    }
   }
   else if(section==='campus'&&tour.shot==='londonTube'&&tubeLayer?.selection==='network'){tubeLayer.select('network');startTour('londonTube');}
   iso.material.resolution.set(window.innerWidth, window.innerHeight);
@@ -3240,6 +3267,32 @@ async function boot() {
   await dataReady;if(dataError)throw dataError;
   startCityLayers();
   await Promise.all([detailTiles?.complete,contextReady]);
+  if (SCENE.id === 'imperial_corridor_8km' && currentTerrain()) {
+    try {
+      const {installRoadPanel} = await import('./road-panel.mjs');
+      window.canopyRoadNames = installRoadPanel(window.viewer, currentTerrain(), (x,y,z) => {
+        // Match the native free-camera transition and dismiss any cutaway.
+        window.canopyLocalHealth?.setActive(false);
+        runCampus('overview');
+        navigation?.reset();
+        replayLayer?.stopShots();
+        flight = null;
+        ui.auto.checked = false;
+        tour.active = false;
+        tour.paused = true;
+        controls.enabled = true;
+        section = 'free';
+        camera.position.set(x+60,y+166,z+106);
+        controls.target.set(x,y,z);
+        controls.update();
+        setSectionUI();
+        invalidate();
+      });
+    } catch (error) {
+      console.warn('Road names unavailable',error);
+    }
+  }
+
   await localHealthReady;
   ui.loading.classList.add('hide');
   try { const saved = JSON.parse(sessionStorage.getItem('canopy-download-timing') || 'null'); if(saved && Date.now()-saved.finished<600000){ const seconds=Math.round((Date.now()-saved.started)/1000);const download=Math.round((saved.finished-saved.started)/1000);const note=document.createElement('div');note.textContent=`Ready in ${Math.floor(seconds/60)}m ${seconds%60}s · Download ${Math.floor(download/60)}m ${download%60}s`;note.style.cssText='position:fixed;bottom:90px;left:24px;padding:10px 14px;background:#142a32dd;color:#e4ebe4;font:12px system-ui;z-index:15;border-radius:6px';(document.getElementById('viewer-details') ?? document.body).append(note);setTimeout(()=>note.remove(),15000);sessionStorage.removeItem('canopy-download-timing');} } catch {}
@@ -3410,7 +3463,10 @@ await boot();
 if (!LITE) navigation = createNavigation({
   camera, controls, canvas:renderer.domElement, invalidate,
   indoorRoot:() => interiorLayer?.group.visible ? interiorLayer.group : null,
-  groundHeight:position => section === 'campus' && tour.shot === 'londonTube' ? -Infinity : (currentTerrain()?.sample(position.x, position.z) ?? 0),
+  followGround:position => currentTerrain()?.enabled && (currentTerrain()?.gradeAt?.(position.x,position.z)?.weight > 0 || currentTerrain()?.atEntryApproach?.(position.x,position.z) || currentTerrain()?.atParkWalk?.(position.x,position.z)),
+  outdoorBlocked:(position,delta) => currentTerrain()?.blocksArcade?.(position,delta),
+  approachFraction:(position,delta) => currentTerrain()?.approachFraction?.(position,delta),
+  groundHeight:position => section === 'campus' && tour.shot === 'londonTube' ? -Infinity : (currentTerrain()?.walkHeight?.(position.x, position.z) ?? currentTerrain()?.sample(position.x, position.z) ?? 0),
   onEnter() { window.canopyLocalHealth?.releaseCamera?.(); flight = null; tour.paused = true; ui.auto.checked = false; const journey = activeJourney(); if (journey) journey.playing = false; },
 });
 window.canopyNavigation = navigation;
