@@ -1,7 +1,7 @@
 {
-  "version": "5fca080c9016b6fdf720",
+  "version": "eacbd3aebace3684c406",
   "scenario_id": "london_tube",
-  "bytes": 95630556,
+  "bytes": 95653871,
   "files": [
     {
       "path": "agents/auspex/bird.glb",
@@ -2635,8 +2635,8 @@
     },
     {
       "path": "viewer/3d/main.js",
-      "bytes": 153614,
-      "sha256": "0e974e4ecbf39366199546843957e15ff1da1b17f382031ce13a718a47fbec1e"
+      "bytes": 154496,
+      "sha256": "711e3e978a3ed1a569d0dc4cb1378e5897d0874613d19a5520c142fd170b8b8b"
     },
     {
       "path": "viewer/3d/model-card.js",
@@ -2697,6 +2697,26 @@
       "path": "viewer/3d/road-crossings.js",
       "bytes": 2367,
       "sha256": "58d2bcefd8786c568eb24648277a7db19d4b460ca14bb04bc8ddb51812e7cc4d"
+    },
+    {
+      "path": "viewer/3d/road-map.mjs",
+      "bytes": 12920,
+      "sha256": "3092f48b47e41bc4d0516f43dd9f666ec746a05c59a43bfe497eca95427cc875"
+    },
+    {
+      "path": "viewer/3d/road-network-index.mjs",
+      "bytes": 6212,
+      "sha256": "35e3e36a0a0c152023005648c4b98cedefea712871845b2b5cc9be0157eb309e"
+    },
+    {
+      "path": "viewer/3d/road-panel.css",
+      "bytes": 1506,
+      "sha256": "ace4121df5b4056718f547f377148f7e3ef5babc5463f307cc913740ece8526d"
+    },
+    {
+      "path": "viewer/3d/road-panel.mjs",
+      "bytes": 1795,
+      "sha256": "3027c880454016f6a44890531f3483cd3caa07bf9bd4ea51b960089c63c60f07"
     },
     {
       "path": "viewer/3d/shadow-codec.mjs",
