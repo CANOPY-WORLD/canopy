@@ -12,7 +12,12 @@ export function createGroundFurniture(placements,terrain){
  const box=(w,h,d,x,y,z,mat=0)=>{const g=new THREE.BoxGeometry(w,h,d).toNonIndexed();g.translate(x,y,z);sets[mat].push(g);};
  const pole=(r,h,x,y,z,mat=0)=>{const g=new THREE.CylinderGeometry(r,r,h,6).toNonIndexed();g.translate(x,y,z);sets[mat].push(g);};
  construct(box,pole);
- sets.forEach((gs,k)=>{if(!gs.length)return;const g=mergeGeometries(gs,false);gs.forEach(x=>x.dispose());const mesh=new THREE.InstancedMesh(g,materials[k],rows.length);mesh.name=kind;rows.forEach(([east,north,yaw=0],i)=>{if(![east,north,yaw].every(Number.isFinite))throw Error('Invalid source fixture '+kind);dummy.position.set(east,terrain.sample(east,-north),-north);dummy.rotation.set(0,yaw,0);dummy.scale.setScalar(1);dummy.updateMatrix();mesh.setMatrixAt(i,dummy.matrix)});mesh.computeBoundingSphere();group.add(mesh)});counts[kind]=rows.length;}
+ sets.forEach((gs,k)=>{if(!gs.length)return;const g=mergeGeometries(gs,false);gs.forEach(x=>x.dispose());const mesh=new THREE.InstancedMesh(g,materials[k],rows.length);mesh.name=kind;rows.forEach(([east,north,yaw=0],i)=>{if(![east,north,yaw].every(Number.isFinite))throw Error('Invalid source fixture '+kind);dummy.position.set(east,terrain.walkHeight(east,-north),-north);dummy.rotation.set(0,yaw,0);dummy.scale.setScalar(1);dummy.updateMatrix();mesh.setMatrixAt(i,dummy.matrix);
+   const box=terrain.network.streetDetail?.pillarBox;
+   if(kind==='post_box'&&k===0&&box&&Math.hypot(east-box.x,-north-box.z)<.08){
+    const tint=new THREE.Color(box.color),base=materials[k].color;
+    mesh.setColorAt(i,new THREE.Color(tint.r/base.r,tint.g/base.g,tint.b/base.b));
+   }});mesh.computeBoundingSphere();group.add(mesh)});counts[kind]=rows.length;}
  build('bench',(b,p)=>{for(const x of [-.65,.65]){b(.075,.43,.5,x,.215,0);b(.075,.45,.065,x,.65,-.2)}for(let i=0;i<4;i++)b(1.75,.055,.09,0,.46,-.17+i*.11,1);for(let i=0;i<3;i++)b(1.75,.085,.055,0,.59+i*.12,-.23,1)});
  build('bicycle_stand',(b,p)=>{p(.025,.72,-.35,.36,0);p(.025,.72,.35,.36,0);b(.75,.05,.05,0,.72,0)});
  build('bollard',(b,p)=>{p(.065,.85,0,.425,0);b(.14,.07,.14,0,.72,0,2)});
