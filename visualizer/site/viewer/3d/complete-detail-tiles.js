@@ -36,8 +36,31 @@ export function createDetailTiles({scene,camera,coarse,indexUrl,priorityCentre=n
   for(const m of originalMaterials)if(!keptM.has(m))m.dispose();for(const t of originalTextures)if(!keptT.has(t))t.dispose();
   return ()=>{const gs=new Set();gltf.scene.traverse(o=>{if(o.geometry)gs.add(o.geometry);});for(const g of gs)g.dispose();for(const k of materialKeys)release(materialPool,k);for(const k of textureKeys)release(texturePool,k);};
  }
+ // Every detail tile remains resident. At pedestrian height the original city model
+ // supplies distant silhouettes; nearby tiles and routes use their source detail.
+ const previousView=new THREE.Vector3();
+ let haveView=false;
+ function showDetail(record,newApproach){
+  if(!record.complete)return false;
+  if(routePins.has(record.tile.id)||camera.position.y>120)return true;
+  const t=record.tile,dx=Math.max(0,Math.abs(camera.position.x-t.centre_xz[0])-t.half_m);
+  const dz=Math.max(0,Math.abs(camera.position.z-t.centre_xz[1])-t.half_m);
+  const radius=newApproach||!record.detailDisplayed?1250:1450;
+  return dx*dx+dz*dz<=radius*radius;
+ }
  function refresh(){
-  if(occupancy){occupancy.image.data.fill(0);for(const r of records.values())if(r.complete&&enabled)occupancy.image.data[r.tile._cell]=255;occupancy.needsUpdate=true;}
+  if(occupancy){
+   const p=camera.position;
+   const newApproach=p.y<=120 && (!haveView || previousView.y>120 ||
+    Math.hypot(p.x-previousView.x,p.z-previousView.z)>200);
+   previousView.copy(p);haveView=true;
+   occupancy.image.data.fill(0);
+   for(const r of records.values()){
+    r.detailDisplayed=enabled && showDetail(r,newApproach);r.root.visible=r.detailDisplayed;
+    if(r.detailDisplayed)occupancy.image.data[r.tile._cell]=255;
+   }
+   occupancy.needsUpdate=true;
+  }
   stats.textures=texturePool.size;stats.materials=materialPool.size;stats.residentTiles=records.size;stats.inFlight=active;
   progress.loaded=[...records.values()].filter(r=>r.complete).length;progress.total=tiles.length;progress.complete=indexLoaded&&enabled&&progress.loaded===progress.total&&!active;
   if(progress.complete)completeResolve(progress.loaded);
